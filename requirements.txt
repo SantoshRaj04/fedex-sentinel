@@ -1,0 +1,3 @@
+pydantic>=2
+pytest
+# milestone 2: langgraph, google-genai, fastapi, streamlit

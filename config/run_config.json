@@ -1,0 +1,2978 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "seed": 42,
+  "prompt_hash": "ae936d3f36c3841cb1e1473321a6fef973a45fc2fc0ad56bddca0f4bfa6b8bb7",
+  "runs": [
+    {
+      "timestamp": "2026-12-20T06:26:47.231873+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-20T06:26:47.240559+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3c18fe78e4db8c9d01444ba71dfe5c945b63f38bc5d1730cc566bbdc45b841d0"
+    },
+    {
+      "timestamp": "2026-12-20T06:26:47.479107+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-20T06:26:47.488656+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3c18fe78e4db8c9d01444ba71dfe5c945b63f38bc5d1730cc566bbdc45b841d0"
+    },
+    {
+      "timestamp": "2026-12-20T06:26:47.600766+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "1b77d110f82ec74de5e22e632f362084c646ea3e41c3cb5d04708e2b75bbac6c"
+    },
+    {
+      "timestamp": "2026-12-20T06:26:47.623682+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "0401e3ad7740401eb281a56cb242ceab40340496423f9247704276c2c55c5f69"
+    },
+    {
+      "timestamp": "2026-12-20T06:26:47.771954+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "00fb3c1e1d9155e5443b16d086322090d4ff99fe601e7bd7e50be068017cce2e"
+    },
+    {
+      "timestamp": "2026-12-20T06:26:47.787963+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3d80386df53f2748e937f0932985e88230193767a219ca9f5c398a0295af20c8"
+    },
+    {
+      "timestamp": "2026-12-20T06:26:47.989601+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-20T06:26:48.007685+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3c18fe78e4db8c9d01444ba71dfe5c945b63f38bc5d1730cc566bbdc45b841d0"
+    },
+    {
+      "timestamp": "2026-12-20T06:26:48.134391+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "00fb3c1e1d9155e5443b16d086322090d4ff99fe601e7bd7e50be068017cce2e"
+    },
+    {
+      "timestamp": "2026-12-20T06:26:48.155024+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3d80386df53f2748e937f0932985e88230193767a219ca9f5c398a0295af20c8"
+    },
+    {
+      "timestamp": "2026-12-20T06:26:48.259812+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-20T06:26:48.276127+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3c18fe78e4db8c9d01444ba71dfe5c945b63f38bc5d1730cc566bbdc45b841d0"
+    },
+    {
+      "timestamp": "2026-12-20T06:26:48.390976+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-20T06:26:48.413563+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3c18fe78e4db8c9d01444ba71dfe5c945b63f38bc5d1730cc566bbdc45b841d0"
+    },
+    {
+      "timestamp": "2026-12-20T06:26:48.574405+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-20T06:26:48.592972+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3c18fe78e4db8c9d01444ba71dfe5c945b63f38bc5d1730cc566bbdc45b841d0"
+    },
+    {
+      "timestamp": "2026-12-20T06:26:50.052223+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-20T06:26:50.074771+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3c18fe78e4db8c9d01444ba71dfe5c945b63f38bc5d1730cc566bbdc45b841d0"
+    },
+    {
+      "timestamp": "2026-12-20T06:26:50.194807+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "1b77d110f82ec74de5e22e632f362084c646ea3e41c3cb5d04708e2b75bbac6c"
+    },
+    {
+      "timestamp": "2026-12-20T06:26:50.211998+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "0401e3ad7740401eb281a56cb242ceab40340496423f9247704276c2c55c5f69"
+    },
+    {
+      "timestamp": "2026-12-20T06:26:50.383199+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "1b77d110f82ec74de5e22e632f362084c646ea3e41c3cb5d04708e2b75bbac6c"
+    },
+    {
+      "timestamp": "2026-12-20T06:26:50.425899+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "0401e3ad7740401eb281a56cb242ceab40340496423f9247704276c2c55c5f69"
+    },
+    {
+      "timestamp": "2026-12-20T06:26:50.540741+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "00fb3c1e1d9155e5443b16d086322090d4ff99fe601e7bd7e50be068017cce2e"
+    },
+    {
+      "timestamp": "2026-12-20T06:26:50.559590+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3d80386df53f2748e937f0932985e88230193767a219ca9f5c398a0295af20c8"
+    },
+    {
+      "timestamp": "2026-12-20T06:26:50.626316+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "00fb3c1e1d9155e5443b16d086322090d4ff99fe601e7bd7e50be068017cce2e"
+    },
+    {
+      "timestamp": "2026-12-20T06:26:50.646474+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3d80386df53f2748e937f0932985e88230193767a219ca9f5c398a0295af20c8"
+    },
+    {
+      "timestamp": "2026-12-20T06:31:52.990535+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-20T06:31:53.000159+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3c18fe78e4db8c9d01444ba71dfe5c945b63f38bc5d1730cc566bbdc45b841d0"
+    },
+    {
+      "timestamp": "2026-12-20T06:32:00.144079+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "1b77d110f82ec74de5e22e632f362084c646ea3e41c3cb5d04708e2b75bbac6c"
+    },
+    {
+      "timestamp": "2026-12-20T06:32:00.163625+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "0401e3ad7740401eb281a56cb242ceab40340496423f9247704276c2c55c5f69"
+    },
+    {
+      "timestamp": "2026-12-20T06:32:00.897311+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "00fb3c1e1d9155e5443b16d086322090d4ff99fe601e7bd7e50be068017cce2e"
+    },
+    {
+      "timestamp": "2026-12-20T06:32:00.917483+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3d80386df53f2748e937f0932985e88230193767a219ca9f5c398a0295af20c8"
+    },
+    {
+      "timestamp": "2026-12-20T06:33:02.214425+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-20T06:33:02.231419+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3c18fe78e4db8c9d01444ba71dfe5c945b63f38bc5d1730cc566bbdc45b841d0"
+    },
+    {
+      "timestamp": "2026-12-20T06:33:04.403167+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "1b77d110f82ec74de5e22e632f362084c646ea3e41c3cb5d04708e2b75bbac6c"
+    },
+    {
+      "timestamp": "2026-12-20T06:33:04.420412+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "0401e3ad7740401eb281a56cb242ceab40340496423f9247704276c2c55c5f69"
+    },
+    {
+      "timestamp": "2026-12-20T06:33:05.403365+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "00fb3c1e1d9155e5443b16d086322090d4ff99fe601e7bd7e50be068017cce2e"
+    },
+    {
+      "timestamp": "2026-12-20T06:33:05.421660+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3d80386df53f2748e937f0932985e88230193767a219ca9f5c398a0295af20c8"
+    },
+    {
+      "timestamp": "2026-12-20T06:34:24.143064+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-20T06:34:24.164391+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3c18fe78e4db8c9d01444ba71dfe5c945b63f38bc5d1730cc566bbdc45b841d0"
+    },
+    {
+      "timestamp": "2026-12-20T06:36:24.531940+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-20T06:36:24.553036+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3c18fe78e4db8c9d01444ba71dfe5c945b63f38bc5d1730cc566bbdc45b841d0"
+    },
+    {
+      "timestamp": "2026-12-20T06:36:24.683753+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "1b77d110f82ec74de5e22e632f362084c646ea3e41c3cb5d04708e2b75bbac6c"
+    },
+    {
+      "timestamp": "2026-12-20T06:36:24.702117+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "0401e3ad7740401eb281a56cb242ceab40340496423f9247704276c2c55c5f69"
+    },
+    {
+      "timestamp": "2026-12-20T06:36:24.836356+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "00fb3c1e1d9155e5443b16d086322090d4ff99fe601e7bd7e50be068017cce2e"
+    },
+    {
+      "timestamp": "2026-12-20T06:36:24.868167+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3d80386df53f2748e937f0932985e88230193767a219ca9f5c398a0295af20c8"
+    },
+    {
+      "timestamp": "2026-12-20T06:41:20.953064+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "5609c53d3d4ba99d709579895b45fb46c70412916e3c07a37f6d469c18bb9f6d"
+    },
+    {
+      "timestamp": "2026-12-20T06:41:20.975527+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "e6f5b2132fa5293bfc4cd0970c39d49c9b3713c72be9c54a3b256cb235b04f18"
+    },
+    {
+      "timestamp": "2026-12-20T06:41:21.105535+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "b9e26f5d982f9cb461374994acae548210fa83310f2c6c5768e5c19011616dcd"
+    },
+    {
+      "timestamp": "2026-12-20T06:41:21.122100+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "d45cee16f9dccf7ecfdbf466193ab2e1eec1295cae239049ed23bb258b570084"
+    },
+    {
+      "timestamp": "2026-12-20T06:41:21.765481+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "a43a050328169e278edc93dfedb040b5739458b5987099742d327469a1ff1d20"
+    },
+    {
+      "timestamp": "2026-12-20T06:41:21.784858+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "9fd9947a532a10a314dff95ed0938813b66dd67058b5832e7e42bb4100c68c54"
+    },
+    {
+      "timestamp": "2026-12-20T06:41:21.908903+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "7324e38c6436e20fbc73c3606e5f1dd9b2e49558c31a9ba37b071a5aded642aa"
+    },
+    {
+      "timestamp": "2026-12-20T06:41:21.933676+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "699f89c1e116fb8a915864e5b99104ec2669adbe30a439e3c65bb1acb22c4b96"
+    },
+    {
+      "timestamp": "2026-12-20T06:42:06.111389+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-20T06:42:06.131544+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3c18fe78e4db8c9d01444ba71dfe5c945b63f38bc5d1730cc566bbdc45b841d0"
+    },
+    {
+      "timestamp": "2026-12-20T06:42:07.472935+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "5609c53d3d4ba99d709579895b45fb46c70412916e3c07a37f6d469c18bb9f6d"
+    },
+    {
+      "timestamp": "2026-12-20T06:42:07.480763+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "e6f5b2132fa5293bfc4cd0970c39d49c9b3713c72be9c54a3b256cb235b04f18"
+    },
+    {
+      "timestamp": "2026-12-20T06:42:07.599421+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "b9e26f5d982f9cb461374994acae548210fa83310f2c6c5768e5c19011616dcd"
+    },
+    {
+      "timestamp": "2026-12-20T06:42:07.618844+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "d45cee16f9dccf7ecfdbf466193ab2e1eec1295cae239049ed23bb258b570084"
+    },
+    {
+      "timestamp": "2026-12-20T06:42:08.210281+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "a43a050328169e278edc93dfedb040b5739458b5987099742d327469a1ff1d20"
+    },
+    {
+      "timestamp": "2026-12-20T06:42:08.227460+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "9fd9947a532a10a314dff95ed0938813b66dd67058b5832e7e42bb4100c68c54"
+    },
+    {
+      "timestamp": "2026-12-20T06:42:08.348826+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "7324e38c6436e20fbc73c3606e5f1dd9b2e49558c31a9ba37b071a5aded642aa"
+    },
+    {
+      "timestamp": "2026-12-20T06:42:08.365567+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "699f89c1e116fb8a915864e5b99104ec2669adbe30a439e3c65bb1acb22c4b96"
+    },
+    {
+      "timestamp": "2026-12-20T06:42:08.581306+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-20T06:42:08.596846+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3c18fe78e4db8c9d01444ba71dfe5c945b63f38bc5d1730cc566bbdc45b841d0"
+    },
+    {
+      "timestamp": "2026-12-20T06:42:08.695309+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "1b77d110f82ec74de5e22e632f362084c646ea3e41c3cb5d04708e2b75bbac6c"
+    },
+    {
+      "timestamp": "2026-12-20T06:42:08.715061+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "0401e3ad7740401eb281a56cb242ceab40340496423f9247704276c2c55c5f69"
+    },
+    {
+      "timestamp": "2026-12-20T06:42:08.818680+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "00fb3c1e1d9155e5443b16d086322090d4ff99fe601e7bd7e50be068017cce2e"
+    },
+    {
+      "timestamp": "2026-12-20T06:42:08.872674+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3d80386df53f2748e937f0932985e88230193767a219ca9f5c398a0295af20c8"
+    },
+    {
+      "timestamp": "2026-12-20T06:42:09.236732+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-20T06:42:09.264005+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3c18fe78e4db8c9d01444ba71dfe5c945b63f38bc5d1730cc566bbdc45b841d0"
+    },
+    {
+      "timestamp": "2026-12-20T06:42:09.374805+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "00fb3c1e1d9155e5443b16d086322090d4ff99fe601e7bd7e50be068017cce2e"
+    },
+    {
+      "timestamp": "2026-12-20T06:42:09.393813+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3d80386df53f2748e937f0932985e88230193767a219ca9f5c398a0295af20c8"
+    },
+    {
+      "timestamp": "2026-12-20T06:42:09.515177+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-20T06:42:09.534590+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3c18fe78e4db8c9d01444ba71dfe5c945b63f38bc5d1730cc566bbdc45b841d0"
+    },
+    {
+      "timestamp": "2026-12-20T06:42:09.655610+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-20T06:42:09.680206+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3c18fe78e4db8c9d01444ba71dfe5c945b63f38bc5d1730cc566bbdc45b841d0"
+    },
+    {
+      "timestamp": "2026-12-20T06:42:09.870689+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-20T06:42:09.899665+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3c18fe78e4db8c9d01444ba71dfe5c945b63f38bc5d1730cc566bbdc45b841d0"
+    },
+    {
+      "timestamp": "2026-12-20T06:42:10.004754+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-20T06:42:10.023137+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3c18fe78e4db8c9d01444ba71dfe5c945b63f38bc5d1730cc566bbdc45b841d0"
+    },
+    {
+      "timestamp": "2026-12-20T06:42:10.153935+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "1b77d110f82ec74de5e22e632f362084c646ea3e41c3cb5d04708e2b75bbac6c"
+    },
+    {
+      "timestamp": "2026-12-20T06:42:10.185310+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "0401e3ad7740401eb281a56cb242ceab40340496423f9247704276c2c55c5f69"
+    },
+    {
+      "timestamp": "2026-12-20T06:42:10.256448+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "1b77d110f82ec74de5e22e632f362084c646ea3e41c3cb5d04708e2b75bbac6c"
+    },
+    {
+      "timestamp": "2026-12-20T06:42:10.274604+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "0401e3ad7740401eb281a56cb242ceab40340496423f9247704276c2c55c5f69"
+    },
+    {
+      "timestamp": "2026-12-20T06:42:10.379634+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "00fb3c1e1d9155e5443b16d086322090d4ff99fe601e7bd7e50be068017cce2e"
+    },
+    {
+      "timestamp": "2026-12-20T06:42:10.397606+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3d80386df53f2748e937f0932985e88230193767a219ca9f5c398a0295af20c8"
+    },
+    {
+      "timestamp": "2026-12-20T06:42:10.459647+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "00fb3c1e1d9155e5443b16d086322090d4ff99fe601e7bd7e50be068017cce2e"
+    },
+    {
+      "timestamp": "2026-12-20T06:42:10.477887+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3d80386df53f2748e937f0932985e88230193767a219ca9f5c398a0295af20c8"
+    },
+    {
+      "timestamp": "2026-12-20T06:42:10.702192+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "5609c53d3d4ba99d709579895b45fb46c70412916e3c07a37f6d469c18bb9f6d"
+    },
+    {
+      "timestamp": "2026-12-20T06:42:10.719391+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "e6f5b2132fa5293bfc4cd0970c39d49c9b3713c72be9c54a3b256cb235b04f18"
+    },
+    {
+      "timestamp": "2026-12-20T06:42:10.808093+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "5609c53d3d4ba99d709579895b45fb46c70412916e3c07a37f6d469c18bb9f6d"
+    },
+    {
+      "timestamp": "2026-12-20T06:42:10.824534+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "e6f5b2132fa5293bfc4cd0970c39d49c9b3713c72be9c54a3b256cb235b04f18"
+    },
+    {
+      "timestamp": "2026-12-20T06:42:10.935366+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "b9e26f5d982f9cb461374994acae548210fa83310f2c6c5768e5c19011616dcd"
+    },
+    {
+      "timestamp": "2026-12-20T06:42:10.953897+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "d45cee16f9dccf7ecfdbf466193ab2e1eec1295cae239049ed23bb258b570084"
+    },
+    {
+      "timestamp": "2026-12-20T06:42:11.012447+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "b9e26f5d982f9cb461374994acae548210fa83310f2c6c5768e5c19011616dcd"
+    },
+    {
+      "timestamp": "2026-12-20T06:42:11.032084+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "d45cee16f9dccf7ecfdbf466193ab2e1eec1295cae239049ed23bb258b570084"
+    },
+    {
+      "timestamp": "2026-12-20T06:42:11.128499+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "a43a050328169e278edc93dfedb040b5739458b5987099742d327469a1ff1d20"
+    },
+    {
+      "timestamp": "2026-12-20T06:42:11.146395+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "9fd9947a532a10a314dff95ed0938813b66dd67058b5832e7e42bb4100c68c54"
+    },
+    {
+      "timestamp": "2026-12-20T06:42:11.226964+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "a43a050328169e278edc93dfedb040b5739458b5987099742d327469a1ff1d20"
+    },
+    {
+      "timestamp": "2026-12-20T06:42:11.281733+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "9fd9947a532a10a314dff95ed0938813b66dd67058b5832e7e42bb4100c68c54"
+    },
+    {
+      "timestamp": "2026-12-20T06:42:11.425200+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "7324e38c6436e20fbc73c3606e5f1dd9b2e49558c31a9ba37b071a5aded642aa"
+    },
+    {
+      "timestamp": "2026-12-20T06:42:11.445820+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "699f89c1e116fb8a915864e5b99104ec2669adbe30a439e3c65bb1acb22c4b96"
+    },
+    {
+      "timestamp": "2026-12-20T06:42:11.513493+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "7324e38c6436e20fbc73c3606e5f1dd9b2e49558c31a9ba37b071a5aded642aa"
+    },
+    {
+      "timestamp": "2026-12-20T06:42:11.533310+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "699f89c1e116fb8a915864e5b99104ec2669adbe30a439e3c65bb1acb22c4b96"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:42.245734+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:42.253717+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3c18fe78e4db8c9d01444ba71dfe5c945b63f38bc5d1730cc566bbdc45b841d0"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:42.413618+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "1b77d110f82ec74de5e22e632f362084c646ea3e41c3cb5d04708e2b75bbac6c"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:42.435725+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "0401e3ad7740401eb281a56cb242ceab40340496423f9247704276c2c55c5f69"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:42.548868+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "00fb3c1e1d9155e5443b16d086322090d4ff99fe601e7bd7e50be068017cce2e"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:42.565294+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3d80386df53f2748e937f0932985e88230193767a219ca9f5c398a0295af20c8"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:42.826518+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "5609c53d3d4ba99d709579895b45fb46c70412916e3c07a37f6d469c18bb9f6d"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:42.843461+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "e6f5b2132fa5293bfc4cd0970c39d49c9b3713c72be9c54a3b256cb235b04f18"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:42.953145+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "b9e26f5d982f9cb461374994acae548210fa83310f2c6c5768e5c19011616dcd"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:42.971771+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "d45cee16f9dccf7ecfdbf466193ab2e1eec1295cae239049ed23bb258b570084"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:43.089270+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "a43a050328169e278edc93dfedb040b5739458b5987099742d327469a1ff1d20"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:43.110351+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "9fd9947a532a10a314dff95ed0938813b66dd67058b5832e7e42bb4100c68c54"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:43.229112+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "7324e38c6436e20fbc73c3606e5f1dd9b2e49558c31a9ba37b071a5aded642aa"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:43.247864+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "699f89c1e116fb8a915864e5b99104ec2669adbe30a439e3c65bb1acb22c4b96"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:49.673048+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:49.690414+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3c18fe78e4db8c9d01444ba71dfe5c945b63f38bc5d1730cc566bbdc45b841d0"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:49.802746+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "1b77d110f82ec74de5e22e632f362084c646ea3e41c3cb5d04708e2b75bbac6c"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:49.818577+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "0401e3ad7740401eb281a56cb242ceab40340496423f9247704276c2c55c5f69"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:49.930304+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "00fb3c1e1d9155e5443b16d086322090d4ff99fe601e7bd7e50be068017cce2e"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:49.947250+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3d80386df53f2748e937f0932985e88230193767a219ca9f5c398a0295af20c8"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:50.167672+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "5609c53d3d4ba99d709579895b45fb46c70412916e3c07a37f6d469c18bb9f6d"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:50.185494+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "e6f5b2132fa5293bfc4cd0970c39d49c9b3713c72be9c54a3b256cb235b04f18"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:50.358982+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "b9e26f5d982f9cb461374994acae548210fa83310f2c6c5768e5c19011616dcd"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:50.379637+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "d45cee16f9dccf7ecfdbf466193ab2e1eec1295cae239049ed23bb258b570084"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:50.519647+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "a43a050328169e278edc93dfedb040b5739458b5987099742d327469a1ff1d20"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:50.539014+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "9fd9947a532a10a314dff95ed0938813b66dd67058b5832e7e42bb4100c68c54"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:50.676903+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "7324e38c6436e20fbc73c3606e5f1dd9b2e49558c31a9ba37b071a5aded642aa"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:50.696586+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "699f89c1e116fb8a915864e5b99104ec2669adbe30a439e3c65bb1acb22c4b96"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:52.054964+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:52.074343+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3c18fe78e4db8c9d01444ba71dfe5c945b63f38bc5d1730cc566bbdc45b841d0"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:52.251106+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "5609c53d3d4ba99d709579895b45fb46c70412916e3c07a37f6d469c18bb9f6d"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:52.258819+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "e6f5b2132fa5293bfc4cd0970c39d49c9b3713c72be9c54a3b256cb235b04f18"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:52.391937+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "b9e26f5d982f9cb461374994acae548210fa83310f2c6c5768e5c19011616dcd"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:52.411750+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "d45cee16f9dccf7ecfdbf466193ab2e1eec1295cae239049ed23bb258b570084"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:53.047400+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "a43a050328169e278edc93dfedb040b5739458b5987099742d327469a1ff1d20"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:53.066651+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "9fd9947a532a10a314dff95ed0938813b66dd67058b5832e7e42bb4100c68c54"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:53.196807+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "7324e38c6436e20fbc73c3606e5f1dd9b2e49558c31a9ba37b071a5aded642aa"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:53.216878+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "699f89c1e116fb8a915864e5b99104ec2669adbe30a439e3c65bb1acb22c4b96"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:53.497957+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:53.517865+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3c18fe78e4db8c9d01444ba71dfe5c945b63f38bc5d1730cc566bbdc45b841d0"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:53.627590+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "1b77d110f82ec74de5e22e632f362084c646ea3e41c3cb5d04708e2b75bbac6c"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:53.646633+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "0401e3ad7740401eb281a56cb242ceab40340496423f9247704276c2c55c5f69"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:53.762667+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "00fb3c1e1d9155e5443b16d086322090d4ff99fe601e7bd7e50be068017cce2e"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:53.782972+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3d80386df53f2748e937f0932985e88230193767a219ca9f5c398a0295af20c8"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:54.020815+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:54.047651+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3c18fe78e4db8c9d01444ba71dfe5c945b63f38bc5d1730cc566bbdc45b841d0"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:54.175324+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "00fb3c1e1d9155e5443b16d086322090d4ff99fe601e7bd7e50be068017cce2e"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:54.198224+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3d80386df53f2748e937f0932985e88230193767a219ca9f5c398a0295af20c8"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:54.314518+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:54.333475+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3c18fe78e4db8c9d01444ba71dfe5c945b63f38bc5d1730cc566bbdc45b841d0"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:54.456420+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:54.478092+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3c18fe78e4db8c9d01444ba71dfe5c945b63f38bc5d1730cc566bbdc45b841d0"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:54.636706+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:54.654233+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3c18fe78e4db8c9d01444ba71dfe5c945b63f38bc5d1730cc566bbdc45b841d0"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:54.735037+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:54.754638+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3c18fe78e4db8c9d01444ba71dfe5c945b63f38bc5d1730cc566bbdc45b841d0"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:54.864100+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "1b77d110f82ec74de5e22e632f362084c646ea3e41c3cb5d04708e2b75bbac6c"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:54.883512+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "0401e3ad7740401eb281a56cb242ceab40340496423f9247704276c2c55c5f69"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:54.944674+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "1b77d110f82ec74de5e22e632f362084c646ea3e41c3cb5d04708e2b75bbac6c"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:54.962817+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "0401e3ad7740401eb281a56cb242ceab40340496423f9247704276c2c55c5f69"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:55.067878+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "00fb3c1e1d9155e5443b16d086322090d4ff99fe601e7bd7e50be068017cce2e"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:55.085253+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3d80386df53f2748e937f0932985e88230193767a219ca9f5c398a0295af20c8"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:55.146615+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "00fb3c1e1d9155e5443b16d086322090d4ff99fe601e7bd7e50be068017cce2e"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:55.164261+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3d80386df53f2748e937f0932985e88230193767a219ca9f5c398a0295af20c8"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:55.388313+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "5609c53d3d4ba99d709579895b45fb46c70412916e3c07a37f6d469c18bb9f6d"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:55.406320+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "e6f5b2132fa5293bfc4cd0970c39d49c9b3713c72be9c54a3b256cb235b04f18"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:55.487970+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "5609c53d3d4ba99d709579895b45fb46c70412916e3c07a37f6d469c18bb9f6d"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:55.510325+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "e6f5b2132fa5293bfc4cd0970c39d49c9b3713c72be9c54a3b256cb235b04f18"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:55.631665+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "b9e26f5d982f9cb461374994acae548210fa83310f2c6c5768e5c19011616dcd"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:55.652064+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "d45cee16f9dccf7ecfdbf466193ab2e1eec1295cae239049ed23bb258b570084"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:55.718503+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "b9e26f5d982f9cb461374994acae548210fa83310f2c6c5768e5c19011616dcd"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:55.738567+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "d45cee16f9dccf7ecfdbf466193ab2e1eec1295cae239049ed23bb258b570084"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:55.860565+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "a43a050328169e278edc93dfedb040b5739458b5987099742d327469a1ff1d20"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:55.880081+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "9fd9947a532a10a314dff95ed0938813b66dd67058b5832e7e42bb4100c68c54"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:55.949342+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "a43a050328169e278edc93dfedb040b5739458b5987099742d327469a1ff1d20"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:55.970879+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "9fd9947a532a10a314dff95ed0938813b66dd67058b5832e7e42bb4100c68c54"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:56.086513+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "7324e38c6436e20fbc73c3606e5f1dd9b2e49558c31a9ba37b071a5aded642aa"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:56.113869+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "699f89c1e116fb8a915864e5b99104ec2669adbe30a439e3c65bb1acb22c4b96"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:56.182134+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "7324e38c6436e20fbc73c3606e5f1dd9b2e49558c31a9ba37b071a5aded642aa"
+    },
+    {
+      "timestamp": "2026-12-20T06:45:56.201550+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "699f89c1e116fb8a915864e5b99104ec2669adbe30a439e3c65bb1acb22c4b96"
+    },
+    {
+      "timestamp": "2026-12-20T06:49:05.919639+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-20T06:49:05.954384+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3c18fe78e4db8c9d01444ba71dfe5c945b63f38bc5d1730cc566bbdc45b841d0"
+    },
+    {
+      "timestamp": "2026-12-20T06:49:06.079003+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "1b77d110f82ec74de5e22e632f362084c646ea3e41c3cb5d04708e2b75bbac6c"
+    },
+    {
+      "timestamp": "2026-12-20T06:49:06.095814+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "b0a45f914dc0f21e8c893aaa6975b6b78eff266b738de492d6ae72bfb5c06b50"
+    },
+    {
+      "timestamp": "2026-12-20T06:49:06.246265+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "00fb3c1e1d9155e5443b16d086322090d4ff99fe601e7bd7e50be068017cce2e"
+    },
+    {
+      "timestamp": "2026-12-20T06:49:06.263136+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3d80386df53f2748e937f0932985e88230193767a219ca9f5c398a0295af20c8"
+    },
+    {
+      "timestamp": "2026-12-20T06:49:06.471932+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "5609c53d3d4ba99d709579895b45fb46c70412916e3c07a37f6d469c18bb9f6d"
+    },
+    {
+      "timestamp": "2026-12-20T06:49:06.492062+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "0376b0e9707e0461e83310a7fc55ef54abd3c209dc0c65a35c1dd6dcf48ddc94"
+    },
+    {
+      "timestamp": "2026-12-20T06:49:06.613475+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "b9e26f5d982f9cb461374994acae548210fa83310f2c6c5768e5c19011616dcd"
+    },
+    {
+      "timestamp": "2026-12-20T06:49:06.630596+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "368ed30c9ba83836a8886a74b710fa14fd85f6e404a6f23d1882f166f807e4bf"
+    },
+    {
+      "timestamp": "2026-12-20T06:49:06.746244+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "a43a050328169e278edc93dfedb040b5739458b5987099742d327469a1ff1d20"
+    },
+    {
+      "timestamp": "2026-12-20T06:49:06.764634+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "9e4d014fbfc63d940c2e79ca65feb9aee20e4e7b5d3f1e86cb57b6594266b624"
+    },
+    {
+      "timestamp": "2026-12-20T06:49:06.880010+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "7324e38c6436e20fbc73c3606e5f1dd9b2e49558c31a9ba37b071a5aded642aa"
+    },
+    {
+      "timestamp": "2026-12-20T06:49:06.900452+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "770f442432e8ff50ab0d37c034f2e22d17aaff59f86b6e86d73248a59f194235"
+    },
+    {
+      "timestamp": "2026-12-20T06:49:35.493097+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "b9e26f5d982f9cb461374994acae548210fa83310f2c6c5768e5c19011616dcd"
+    },
+    {
+      "timestamp": "2026-12-20T06:49:35.514017+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "368ed30c9ba83836a8886a74b710fa14fd85f6e404a6f23d1882f166f807e4bf"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:15.613208+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "b9e26f5d982f9cb461374994acae548210fa83310f2c6c5768e5c19011616dcd"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:15.636123+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "ac18f7c3bb9ff7fa99d4d52a75619fc773a1b9506966f0c76bad777613cf6706"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:20.054679+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:20.071288+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3c18fe78e4db8c9d01444ba71dfe5c945b63f38bc5d1730cc566bbdc45b841d0"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:20.189780+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "1b77d110f82ec74de5e22e632f362084c646ea3e41c3cb5d04708e2b75bbac6c"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:20.213235+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "b0a45f914dc0f21e8c893aaa6975b6b78eff266b738de492d6ae72bfb5c06b50"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:20.342959+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "00fb3c1e1d9155e5443b16d086322090d4ff99fe601e7bd7e50be068017cce2e"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:20.362180+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3d80386df53f2748e937f0932985e88230193767a219ca9f5c398a0295af20c8"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:20.566123+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "5609c53d3d4ba99d709579895b45fb46c70412916e3c07a37f6d469c18bb9f6d"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:20.584521+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "0376b0e9707e0461e83310a7fc55ef54abd3c209dc0c65a35c1dd6dcf48ddc94"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:20.712154+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "b9e26f5d982f9cb461374994acae548210fa83310f2c6c5768e5c19011616dcd"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:20.733658+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "ac18f7c3bb9ff7fa99d4d52a75619fc773a1b9506966f0c76bad777613cf6706"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:20.862273+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "a43a050328169e278edc93dfedb040b5739458b5987099742d327469a1ff1d20"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:20.881636+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "9e4d014fbfc63d940c2e79ca65feb9aee20e4e7b5d3f1e86cb57b6594266b624"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:21.012873+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "7324e38c6436e20fbc73c3606e5f1dd9b2e49558c31a9ba37b071a5aded642aa"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:21.031114+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "770f442432e8ff50ab0d37c034f2e22d17aaff59f86b6e86d73248a59f194235"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:28.134962+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:28.161532+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3c18fe78e4db8c9d01444ba71dfe5c945b63f38bc5d1730cc566bbdc45b841d0"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:28.301656+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "1b77d110f82ec74de5e22e632f362084c646ea3e41c3cb5d04708e2b75bbac6c"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:28.320041+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "b0a45f914dc0f21e8c893aaa6975b6b78eff266b738de492d6ae72bfb5c06b50"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:28.451530+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "00fb3c1e1d9155e5443b16d086322090d4ff99fe601e7bd7e50be068017cce2e"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:28.470922+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3d80386df53f2748e937f0932985e88230193767a219ca9f5c398a0295af20c8"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:28.686285+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "5609c53d3d4ba99d709579895b45fb46c70412916e3c07a37f6d469c18bb9f6d"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:28.706169+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "0376b0e9707e0461e83310a7fc55ef54abd3c209dc0c65a35c1dd6dcf48ddc94"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:28.847187+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "b9e26f5d982f9cb461374994acae548210fa83310f2c6c5768e5c19011616dcd"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:28.867855+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "ac18f7c3bb9ff7fa99d4d52a75619fc773a1b9506966f0c76bad777613cf6706"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:28.999277+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "a43a050328169e278edc93dfedb040b5739458b5987099742d327469a1ff1d20"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:29.021659+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "9e4d014fbfc63d940c2e79ca65feb9aee20e4e7b5d3f1e86cb57b6594266b624"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:29.141896+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "7324e38c6436e20fbc73c3606e5f1dd9b2e49558c31a9ba37b071a5aded642aa"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:29.163032+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "770f442432e8ff50ab0d37c034f2e22d17aaff59f86b6e86d73248a59f194235"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:29.996101+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:30.017612+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3c18fe78e4db8c9d01444ba71dfe5c945b63f38bc5d1730cc566bbdc45b841d0"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:30.166333+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "5609c53d3d4ba99d709579895b45fb46c70412916e3c07a37f6d469c18bb9f6d"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:30.179435+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "0376b0e9707e0461e83310a7fc55ef54abd3c209dc0c65a35c1dd6dcf48ddc94"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:30.334477+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "b9e26f5d982f9cb461374994acae548210fa83310f2c6c5768e5c19011616dcd"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:30.362301+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "ac18f7c3bb9ff7fa99d4d52a75619fc773a1b9506966f0c76bad777613cf6706"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:30.567295+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "a43a050328169e278edc93dfedb040b5739458b5987099742d327469a1ff1d20"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:30.592254+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "9e4d014fbfc63d940c2e79ca65feb9aee20e4e7b5d3f1e86cb57b6594266b624"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:30.723780+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "7324e38c6436e20fbc73c3606e5f1dd9b2e49558c31a9ba37b071a5aded642aa"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:30.748672+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "770f442432e8ff50ab0d37c034f2e22d17aaff59f86b6e86d73248a59f194235"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:31.025754+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:31.050513+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3c18fe78e4db8c9d01444ba71dfe5c945b63f38bc5d1730cc566bbdc45b841d0"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:31.180910+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "1b77d110f82ec74de5e22e632f362084c646ea3e41c3cb5d04708e2b75bbac6c"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:31.201433+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "b0a45f914dc0f21e8c893aaa6975b6b78eff266b738de492d6ae72bfb5c06b50"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:31.325583+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "00fb3c1e1d9155e5443b16d086322090d4ff99fe601e7bd7e50be068017cce2e"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:31.348283+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3d80386df53f2748e937f0932985e88230193767a219ca9f5c398a0295af20c8"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:31.587606+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:31.616255+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3c18fe78e4db8c9d01444ba71dfe5c945b63f38bc5d1730cc566bbdc45b841d0"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:31.739470+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "00fb3c1e1d9155e5443b16d086322090d4ff99fe601e7bd7e50be068017cce2e"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:31.758656+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3d80386df53f2748e937f0932985e88230193767a219ca9f5c398a0295af20c8"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:31.866064+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:31.887189+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3c18fe78e4db8c9d01444ba71dfe5c945b63f38bc5d1730cc566bbdc45b841d0"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:32.001533+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:32.020858+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3c18fe78e4db8c9d01444ba71dfe5c945b63f38bc5d1730cc566bbdc45b841d0"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:32.182619+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:32.202925+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3c18fe78e4db8c9d01444ba71dfe5c945b63f38bc5d1730cc566bbdc45b841d0"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:32.276388+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:32.296038+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3c18fe78e4db8c9d01444ba71dfe5c945b63f38bc5d1730cc566bbdc45b841d0"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:32.404073+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "1b77d110f82ec74de5e22e632f362084c646ea3e41c3cb5d04708e2b75bbac6c"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:32.422661+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "b0a45f914dc0f21e8c893aaa6975b6b78eff266b738de492d6ae72bfb5c06b50"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:32.491636+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "1b77d110f82ec74de5e22e632f362084c646ea3e41c3cb5d04708e2b75bbac6c"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:32.511334+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "b0a45f914dc0f21e8c893aaa6975b6b78eff266b738de492d6ae72bfb5c06b50"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:32.649905+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "00fb3c1e1d9155e5443b16d086322090d4ff99fe601e7bd7e50be068017cce2e"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:32.712213+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3d80386df53f2748e937f0932985e88230193767a219ca9f5c398a0295af20c8"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:32.858614+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "00fb3c1e1d9155e5443b16d086322090d4ff99fe601e7bd7e50be068017cce2e"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:32.881384+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3d80386df53f2748e937f0932985e88230193767a219ca9f5c398a0295af20c8"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:33.183338+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "5609c53d3d4ba99d709579895b45fb46c70412916e3c07a37f6d469c18bb9f6d"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:33.213906+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "0376b0e9707e0461e83310a7fc55ef54abd3c209dc0c65a35c1dd6dcf48ddc94"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:33.298688+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "5609c53d3d4ba99d709579895b45fb46c70412916e3c07a37f6d469c18bb9f6d"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:33.323243+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "0376b0e9707e0461e83310a7fc55ef54abd3c209dc0c65a35c1dd6dcf48ddc94"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:33.483036+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "b9e26f5d982f9cb461374994acae548210fa83310f2c6c5768e5c19011616dcd"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:33.507232+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "ac18f7c3bb9ff7fa99d4d52a75619fc773a1b9506966f0c76bad777613cf6706"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:33.596801+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "b9e26f5d982f9cb461374994acae548210fa83310f2c6c5768e5c19011616dcd"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:33.617808+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "ac18f7c3bb9ff7fa99d4d52a75619fc773a1b9506966f0c76bad777613cf6706"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:33.754570+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "a43a050328169e278edc93dfedb040b5739458b5987099742d327469a1ff1d20"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:33.782783+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "9e4d014fbfc63d940c2e79ca65feb9aee20e4e7b5d3f1e86cb57b6594266b624"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:33.855895+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "a43a050328169e278edc93dfedb040b5739458b5987099742d327469a1ff1d20"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:33.879709+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "9e4d014fbfc63d940c2e79ca65feb9aee20e4e7b5d3f1e86cb57b6594266b624"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:34.002104+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "7324e38c6436e20fbc73c3606e5f1dd9b2e49558c31a9ba37b071a5aded642aa"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:34.024592+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "770f442432e8ff50ab0d37c034f2e22d17aaff59f86b6e86d73248a59f194235"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:34.102554+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "7324e38c6436e20fbc73c3606e5f1dd9b2e49558c31a9ba37b071a5aded642aa"
+    },
+    {
+      "timestamp": "2026-12-20T06:50:34.123689+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "770f442432e8ff50ab0d37c034f2e22d17aaff59f86b6e86d73248a59f194235"
+    },
+    {
+      "timestamp": "2026-12-20T06:52:03.984534+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-20T06:52:04.027340+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3c18fe78e4db8c9d01444ba71dfe5c945b63f38bc5d1730cc566bbdc45b841d0"
+    },
+    {
+      "timestamp": "2026-12-20T06:52:04.140332+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "1b77d110f82ec74de5e22e632f362084c646ea3e41c3cb5d04708e2b75bbac6c"
+    },
+    {
+      "timestamp": "2026-12-20T06:52:04.159441+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "b0a45f914dc0f21e8c893aaa6975b6b78eff266b738de492d6ae72bfb5c06b50"
+    },
+    {
+      "timestamp": "2026-12-20T06:52:04.279749+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "00fb3c1e1d9155e5443b16d086322090d4ff99fe601e7bd7e50be068017cce2e"
+    },
+    {
+      "timestamp": "2026-12-20T06:52:04.362724+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3d80386df53f2748e937f0932985e88230193767a219ca9f5c398a0295af20c8"
+    },
+    {
+      "timestamp": "2026-12-20T06:52:04.629354+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "5609c53d3d4ba99d709579895b45fb46c70412916e3c07a37f6d469c18bb9f6d"
+    },
+    {
+      "timestamp": "2026-12-20T06:52:04.650423+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "0376b0e9707e0461e83310a7fc55ef54abd3c209dc0c65a35c1dd6dcf48ddc94"
+    },
+    {
+      "timestamp": "2026-12-20T06:52:04.811519+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "b9e26f5d982f9cb461374994acae548210fa83310f2c6c5768e5c19011616dcd"
+    },
+    {
+      "timestamp": "2026-12-20T06:52:04.834472+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "ac18f7c3bb9ff7fa99d4d52a75619fc773a1b9506966f0c76bad777613cf6706"
+    },
+    {
+      "timestamp": "2026-12-20T06:52:04.965446+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "a43a050328169e278edc93dfedb040b5739458b5987099742d327469a1ff1d20"
+    },
+    {
+      "timestamp": "2026-12-20T06:52:04.987030+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "9e4d014fbfc63d940c2e79ca65feb9aee20e4e7b5d3f1e86cb57b6594266b624"
+    },
+    {
+      "timestamp": "2026-12-20T06:52:05.111504+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "7324e38c6436e20fbc73c3606e5f1dd9b2e49558c31a9ba37b071a5aded642aa"
+    },
+    {
+      "timestamp": "2026-12-20T06:52:05.133942+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "770f442432e8ff50ab0d37c034f2e22d17aaff59f86b6e86d73248a59f194235"
+    },
+    {
+      "timestamp": "2026-12-20T06:52:05.263375+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "20dc6fa9bf7583dd733a4d97737e125e25d4632554cb245b222f56d89b0dccfc"
+    },
+    {
+      "timestamp": "2026-12-20T06:52:05.283009+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "29540d074936004663adb57ac2a0cc6709850dc310ba7392818239580d880d8f"
+    },
+    {
+      "timestamp": "2026-12-20T06:52:05.434969+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "64836431fa2053e185f2d8ef2d2ffa602415767b98252656e79a26a2451be47a"
+    },
+    {
+      "timestamp": "2026-12-20T06:52:05.474819+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "c9db153eb0e41fb15911de741f641aa7bd5ed78d6b1e9e2aad87d5559367080a"
+    },
+    {
+      "timestamp": "2026-12-20T06:52:05.599007+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "6939632d1da379177a4ba04d95cd26d5cf1e028dc1615549490dbb5aa5e8001c"
+    },
+    {
+      "timestamp": "2026-12-20T06:52:05.623480+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "ae936d3f36c3841cb1e1473321a6fef973a45fc2fc0ad56bddca0f4bfa6b8bb7"
+    },
+    {
+      "timestamp": "2026-12-20T06:52:09.566622+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-20T06:52:09.586664+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3c18fe78e4db8c9d01444ba71dfe5c945b63f38bc5d1730cc566bbdc45b841d0"
+    },
+    {
+      "timestamp": "2026-12-20T12:42:15.571919+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-20T12:42:15.624900+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3c18fe78e4db8c9d01444ba71dfe5c945b63f38bc5d1730cc566bbdc45b841d0"
+    },
+    {
+      "timestamp": "2026-12-20T12:52:31.437871+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-20T12:52:31.458648+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3c18fe78e4db8c9d01444ba71dfe5c945b63f38bc5d1730cc566bbdc45b841d0"
+    },
+    {
+      "timestamp": "2026-12-20T12:52:31.563673+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "1b77d110f82ec74de5e22e632f362084c646ea3e41c3cb5d04708e2b75bbac6c"
+    },
+    {
+      "timestamp": "2026-12-20T12:52:31.583598+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "b0a45f914dc0f21e8c893aaa6975b6b78eff266b738de492d6ae72bfb5c06b50"
+    },
+    {
+      "timestamp": "2026-12-20T12:52:31.692881+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "00fb3c1e1d9155e5443b16d086322090d4ff99fe601e7bd7e50be068017cce2e"
+    },
+    {
+      "timestamp": "2026-12-20T12:52:31.712583+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3d80386df53f2748e937f0932985e88230193767a219ca9f5c398a0295af20c8"
+    },
+    {
+      "timestamp": "2026-12-20T12:52:31.900375+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "5609c53d3d4ba99d709579895b45fb46c70412916e3c07a37f6d469c18bb9f6d"
+    },
+    {
+      "timestamp": "2026-12-20T12:52:31.919181+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "0376b0e9707e0461e83310a7fc55ef54abd3c209dc0c65a35c1dd6dcf48ddc94"
+    },
+    {
+      "timestamp": "2026-12-20T12:52:32.027050+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "b9e26f5d982f9cb461374994acae548210fa83310f2c6c5768e5c19011616dcd"
+    },
+    {
+      "timestamp": "2026-12-20T12:52:32.046930+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "ac18f7c3bb9ff7fa99d4d52a75619fc773a1b9506966f0c76bad777613cf6706"
+    },
+    {
+      "timestamp": "2026-12-20T12:52:32.181696+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "a43a050328169e278edc93dfedb040b5739458b5987099742d327469a1ff1d20"
+    },
+    {
+      "timestamp": "2026-12-20T12:52:32.202302+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "9e4d014fbfc63d940c2e79ca65feb9aee20e4e7b5d3f1e86cb57b6594266b624"
+    },
+    {
+      "timestamp": "2026-12-20T12:52:32.460853+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "7324e38c6436e20fbc73c3606e5f1dd9b2e49558c31a9ba37b071a5aded642aa"
+    },
+    {
+      "timestamp": "2026-12-20T12:52:32.501231+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "770f442432e8ff50ab0d37c034f2e22d17aaff59f86b6e86d73248a59f194235"
+    },
+    {
+      "timestamp": "2026-12-20T12:52:32.708234+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "20dc6fa9bf7583dd733a4d97737e125e25d4632554cb245b222f56d89b0dccfc"
+    },
+    {
+      "timestamp": "2026-12-20T12:52:32.744159+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "29540d074936004663adb57ac2a0cc6709850dc310ba7392818239580d880d8f"
+    },
+    {
+      "timestamp": "2026-12-20T12:52:32.911480+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "64836431fa2053e185f2d8ef2d2ffa602415767b98252656e79a26a2451be47a"
+    },
+    {
+      "timestamp": "2026-12-20T12:52:32.930261+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "c9db153eb0e41fb15911de741f641aa7bd5ed78d6b1e9e2aad87d5559367080a"
+    },
+    {
+      "timestamp": "2026-12-20T12:52:33.097788+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "6939632d1da379177a4ba04d95cd26d5cf1e028dc1615549490dbb5aa5e8001c"
+    },
+    {
+      "timestamp": "2026-12-20T12:52:33.126090+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "ae936d3f36c3841cb1e1473321a6fef973a45fc2fc0ad56bddca0f4bfa6b8bb7"
+    }
+  ]
+}
