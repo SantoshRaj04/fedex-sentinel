@@ -1,0 +1,106 @@
+{
+  "brief": {
+    "is_incident": false,
+    "severity": "none",
+    "origin_service": null,
+    "affected_services": [],
+    "first_anomaly_ts": null,
+    "metric_evidence": [],
+    "reason": "No sustained deviation from baseline; any spikes were transient noise."
+  },
+  "diagnosis": null,
+  "trace": [
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "api",
+        "metric": "error_rate",
+        "start": 0,
+        "end": 119
+      }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "api",
+        "metric": "latency_ms",
+        "start": 0,
+        "end": 119
+      }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "ingestion",
+        "metric": "error_rate",
+        "start": 0,
+        "end": 119
+      }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "ingestion",
+        "metric": "latency_ms",
+        "start": 0,
+        "end": 119
+      }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "queue",
+        "metric": "error_rate",
+        "start": 0,
+        "end": 119
+      }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "queue",
+        "metric": "latency_ms",
+        "start": 0,
+        "end": 119
+      }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "transform",
+        "metric": "error_rate",
+        "start": 0,
+        "end": 119
+      }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "transform",
+        "metric": "latency_ms",
+        "start": 0,
+        "end": 119
+      }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "warehouse",
+        "metric": "error_rate",
+        "start": 0,
+        "end": 119
+      }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "warehouse",
+        "metric": "latency_ms",
+        "start": 0,
+        "end": 119
+      }
+    }
+  ],
+  "ledger_size": 1200,
+  "status": "noise"
+}

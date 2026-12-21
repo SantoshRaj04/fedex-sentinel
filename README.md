@@ -1,132 +1,132 @@
-# Sentinel — Read-Only Incident Diagnosis Agent
+﻿# Sentinel: Read-Only Incident Diagnosis Agent
 
-A read-only LangGraph incident diagnosis agent for chained data platforms (`ingestion -> queue -> transform -> warehouse -> api`). It detects sustained anomalies, correlates upstream code/config changes and error signatures, optionally uses Gemini (`google-genai`) with strict prompt-injection guardrails, verifies every cited evidence ID against a tool-output ledger, and renders results in a Streamlit dashboard.
+IITM FedEx SMART Center Hackathon, Level 1: Detection and Root Cause Diagnosis.
+
+Sentinel is a read-only LangGraph agent for chained data platforms (ingestion -> queue -> transform -> warehouse -> api). It detects sustained anomalies, investigates upstream code and config changes and error signatures using read-only tools, and returns a diagnosis with a confidence score, a causal chain, cited evidence and a list of what could not be verified. It can optionally use Gemini, with strict prompt-injection guardrails. Every cited evidence ID is verified against a tool-output ledger.
 
 ## Architecture
 
 ```mermaid
 flowchart TD
-    DB[("SQLite World (simulator.py)")]
-    Config["config/run_config.json\n(model, temperature, seed, prompt_hash)"]
-
-    subgraph RO["Read-Only Boundary (sentinel/store.py)"]
-        Store["ReadOnlyStore\n(mode=ro + PRAGMA query_only=ON)"]
-        Redact["PII & Secret Redaction\n(security.redact)"]
-        Ledger[("Evidence Ledger\n(evidence_id -> redacted record)")]
-        Trace[("Read-Only Tool Trace")]
-        Store --> Redact
-        Redact --> Ledger
-        Store --> Trace
+    A[Abnormal signal] --> S[sanitize]
+    subgraph RO[Read-only boundary: sentinel/store.py]
+        DB[(SQLite mode=ro + query_only)]
+        T[Read-only tools: get_metrics, query_logs, get_recent_commits, get_config]
+        L[Evidence ledger + tool trace]
+        DB --> T --> L
     end
-
-    DB -. "read-only SQL" .-> Store
-
-    subgraph Graph["LangGraph StateGraph (sentinel/graph.py)"]
-        Start(["START"])
-        Sanitize["sanitize\n(security.redact + wrap_untrusted)"]
-        Observe["observe\n(detector.detect: robust z-score)"]
-        NoiseEnd(["END (noise)"])
-        Investigate["investigate\n(investigator.investigate)"]
-        Verify["verify\n(verifier.verify)"]
-        Report["report\n(final report + status)"]
-        EndNode(["END (reported)"])
-
-        Start --> Sanitize --> Observe
-        Observe -- "is_incident = False\n(noise)" --> NoiseEnd
-        Observe -- "is_incident = True" --> Investigate
-        Investigate --> Verify --> Report --> EndNode
-    end
-
-    subgraph Guard["LLM Guardrails & Fallback (sentinel/llm.py)"]
-        Wrap["Prompt-Injection Wrapping\n(security.redact + wrap_untrusted +\nUNTRUSTED_SYSTEM_DIRECTIVE)"]
-        Gemini["Gemini API (google-genai)\ntemperature=0, seed=42\nvalid_evidence_ids only"]
-        Fallback["Deterministic Fallback\n(no key or API error)"]
-        Wrap --> Gemini
-        Gemini -. "on error / missing key" .-> Fallback
-        Gemini --> Config
-        Fallback --> Config
-    end
-
-    Store --> Observe
-    Store --> Investigate
-    Investigate --> Wrap
-    Gemini --> Investigate
-    Fallback --> Investigate
-    Ledger --> Verify
-    Ledger -. "expandable redacted records" .-> UI["Streamlit Dashboard\n(dashboard/app.py)"]
-    Report --> UI
-    Trace --> UI
+    S --> O[observe: median/MAD z-score, sustained-run rule]
+    O -->|no sustained anomaly| N[END: noise]
+    O -->|incident| I[investigate: topology + temporal correlation]
+    I <--> T
+    I -.optional.-> W[security.redact + wrap_untrusted + system directive]
+    W -.-> G[Gemini via google-genai, temp 0, fixed seed]
+    I --> V[verify: every evidence_id must exist in ledger]
+    V --> R[report: root cause, confidence, causal chain, missing evidence]
+    R --> UI[Streamlit dashboard]
+    L --> V
 ```
 
-## Quick Start
-
-### Setup
+## Quick start
 
 ```powershell
 python -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt langgraph google-genai python-dotenv streamlit
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
 
-*(Optional)* To enable the Gemini LLM for hypothesis ranking and plain-English summaries, create a `.env` file (gitignored):
+Optional: enable the Gemini layer by creating a gitignored `.env` file:
 
-```env
+```
 GEMINI_API_KEY=your_key_here
-# Optional override (defaults to gemini-4-hydrogen)
-# GEMINI_MODEL=gemini-4-hydrogen
+GEMINI_MODEL=gemini-3.5-flash-lite
 ```
 
-If `GEMINI_API_KEY` is unset or the API fails, Sentinel automatically falls back to deterministic diagnosis logic and logs the run metadata (`model`, `temperature`, `seed`, `prompt_hash`, `mode`) to `config/run_config.json`.
+If the key is missing or the API call fails, Sentinel falls back to deterministic diagnosis logic. Each run records model, temperature, seed, prompt hash and mode in `config/run_config.json`.
 
-### One-Command Demo
-
-Launch the interactive Streamlit dashboard:
+### Demo
 
 ```powershell
+# Interactive dashboard
 .\.venv\Scripts\python.exe -m streamlit run dashboard/app.py
-```
 
-Or run all four scenarios from the CLI:
-
-```powershell
+# All scenarios from the CLI
 .\.venv\Scripts\python.exe -m sentinel.cli --all
+
+# Evaluation table (writes eval_results.json)
+.\.venv\Scripts\python.exe scripts/evaluate.py
 ```
 
-### Run Tests
+### Tests
 
 ```powershell
 .\.venv\Scripts\python.exe -m pytest -v
 ```
 
-*(All 22 tests pass using deterministic fallback and mocked LLM clients — no live API key required.)*
+Tests cover read-only enforcement, secret redaction, prompt-injection handling, the verifier, graph parity, all scenarios, and a mocked LLM (no live API key needed).
 
-## Results per Scenario
+## Results
 
-Collected via `sentinel.pipeline.run_graph()` (deterministic mode, seed `7`):
+Deterministic mode, seed 7, 11 scenarios on a simulated platform.
 
-| Scenario | Is Incident | Severity | Origin Service | Root Cause Type | Attributed Service | Confidence | Missing Evidence | Tool Calls | Ledger Records | Graph Status |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| `bad_commit` | `True` | `high` | `transform` | `code_change` | `transform` | `95%` | `0` | `17` | `1231` | `reported` |
-| `bad_config` | `True` | `medium` | `warehouse` | `config_change` | `warehouse` | `92%` | `0` | `19` | `1231` | `reported` |
-| `upstream_timeout` | `True` | `high` | `ingestion` | `upstream_dependency` | `ingestion` | `62%` | `2` | `13` | `1230` | `reported` |
-| `noise` | `False` | `none` | `None` | `-` | `-` | `-` | `0` | `10` | `1200` | `noise` |
+| Scenario | Ground truth | Predicted | Correct | Confidence | Set |
+|---|---|---|---|---|---|
+| bad_commit | code_change @ transform | code_change @ transform | Yes | 95 | tuning |
+| bad_config | config_change @ warehouse | config_change @ warehouse | Yes | 94 | tuning |
+| upstream_timeout | upstream_dependency @ ingestion | upstream_dependency @ ingestion | Yes | 62 | tuning |
+| noise | no incident | no incident | Yes | n/a | tuning |
+| schema_drift | config_change @ ingestion | config_change @ ingestion | Yes | 94 | tuning |
+| oom_crash_loop | resource_exhaustion @ transform | resource_exhaustion @ transform | Yes | 71 | tuning |
+| two_changes | config_change @ warehouse | config_change @ warehouse | Yes | 98 | tuning |
+| red_herring | config_change @ warehouse | config_change @ warehouse | Yes | 55 | tuning |
+| disk_full | resource_exhaustion @ warehouse | resource_exhaustion @ warehouse | Yes | 58 | held-out (partial) |
+| traffic_spike | resource_exhaustion @ ingestion | unknown @ ingestion | **No** | 25 | held-out |
+| bad_commit_in_ancestor | code_change @ queue | code_change @ queue | Yes | 89 | held-out |
 
-## Key Safety Guarantees
+| Metric | Result |
+|---|---|
+| Detection precision / recall | 1.0 / 1.0 (TP=10, FP=0, TN=1, FN=0) |
+| Root cause accuracy (incident scenarios) | 9/10 (tuning 7/7, held-out 2/3) |
+| Citation faithfulness | 68/68 cited IDs in ledger, 29/29 claims backed |
+| Mean confidence, correct / incorrect | 79.6 / 25 |
+| Mean time to diagnose | about 0.15 s (deterministic mode, excludes LLM latency) |
+| Mean read-only tool calls per run | 17.8 |
 
-- **Read-only enforcement**: `sentinel/store.py` opens SQLite with `mode=ro` and `PRAGMA query_only=ON`. No write, execute, or delete tools exist.
-- **Input & output redaction**: `security.redact()` strips API keys, bearer tokens, emails, and IP addresses before data leaves the store and again before any LLM prompt.
-- **Prompt-injection isolation**: All external log, commit, and config text is escaped and wrapped in `<untrusted_data>` tags via `security.wrap_untrusted()`, paired with `security.UNTRUSTED_SYSTEM_DIRECTIVE`.
-- **Anti-hallucination verification**: `sentinel/llm.py` filters returned `evidence_id` values against `store.ledger`, and `sentinel/verifier.py` downgrades any unbacked claim (`-25` confidence) with an explicit verifier note.
-- **No scenario hardcoding**: Detection, investigation, graph routing, and dashboard rendering never branch on scenario names, error strings, or filenames.
+Full per-scenario traces (brief, diagnosis, tool calls) are in `traces/`.
 
-## Repository Layout
+## Limitations
 
-- `sentinel/store.py` — Read-only SQLite evidence boundary, redaction, ledger, and tool trace.
-- `sentinel/security.py` — Secret/PII regex redaction and `<untrusted_data>` prompt wrapping.
-- `sentinel/detector.py` — Robust median/MAD z-score anomaly observer with sustained-run rule.
-- `sentinel/investigator.py` — Topology traversal, temporal correlation, optional LLM hooks, and fallback synthesis.
-- `sentinel/llm.py` — Optional `google-genai` Interactions API wrapper (`temperature=0`, fixed seed, `config/run_config.json` logging).
-- `sentinel/verifier.py` — Ledger check that downgrades unbacked or fabricated evidence IDs.
-- `sentinel/graph.py` — LangGraph `StateGraph` with typed Pydantic state (`SentinelState`).
-- `sentinel/pipeline.py` — `run()` (direct pipeline) and `run_graph()` (LangGraph runner).
-- `dashboard/app.py` — Streamlit UI with scenario simulation, confidence gauge, expandable redacted evidence, missing-evidence callout, and read-only tool trace.
-- `tests/` — Unit, security, graph parity, and mocked-LLM verification tests.
+- This is an **internal benchmark**: the team wrote both the scenarios and the investigator. It is not independent validation.
+- **Traffic or load spikes are not diagnosed.** `traffic_spike` returned `unknown` at 25% confidence, because there is no request-volume correlation check yet. The agent abstained and listed missing evidence instead of guessing.
+- `disk_full` is only partly held-out, since disk terms were already in the resource vocabulary.
+- Matching between changes and errors is lexical. Semantic matches with no shared words are missed.
+- The mock platform is simpler than production telemetry (no real traces, git or Kafka).
+
+## Safety guarantees
+
+- **Read-only enforcement:** `sentinel/store.py` opens SQLite with `mode=ro` and `PRAGMA query_only=ON`. No write, execute or delete tool exists. Tests attempt writes and expect failure.
+- **Redaction:** `security.redact()` masks API keys, bearer tokens, emails and IPs before data leaves the store and again before any LLM prompt.
+- **Prompt-injection isolation:** external log, commit and config text is wrapped in `<untrusted_data>` tags (`security.wrap_untrusted()`) with a system directive that it is data, never instructions. One scenario contains an injected commit message, and the agent ignores it.
+- **Anti-hallucination:** `sentinel/llm.py` filters returned evidence IDs against the ledger, and `sentinel/verifier.py` strips unbacked claims and lowers confidence by 25 per claim.
+- **No scenario hardcoding:** detection, investigation, routing and the dashboard never branch on scenario names, error strings, service names or filenames.
+
+## Documentation
+
+- [Design document](docs/DESIGN.md)
+- [Approval packages](docs/APPROVAL.md)
+- [Usage declaration](USAGE_DECLARATION.md)
+- [Reasoning traces](traces/)
+
+## Repository layout
+
+- `sentinel/store.py`: read-only evidence boundary, redaction, ledger, tool trace
+- `sentinel/security.py`: redaction and `<untrusted_data>` wrapping
+- `sentinel/detector.py`: median/MAD anomaly observer with sustained-run rule
+- `sentinel/investigator.py`: topology traversal, temporal correlation, hypothesis scoring, optional LLM hooks
+- `sentinel/llm.py`: optional Gemini wrapper (temperature 0, fixed seed, run logging)
+- `sentinel/verifier.py`: ledger check for cited evidence
+- `sentinel/graph.py`: LangGraph StateGraph with typed Pydantic state
+- `sentinel/pipeline.py`: `run()` (direct) and `run_graph()` (LangGraph)
+- `sentinel/simulator.py`: mock platform with injectable failure scenarios
+- `dashboard/app.py`: Streamlit UI
+- `scripts/evaluate.py`: evaluation harness; `scripts/export_traces.py`: trace export
+- `tests/`: unit, security, scenario, graph-parity and mocked-LLM tests

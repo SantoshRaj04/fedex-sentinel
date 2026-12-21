@@ -1,0 +1,250 @@
+{
+  "brief": {
+    "is_incident": true,
+    "severity": "high",
+    "origin_service": "ingestion",
+    "affected_services": [
+      "ingestion",
+      "queue",
+      "transform",
+      "warehouse",
+      "api"
+    ],
+    "first_anomaly_ts": 90,
+    "metric_evidence": [
+      "metric:1351",
+      "metric:1369",
+      "metric:1387",
+      "metric:1405",
+      "metric:1423"
+    ],
+    "reason": "Sustained anomaly in 5 service(s); earliest deviation at 'ingestion'."
+  },
+  "diagnosis": {
+    "root_cause_type": "unknown",
+    "service": "ingestion",
+    "summary": "Anomaly at 'ingestion' but no supported root cause found.",
+    "causal_chain": [
+      {
+        "text": "Propagation: dominant error pattern on 'ingestion': \"RateLimitExceeded: ingress traffic surge (rps=N) saturating workers batch_id=N\" (30 occurrences).",
+        "evidence_ids": [
+          "log:91",
+          "log:97",
+          "log:99"
+        ]
+      },
+      {
+        "text": "Symptom: metrics deviate at 'ingestion' from t=90 and spread to queue, transform, warehouse, api.",
+        "evidence_ids": [
+          "metric:1351",
+          "metric:1423"
+        ]
+      }
+    ],
+    "confidence": 25,
+    "confidence_breakdown": {
+      "corroboration": 0.67,
+      "hypothesis_score": 0.1,
+      "margin": 0.1
+    },
+    "missing_evidence": [
+      "No correlated change or recognisable error signature."
+    ],
+    "alternatives": [],
+    "verifier_notes": [
+      "All cited evidence_ids found in the tool-output ledger."
+    ]
+  },
+  "trace": [
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "api",
+        "metric": "error_rate",
+        "start": 0,
+        "end": 119
+      }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "api",
+        "metric": "latency_ms",
+        "start": 0,
+        "end": 119
+      }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "api",
+        "metric": "requests_per_sec",
+        "start": 0,
+        "end": 119
+      }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "ingestion",
+        "metric": "error_rate",
+        "start": 0,
+        "end": 119
+      }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "ingestion",
+        "metric": "latency_ms",
+        "start": 0,
+        "end": 119
+      }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "ingestion",
+        "metric": "requests_per_sec",
+        "start": 0,
+        "end": 119
+      }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "queue",
+        "metric": "error_rate",
+        "start": 0,
+        "end": 119
+      }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "queue",
+        "metric": "latency_ms",
+        "start": 0,
+        "end": 119
+      }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "queue",
+        "metric": "requests_per_sec",
+        "start": 0,
+        "end": 119
+      }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "transform",
+        "metric": "error_rate",
+        "start": 0,
+        "end": 119
+      }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "transform",
+        "metric": "latency_ms",
+        "start": 0,
+        "end": 119
+      }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "transform",
+        "metric": "requests_per_sec",
+        "start": 0,
+        "end": 119
+      }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "warehouse",
+        "metric": "error_rate",
+        "start": 0,
+        "end": 119
+      }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "warehouse",
+        "metric": "latency_ms",
+        "start": 0,
+        "end": 119
+      }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "warehouse",
+        "metric": "requests_per_sec",
+        "start": 0,
+        "end": 119
+      }
+    },
+    {
+      "tool": "query_logs",
+      "args": {
+        "service": "ingestion",
+        "start": 88,
+        "end": 119,
+        "level": "ERROR",
+        "pattern": null
+      }
+    },
+    {
+      "tool": "get_recent_commits",
+      "args": {
+        "service": "ingestion",
+        "start": 60,
+        "end": 90
+      }
+    },
+    {
+      "tool": "get_config",
+      "args": {
+        "service": "ingestion",
+        "start": 60,
+        "end": 90
+      }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "ingestion",
+        "metric": "error_rate",
+        "start": 0,
+        "end": 89
+      }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "ingestion",
+        "metric": "latency_ms",
+        "start": 0,
+        "end": 89
+      }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "ingestion",
+        "metric": "requests_per_sec",
+        "start": 0,
+        "end": 89
+      }
+    }
+  ],
+  "ledger_size": 1830,
+  "status": "reported"
+}

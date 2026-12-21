@@ -1,0 +1,243 @@
+{
+  "brief": {
+    "is_incident": true,
+    "severity": "high",
+    "origin_service": "transform",
+    "affected_services": [
+      "transform",
+      "warehouse",
+      "api"
+    ],
+    "first_anomaly_ts": 64,
+    "metric_evidence": [
+      "metric:646",
+      "metric:917",
+      "metric:929"
+    ],
+    "reason": "Sustained anomaly in 3 service(s); earliest deviation at 'transform'."
+  },
+  "diagnosis": {
+    "root_cause_type": "resource_exhaustion",
+    "service": "transform",
+    "summary": "Resource exhaustion at 'transform' (no behavioural change found) degraded 'transform' and propagated downstream.",
+    "causal_chain": [
+      {
+        "text": "Trigger: resource exhaustion signals on 'transform' (killed, memory, oom, restarting); no behavioural change found in the 30-min window.",
+        "evidence_ids": [
+          "log:93",
+          "log:97",
+          "log:99",
+          "metric:586",
+          "metric:616",
+          "metric:636"
+        ]
+      },
+      {
+        "text": "Propagation: dominant error pattern on 'transform': \"OOMKilled: container exceeded memory limit (NMi); restarting worker pod batch_id=N\" (30 occurrences).",
+        "evidence_ids": [
+          "log:93",
+          "log:97",
+          "log:99"
+        ]
+      },
+      {
+        "text": "Symptom: metrics deviate at 'transform' from t=64 and spread to warehouse, api.",
+        "evidence_ids": [
+          "metric:646",
+          "metric:929"
+        ]
+      }
+    ],
+    "confidence": 71,
+    "confidence_breakdown": {
+      "corroboration": 0.67,
+      "hypothesis_score": 0.75,
+      "margin": 0.7
+    },
+    "missing_evidence": [
+      "No container/host memory or CPU telemetry available to confirm resource saturation."
+    ],
+    "alternatives": [
+      {
+        "type": "upstream_dependency",
+        "service": "transform",
+        "evidence_id": null,
+        "score": 0.05,
+        "overlap": []
+      }
+    ],
+    "verifier_notes": [
+      "All cited evidence_ids found in the tool-output ledger."
+    ]
+  },
+  "trace": [
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "api",
+        "metric": "error_rate",
+        "start": 0,
+        "end": 119
+      }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "api",
+        "metric": "latency_ms",
+        "start": 0,
+        "end": 119
+      }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "ingestion",
+        "metric": "error_rate",
+        "start": 0,
+        "end": 119
+      }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "ingestion",
+        "metric": "latency_ms",
+        "start": 0,
+        "end": 119
+      }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "queue",
+        "metric": "error_rate",
+        "start": 0,
+        "end": 119
+      }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "queue",
+        "metric": "latency_ms",
+        "start": 0,
+        "end": 119
+      }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "transform",
+        "metric": "error_rate",
+        "start": 0,
+        "end": 119
+      }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "transform",
+        "metric": "latency_ms",
+        "start": 0,
+        "end": 119
+      }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "warehouse",
+        "metric": "error_rate",
+        "start": 0,
+        "end": 119
+      }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "warehouse",
+        "metric": "latency_ms",
+        "start": 0,
+        "end": 119
+      }
+    },
+    {
+      "tool": "query_logs",
+      "args": {
+        "service": "transform",
+        "start": 62,
+        "end": 119,
+        "level": "ERROR",
+        "pattern": null
+      }
+    },
+    {
+      "tool": "get_recent_commits",
+      "args": {
+        "service": "transform",
+        "start": 34,
+        "end": 64
+      }
+    },
+    {
+      "tool": "get_config",
+      "args": {
+        "service": "transform",
+        "start": 34,
+        "end": 64
+      }
+    },
+    {
+      "tool": "get_recent_commits",
+      "args": {
+        "service": "queue",
+        "start": 34,
+        "end": 64
+      }
+    },
+    {
+      "tool": "get_config",
+      "args": {
+        "service": "queue",
+        "start": 34,
+        "end": 64
+      }
+    },
+    {
+      "tool": "get_recent_commits",
+      "args": {
+        "service": "ingestion",
+        "start": 34,
+        "end": 64
+      }
+    },
+    {
+      "tool": "get_config",
+      "args": {
+        "service": "ingestion",
+        "start": 34,
+        "end": 64
+      }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "transform",
+        "metric": "error_rate",
+        "start": 0,
+        "end": 63
+      }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "transform",
+        "metric": "latency_ms",
+        "start": 0,
+        "end": 63
+      }
+    }
+  ],
+  "ledger_size": 1230,
+  "status": "reported"
+}

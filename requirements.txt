@@ -1,3 +1,6 @@
 pydantic>=2
+langgraph
+google-genai
+python-dotenv
+streamlit
 pytest
-# milestone 2: langgraph, google-genai, fastapi, streamlit

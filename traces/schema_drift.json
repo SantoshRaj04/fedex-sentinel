@@ -1,0 +1,218 @@
+{
+  "brief": {
+    "is_incident": true,
+    "severity": "high",
+    "origin_service": "transform",
+    "affected_services": [
+      "transform",
+      "warehouse",
+      "api"
+    ],
+    "first_anomaly_ts": 90,
+    "metric_evidence": [
+      "metric:905",
+      "metric:917",
+      "metric:929"
+    ],
+    "reason": "Sustained anomaly in 3 service(s); earliest deviation at 'transform'."
+  },
+  "diagnosis": {
+    "root_cause_type": "config_change",
+    "service": "ingestion",
+    "summary": "Config Change on 'ingestion' broke 'transform' and propagated downstream.",
+    "causal_chain": [
+      {
+        "text": "Trigger: config change on 'ingestion' shortly before first anomaly (matching terms: field, schema, shipment, weight).",
+        "evidence_ids": [
+          "config:2"
+        ]
+      },
+      {
+        "text": "Propagation: dominant error pattern on 'transform': \"SchemaValidationError: missing required field 'shipment_weight_kg' in payload batch_id=N\" (30 occurrences).",
+        "evidence_ids": [
+          "log:93",
+          "log:97",
+          "log:99"
+        ]
+      },
+      {
+        "text": "Symptom: metrics deviate at 'transform' from t=90 and spread to warehouse, api.",
+        "evidence_ids": [
+          "metric:905",
+          "metric:929"
+        ]
+      }
+    ],
+    "confidence": 94,
+    "confidence_breakdown": {
+      "corroboration": 1.0,
+      "hypothesis_score": 0.933,
+      "margin": 0.88
+    },
+    "missing_evidence": [],
+    "alternatives": [
+      {
+        "type": "upstream_dependency",
+        "service": "transform",
+        "evidence_id": null,
+        "score": 0.05,
+        "overlap": []
+      }
+    ],
+    "verifier_notes": [
+      "All cited evidence_ids found in the tool-output ledger."
+    ]
+  },
+  "trace": [
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "api",
+        "metric": "error_rate",
+        "start": 0,
+        "end": 119
+      }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "api",
+        "metric": "latency_ms",
+        "start": 0,
+        "end": 119
+      }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "ingestion",
+        "metric": "error_rate",
+        "start": 0,
+        "end": 119
+      }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "ingestion",
+        "metric": "latency_ms",
+        "start": 0,
+        "end": 119
+      }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "queue",
+        "metric": "error_rate",
+        "start": 0,
+        "end": 119
+      }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "queue",
+        "metric": "latency_ms",
+        "start": 0,
+        "end": 119
+      }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "transform",
+        "metric": "error_rate",
+        "start": 0,
+        "end": 119
+      }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "transform",
+        "metric": "latency_ms",
+        "start": 0,
+        "end": 119
+      }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "warehouse",
+        "metric": "error_rate",
+        "start": 0,
+        "end": 119
+      }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "warehouse",
+        "metric": "latency_ms",
+        "start": 0,
+        "end": 119
+      }
+    },
+    {
+      "tool": "query_logs",
+      "args": {
+        "service": "transform",
+        "start": 88,
+        "end": 119,
+        "level": "ERROR",
+        "pattern": null
+      }
+    },
+    {
+      "tool": "get_recent_commits",
+      "args": {
+        "service": "transform",
+        "start": 60,
+        "end": 90
+      }
+    },
+    {
+      "tool": "get_config",
+      "args": {
+        "service": "transform",
+        "start": 60,
+        "end": 90
+      }
+    },
+    {
+      "tool": "get_recent_commits",
+      "args": {
+        "service": "queue",
+        "start": 60,
+        "end": 90
+      }
+    },
+    {
+      "tool": "get_config",
+      "args": {
+        "service": "queue",
+        "start": 60,
+        "end": 90
+      }
+    },
+    {
+      "tool": "get_recent_commits",
+      "args": {
+        "service": "ingestion",
+        "start": 60,
+        "end": 90
+      }
+    },
+    {
+      "tool": "get_config",
+      "args": {
+        "service": "ingestion",
+        "start": 60,
+        "end": 90
+      }
+    }
+  ],
+  "ledger_size": 1231,
+  "status": "reported"
+}

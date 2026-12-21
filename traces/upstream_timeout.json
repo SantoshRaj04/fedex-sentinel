@@ -1,0 +1,205 @@
+{
+  "brief": {
+    "is_incident": true,
+    "severity": "high",
+    "origin_service": "ingestion",
+    "affected_services": [
+      "ingestion",
+      "queue",
+      "transform",
+      "warehouse",
+      "api"
+    ],
+    "first_anomaly_ts": 90,
+    "metric_evidence": [
+      "metric:901",
+      "metric:913",
+      "metric:925",
+      "metric:937",
+      "metric:949"
+    ],
+    "reason": "Sustained anomaly in 5 service(s); earliest deviation at 'ingestion'."
+  },
+  "diagnosis": {
+    "root_cause_type": "upstream_dependency",
+    "service": "ingestion",
+    "summary": "External dependency failure at 'ingestion' (no internal change found) propagated downstream.",
+    "causal_chain": [
+      {
+        "text": "Trigger: external dependency failure signalled by errors (gateway, timed, timeout); no internal change found in the 30-min window.",
+        "evidence_ids": [
+          "log:91",
+          "log:97",
+          "log:99"
+        ]
+      },
+      {
+        "text": "Propagation: dominant error pattern on 'ingestion': \"TimeoutError: carrier_gateway request timed out after Ns batch_id=N\" (30 occurrences).",
+        "evidence_ids": [
+          "log:91",
+          "log:97",
+          "log:99"
+        ]
+      },
+      {
+        "text": "Symptom: metrics deviate at 'ingestion' from t=90 and spread to queue, transform, warehouse, api.",
+        "evidence_ids": [
+          "metric:901",
+          "metric:949"
+        ]
+      }
+    ],
+    "confidence": 62,
+    "confidence_breakdown": {
+      "corroboration": 0.67,
+      "hypothesis_score": 0.6,
+      "margin": 0.6
+    },
+    "missing_evidence": [
+      "No change event explains the failure; vendor/gateway-side telemetry needed to confirm.",
+      "No trace data showing the outbound call to the dependency."
+    ],
+    "alternatives": [],
+    "verifier_notes": [
+      "All cited evidence_ids found in the tool-output ledger."
+    ]
+  },
+  "trace": [
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "api",
+        "metric": "error_rate",
+        "start": 0,
+        "end": 119
+      }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "api",
+        "metric": "latency_ms",
+        "start": 0,
+        "end": 119
+      }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "ingestion",
+        "metric": "error_rate",
+        "start": 0,
+        "end": 119
+      }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "ingestion",
+        "metric": "latency_ms",
+        "start": 0,
+        "end": 119
+      }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "queue",
+        "metric": "error_rate",
+        "start": 0,
+        "end": 119
+      }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "queue",
+        "metric": "latency_ms",
+        "start": 0,
+        "end": 119
+      }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "transform",
+        "metric": "error_rate",
+        "start": 0,
+        "end": 119
+      }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "transform",
+        "metric": "latency_ms",
+        "start": 0,
+        "end": 119
+      }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "warehouse",
+        "metric": "error_rate",
+        "start": 0,
+        "end": 119
+      }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "warehouse",
+        "metric": "latency_ms",
+        "start": 0,
+        "end": 119
+      }
+    },
+    {
+      "tool": "query_logs",
+      "args": {
+        "service": "ingestion",
+        "start": 88,
+        "end": 119,
+        "level": "ERROR",
+        "pattern": null
+      }
+    },
+    {
+      "tool": "get_recent_commits",
+      "args": {
+        "service": "ingestion",
+        "start": 60,
+        "end": 90
+      }
+    },
+    {
+      "tool": "get_config",
+      "args": {
+        "service": "ingestion",
+        "start": 60,
+        "end": 90
+      }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "ingestion",
+        "metric": "error_rate",
+        "start": 0,
+        "end": 89
+      }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "ingestion",
+        "metric": "latency_ms",
+        "start": 0,
+        "end": 89
+      }
+    }
+  ],
+  "ledger_size": 1230,
+  "status": "reported"
+}

@@ -1,5 +1,5 @@
 {
-  "model": "gemini-4-hydrogen",
+  "model": "gemini-3.5-flash-lite",
   "temperature": 0.0,
   "seed": 42,
   "prompt_hash": "ae936d3f36c3841cb1e1473321a6fef973a45fc2fc0ad56bddca0f4bfa6b8bb7",
@@ -2970,6 +2970,2715 @@
       "task": "write_summary",
       "mode": "fallback_no_key",
       "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "ae936d3f36c3841cb1e1473321a6fef973a45fc2fc0ad56bddca0f4bfa6b8bb7"
+    },
+    {
+      "timestamp": "2026-12-20T14:15:02.581998+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_error",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-21T02:54:28.053776+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-21T02:54:33.345026+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "7cc05bc8176cf29655716a949da86d75c548a71190ed52d5e57b16fbda5867b4"
+    },
+    {
+      "timestamp": "2026-12-21T02:57:08.314990+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-21T02:57:14.194370+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "7cc05bc8176cf29655716a949da86d75c548a71190ed52d5e57b16fbda5867b4"
+    },
+    {
+      "timestamp": "2026-12-21T02:57:17.966816+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "5609c53d3d4ba99d709579895b45fb46c70412916e3c07a37f6d469c18bb9f6d"
+    },
+    {
+      "timestamp": "2026-12-21T02:57:20.213119+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "5960c2cc91473f20f4fb51414cd49c483fab995e46abcf940ba6abc9494de5f0"
+    },
+    {
+      "timestamp": "2026-12-21T02:57:24.526347+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "b9e26f5d982f9cb461374994acae548210fa83310f2c6c5768e5c19011616dcd"
+    },
+    {
+      "timestamp": "2026-12-21T02:57:29.713168+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "ed5a581b049308ab5f9197aeb1f9f4319fc90665460912ac8df22dd09eeac56c"
+    },
+    {
+      "timestamp": "2026-12-21T02:57:34.740299+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "a43a050328169e278edc93dfedb040b5739458b5987099742d327469a1ff1d20"
+    },
+    {
+      "timestamp": "2026-12-21T02:57:37.415068+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "42cacd0d8b38478b15367ac30dbedac2142284154e822db9ea95d995452a7ac8"
+    },
+    {
+      "timestamp": "2026-12-21T02:57:46.405143+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "7324e38c6436e20fbc73c3606e5f1dd9b2e49558c31a9ba37b071a5aded642aa"
+    },
+    {
+      "timestamp": "2026-12-21T02:57:55.125472+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8e0b66dbd999e852d6f9ad0f341049f22862a00a687995e41b9a221622521347"
+    },
+    {
+      "timestamp": "2026-12-21T02:58:01.581862+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-21T02:58:08.575986+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "7cc05bc8176cf29655716a949da86d75c548a71190ed52d5e57b16fbda5867b4"
+    },
+    {
+      "timestamp": "2026-12-21T02:58:11.670645+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "1b77d110f82ec74de5e22e632f362084c646ea3e41c3cb5d04708e2b75bbac6c"
+    },
+    {
+      "timestamp": "2026-12-21T02:58:17.929448+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "b1bcfbc3dca78256962eb14db8326c1f6d1a231612d878b95b6f3629d19338ad"
+    },
+    {
+      "timestamp": "2026-12-21T02:58:22.859437+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "00fb3c1e1d9155e5443b16d086322090d4ff99fe601e7bd7e50be068017cce2e"
+    },
+    {
+      "timestamp": "2026-12-21T02:58:27.449733+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "a16fbc9a5bff1cdd5867f15b551118c0bf64b2d06244e431315f3d34b687ea7f"
+    },
+    {
+      "timestamp": "2026-12-21T02:58:32.870408+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-21T02:58:38.268594+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "7cc05bc8176cf29655716a949da86d75c548a71190ed52d5e57b16fbda5867b4"
+    },
+    {
+      "timestamp": "2026-12-21T02:58:43.682424+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "00fb3c1e1d9155e5443b16d086322090d4ff99fe601e7bd7e50be068017cce2e"
+    },
+    {
+      "timestamp": "2026-12-21T02:58:48.751412+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "a16fbc9a5bff1cdd5867f15b551118c0bf64b2d06244e431315f3d34b687ea7f"
+    },
+    {
+      "timestamp": "2026-12-21T02:58:53.560838+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-21T02:58:59.045221+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "7cc05bc8176cf29655716a949da86d75c548a71190ed52d5e57b16fbda5867b4"
+    },
+    {
+      "timestamp": "2026-12-21T02:59:04.473950+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-21T02:59:09.230817+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "7cc05bc8176cf29655716a949da86d75c548a71190ed52d5e57b16fbda5867b4"
+    },
+    {
+      "timestamp": "2026-12-21T02:59:14.847993+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-21T02:59:19.993919+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "7cc05bc8176cf29655716a949da86d75c548a71190ed52d5e57b16fbda5867b4"
+    },
+    {
+      "timestamp": "2026-12-21T02:59:24.974768+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-21T02:59:30.130521+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "7cc05bc8176cf29655716a949da86d75c548a71190ed52d5e57b16fbda5867b4"
+    },
+    {
+      "timestamp": "2026-12-21T02:59:34.907008+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "1b77d110f82ec74de5e22e632f362084c646ea3e41c3cb5d04708e2b75bbac6c"
+    },
+    {
+      "timestamp": "2026-12-21T02:59:40.765577+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "b1bcfbc3dca78256962eb14db8326c1f6d1a231612d878b95b6f3629d19338ad"
+    },
+    {
+      "timestamp": "2026-12-21T02:59:45.529369+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "1b77d110f82ec74de5e22e632f362084c646ea3e41c3cb5d04708e2b75bbac6c"
+    },
+    {
+      "timestamp": "2026-12-21T03:00:25.495364+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "b1bcfbc3dca78256962eb14db8326c1f6d1a231612d878b95b6f3629d19338ad"
+    },
+    {
+      "timestamp": "2026-12-21T03:00:30.086738+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "00fb3c1e1d9155e5443b16d086322090d4ff99fe601e7bd7e50be068017cce2e"
+    },
+    {
+      "timestamp": "2026-12-21T03:00:34.408475+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "a16fbc9a5bff1cdd5867f15b551118c0bf64b2d06244e431315f3d34b687ea7f"
+    },
+    {
+      "timestamp": "2026-12-21T03:01:12.049063+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "00fb3c1e1d9155e5443b16d086322090d4ff99fe601e7bd7e50be068017cce2e"
+    },
+    {
+      "timestamp": "2026-12-21T03:01:16.701111+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "a16fbc9a5bff1cdd5867f15b551118c0bf64b2d06244e431315f3d34b687ea7f"
+    },
+    {
+      "timestamp": "2026-12-21T03:01:21.862500+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "5609c53d3d4ba99d709579895b45fb46c70412916e3c07a37f6d469c18bb9f6d"
+    },
+    {
+      "timestamp": "2026-12-21T03:01:24.361392+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "5960c2cc91473f20f4fb51414cd49c483fab995e46abcf940ba6abc9494de5f0"
+    },
+    {
+      "timestamp": "2026-12-21T03:02:02.958527+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "5609c53d3d4ba99d709579895b45fb46c70412916e3c07a37f6d469c18bb9f6d"
+    },
+    {
+      "timestamp": "2026-12-21T03:02:08.247626+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "eab7458605b595dae79bddba2eb381658fef15f1b4509a1ecc54e229504a10b2"
+    },
+    {
+      "timestamp": "2026-12-21T03:02:12.376962+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "b9e26f5d982f9cb461374994acae548210fa83310f2c6c5768e5c19011616dcd"
+    },
+    {
+      "timestamp": "2026-12-21T03:02:16.829694+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "ed5a581b049308ab5f9197aeb1f9f4319fc90665460912ac8df22dd09eeac56c"
+    },
+    {
+      "timestamp": "2026-12-21T03:02:21.850210+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "b9e26f5d982f9cb461374994acae548210fa83310f2c6c5768e5c19011616dcd"
+    },
+    {
+      "timestamp": "2026-12-21T03:02:27.099990+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "ed5a581b049308ab5f9197aeb1f9f4319fc90665460912ac8df22dd09eeac56c"
+    },
+    {
+      "timestamp": "2026-12-21T03:02:32.104783+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "a43a050328169e278edc93dfedb040b5739458b5987099742d327469a1ff1d20"
+    },
+    {
+      "timestamp": "2026-12-21T03:02:34.369278+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "42cacd0d8b38478b15367ac30dbedac2142284154e822db9ea95d995452a7ac8"
+    },
+    {
+      "timestamp": "2026-12-21T03:02:39.379905+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "a43a050328169e278edc93dfedb040b5739458b5987099742d327469a1ff1d20"
+    },
+    {
+      "timestamp": "2026-12-21T03:02:44.009061+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "5438900535acb9a51746880e06107fbe9a531745e7e1039f681a187cb6442edf"
+    },
+    {
+      "timestamp": "2026-12-21T03:02:51.473933+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "7324e38c6436e20fbc73c3606e5f1dd9b2e49558c31a9ba37b071a5aded642aa"
+    },
+    {
+      "timestamp": "2026-12-21T03:02:55.163926+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8e0b66dbd999e852d6f9ad0f341049f22862a00a687995e41b9a221622521347"
+    },
+    {
+      "timestamp": "2026-12-21T03:02:59.433493+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "7324e38c6436e20fbc73c3606e5f1dd9b2e49558c31a9ba37b071a5aded642aa"
+    },
+    {
+      "timestamp": "2026-12-21T03:03:03.429295+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8e0b66dbd999e852d6f9ad0f341049f22862a00a687995e41b9a221622521347"
+    },
+    {
+      "timestamp": "2026-12-21T03:03:06.298746+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "20dc6fa9bf7583dd733a4d97737e125e25d4632554cb245b222f56d89b0dccfc"
+    },
+    {
+      "timestamp": "2026-12-21T03:03:10.441774+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3266cff08ea63ef3271a84d409ff3f27cfb6c1b18a145ee197eab6d50fe7fd8b"
+    },
+    {
+      "timestamp": "2026-12-21T03:03:12.917852+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "20dc6fa9bf7583dd733a4d97737e125e25d4632554cb245b222f56d89b0dccfc"
+    },
+    {
+      "timestamp": "2026-12-21T03:03:17.577162+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3266cff08ea63ef3271a84d409ff3f27cfb6c1b18a145ee197eab6d50fe7fd8b"
+    },
+    {
+      "timestamp": "2026-12-21T03:03:56.428871+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "64836431fa2053e185f2d8ef2d2ffa602415767b98252656e79a26a2451be47a"
+    },
+    {
+      "timestamp": "2026-12-21T03:04:01.392382+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "e2e92b713052d9903e8348a812fdcda03021c39a3d7bda8ba7d6983c7b9b4e50"
+    },
+    {
+      "timestamp": "2026-12-21T03:04:05.970599+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "64836431fa2053e185f2d8ef2d2ffa602415767b98252656e79a26a2451be47a"
+    },
+    {
+      "timestamp": "2026-12-21T03:04:10.994368+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "e2e92b713052d9903e8348a812fdcda03021c39a3d7bda8ba7d6983c7b9b4e50"
+    },
+    {
+      "timestamp": "2026-12-21T03:04:15.806663+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "6939632d1da379177a4ba04d95cd26d5cf1e028dc1615549490dbb5aa5e8001c"
+    },
+    {
+      "timestamp": "2026-12-21T03:04:18.133086+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "9f6d30da05051da69b8233ea6842d481054cfcec37749aa9aaa93812e2f22515"
+    },
+    {
+      "timestamp": "2026-12-21T03:04:22.537319+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "6939632d1da379177a4ba04d95cd26d5cf1e028dc1615549490dbb5aa5e8001c"
+    },
+    {
+      "timestamp": "2026-12-21T03:04:26.605848+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "136437013e69f7100d71ff7b6960f12c277b334e9868a4e1b4c9f8a43f564267"
+    },
+    {
+      "timestamp": "2026-12-21T03:08:59.067967+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-21T03:09:01.388285+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "7cc05bc8176cf29655716a949da86d75c548a71190ed52d5e57b16fbda5867b4"
+    },
+    {
+      "timestamp": "2026-12-21T03:09:03.875242+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "5609c53d3d4ba99d709579895b45fb46c70412916e3c07a37f6d469c18bb9f6d"
+    },
+    {
+      "timestamp": "2026-12-21T03:09:06.417192+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "eab7458605b595dae79bddba2eb381658fef15f1b4509a1ecc54e229504a10b2"
+    },
+    {
+      "timestamp": "2026-12-21T03:09:08.740874+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "b9e26f5d982f9cb461374994acae548210fa83310f2c6c5768e5c19011616dcd"
+    },
+    {
+      "timestamp": "2026-12-21T03:09:10.778158+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "ed5a581b049308ab5f9197aeb1f9f4319fc90665460912ac8df22dd09eeac56c"
+    },
+    {
+      "timestamp": "2026-12-21T03:09:13.663243+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "a43a050328169e278edc93dfedb040b5739458b5987099742d327469a1ff1d20"
+    },
+    {
+      "timestamp": "2026-12-21T03:09:15.976547+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "42cacd0d8b38478b15367ac30dbedac2142284154e822db9ea95d995452a7ac8"
+    },
+    {
+      "timestamp": "2026-12-21T03:09:18.456683+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "7324e38c6436e20fbc73c3606e5f1dd9b2e49558c31a9ba37b071a5aded642aa"
+    },
+    {
+      "timestamp": "2026-12-21T03:09:20.394658+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8e0b66dbd999e852d6f9ad0f341049f22862a00a687995e41b9a221622521347"
+    },
+    {
+      "timestamp": "2026-12-21T03:09:22.717799+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-21T03:09:24.726889+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "7cc05bc8176cf29655716a949da86d75c548a71190ed52d5e57b16fbda5867b4"
+    },
+    {
+      "timestamp": "2026-12-21T03:09:27.186493+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "1b77d110f82ec74de5e22e632f362084c646ea3e41c3cb5d04708e2b75bbac6c"
+    },
+    {
+      "timestamp": "2026-12-21T03:09:29.217568+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "b1bcfbc3dca78256962eb14db8326c1f6d1a231612d878b95b6f3629d19338ad"
+    },
+    {
+      "timestamp": "2026-12-21T03:09:31.347859+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "00fb3c1e1d9155e5443b16d086322090d4ff99fe601e7bd7e50be068017cce2e"
+    },
+    {
+      "timestamp": "2026-12-21T03:09:33.417631+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "a16fbc9a5bff1cdd5867f15b551118c0bf64b2d06244e431315f3d34b687ea7f"
+    },
+    {
+      "timestamp": "2026-12-21T03:09:35.690392+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-21T03:09:37.968492+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "7cc05bc8176cf29655716a949da86d75c548a71190ed52d5e57b16fbda5867b4"
+    },
+    {
+      "timestamp": "2026-12-21T03:09:40.329028+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "00fb3c1e1d9155e5443b16d086322090d4ff99fe601e7bd7e50be068017cce2e"
+    },
+    {
+      "timestamp": "2026-12-21T03:09:42.369265+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "a16fbc9a5bff1cdd5867f15b551118c0bf64b2d06244e431315f3d34b687ea7f"
+    },
+    {
+      "timestamp": "2026-12-21T03:09:44.659234+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-21T03:09:47.301007+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "7cc05bc8176cf29655716a949da86d75c548a71190ed52d5e57b16fbda5867b4"
+    },
+    {
+      "timestamp": "2026-12-21T03:09:49.786714+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-21T03:09:52.068674+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "7cc05bc8176cf29655716a949da86d75c548a71190ed52d5e57b16fbda5867b4"
+    },
+    {
+      "timestamp": "2026-12-21T03:09:54.537833+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-21T03:09:56.808545+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "7cc05bc8176cf29655716a949da86d75c548a71190ed52d5e57b16fbda5867b4"
+    },
+    {
+      "timestamp": "2026-12-21T03:09:58.932799+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-21T03:10:01.144468+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "7cc05bc8176cf29655716a949da86d75c548a71190ed52d5e57b16fbda5867b4"
+    },
+    {
+      "timestamp": "2026-12-21T03:10:03.807950+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "1b77d110f82ec74de5e22e632f362084c646ea3e41c3cb5d04708e2b75bbac6c"
+    },
+    {
+      "timestamp": "2026-12-21T03:10:05.902449+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "b1bcfbc3dca78256962eb14db8326c1f6d1a231612d878b95b6f3629d19338ad"
+    },
+    {
+      "timestamp": "2026-12-21T03:10:08.133690+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "1b77d110f82ec74de5e22e632f362084c646ea3e41c3cb5d04708e2b75bbac6c"
+    },
+    {
+      "timestamp": "2026-12-21T03:10:46.042685+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "b1bcfbc3dca78256962eb14db8326c1f6d1a231612d878b95b6f3629d19338ad"
+    },
+    {
+      "timestamp": "2026-12-21T03:10:49.944468+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "00fb3c1e1d9155e5443b16d086322090d4ff99fe601e7bd7e50be068017cce2e"
+    },
+    {
+      "timestamp": "2026-12-21T03:10:54.364992+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "a16fbc9a5bff1cdd5867f15b551118c0bf64b2d06244e431315f3d34b687ea7f"
+    },
+    {
+      "timestamp": "2026-12-21T03:10:59.012787+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "00fb3c1e1d9155e5443b16d086322090d4ff99fe601e7bd7e50be068017cce2e"
+    },
+    {
+      "timestamp": "2026-12-21T03:11:02.724380+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "a16fbc9a5bff1cdd5867f15b551118c0bf64b2d06244e431315f3d34b687ea7f"
+    },
+    {
+      "timestamp": "2026-12-21T03:11:06.908168+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "5609c53d3d4ba99d709579895b45fb46c70412916e3c07a37f6d469c18bb9f6d"
+    },
+    {
+      "timestamp": "2026-12-21T03:11:12.317497+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "eab7458605b595dae79bddba2eb381658fef15f1b4509a1ecc54e229504a10b2"
+    },
+    {
+      "timestamp": "2026-12-21T03:11:16.837313+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "5609c53d3d4ba99d709579895b45fb46c70412916e3c07a37f6d469c18bb9f6d"
+    },
+    {
+      "timestamp": "2026-12-21T03:11:21.806869+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "eab7458605b595dae79bddba2eb381658fef15f1b4509a1ecc54e229504a10b2"
+    },
+    {
+      "timestamp": "2026-12-21T03:11:26.340551+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "b9e26f5d982f9cb461374994acae548210fa83310f2c6c5768e5c19011616dcd"
+    },
+    {
+      "timestamp": "2026-12-21T03:11:30.144260+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "ed5a581b049308ab5f9197aeb1f9f4319fc90665460912ac8df22dd09eeac56c"
+    },
+    {
+      "timestamp": "2026-12-21T03:12:07.963832+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "b9e26f5d982f9cb461374994acae548210fa83310f2c6c5768e5c19011616dcd"
+    },
+    {
+      "timestamp": "2026-12-21T03:12:12.024963+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "ed5a581b049308ab5f9197aeb1f9f4319fc90665460912ac8df22dd09eeac56c"
+    },
+    {
+      "timestamp": "2026-12-21T03:12:17.157974+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "a43a050328169e278edc93dfedb040b5739458b5987099742d327469a1ff1d20"
+    },
+    {
+      "timestamp": "2026-12-21T03:12:21.610690+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "5438900535acb9a51746880e06107fbe9a531745e7e1039f681a187cb6442edf"
+    },
+    {
+      "timestamp": "2026-12-21T03:12:27.004314+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "a43a050328169e278edc93dfedb040b5739458b5987099742d327469a1ff1d20"
+    },
+    {
+      "timestamp": "2026-12-21T03:12:29.436605+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "42cacd0d8b38478b15367ac30dbedac2142284154e822db9ea95d995452a7ac8"
+    },
+    {
+      "timestamp": "2026-12-21T03:12:34.340658+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "7324e38c6436e20fbc73c3606e5f1dd9b2e49558c31a9ba37b071a5aded642aa"
+    },
+    {
+      "timestamp": "2026-12-21T03:12:38.253183+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8e0b66dbd999e852d6f9ad0f341049f22862a00a687995e41b9a221622521347"
+    },
+    {
+      "timestamp": "2026-12-21T03:12:42.819254+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "7324e38c6436e20fbc73c3606e5f1dd9b2e49558c31a9ba37b071a5aded642aa"
+    },
+    {
+      "timestamp": "2026-12-21T03:12:46.307926+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8e0b66dbd999e852d6f9ad0f341049f22862a00a687995e41b9a221622521347"
+    },
+    {
+      "timestamp": "2026-12-21T03:12:48.782083+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "20dc6fa9bf7583dd733a4d97737e125e25d4632554cb245b222f56d89b0dccfc"
+    },
+    {
+      "timestamp": "2026-12-21T03:12:53.508747+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3266cff08ea63ef3271a84d409ff3f27cfb6c1b18a145ee197eab6d50fe7fd8b"
+    },
+    {
+      "timestamp": "2026-12-21T03:12:56.481579+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "20dc6fa9bf7583dd733a4d97737e125e25d4632554cb245b222f56d89b0dccfc"
+    },
+    {
+      "timestamp": "2026-12-21T03:13:00.762059+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3266cff08ea63ef3271a84d409ff3f27cfb6c1b18a145ee197eab6d50fe7fd8b"
+    },
+    {
+      "timestamp": "2026-12-21T03:13:04.756010+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "64836431fa2053e185f2d8ef2d2ffa602415767b98252656e79a26a2451be47a"
+    },
+    {
+      "timestamp": "2026-12-21T03:13:06.810250+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "e2e92b713052d9903e8348a812fdcda03021c39a3d7bda8ba7d6983c7b9b4e50"
+    },
+    {
+      "timestamp": "2026-12-21T03:13:09.630483+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "64836431fa2053e185f2d8ef2d2ffa602415767b98252656e79a26a2451be47a"
+    },
+    {
+      "timestamp": "2026-12-21T03:13:11.935350+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "65236934260460dd1c98a38c57d4cede710366f22c7dfe5b240fd65df007aa10"
+    },
+    {
+      "timestamp": "2026-12-21T03:13:14.870156+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "6939632d1da379177a4ba04d95cd26d5cf1e028dc1615549490dbb5aa5e8001c"
+    },
+    {
+      "timestamp": "2026-12-21T03:13:17.140894+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "136437013e69f7100d71ff7b6960f12c277b334e9868a4e1b4c9f8a43f564267"
+    },
+    {
+      "timestamp": "2026-12-21T03:13:19.378199+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "6939632d1da379177a4ba04d95cd26d5cf1e028dc1615549490dbb5aa5e8001c"
+    },
+    {
+      "timestamp": "2026-12-21T03:13:21.322762+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "136437013e69f7100d71ff7b6960f12c277b334e9868a4e1b4c9f8a43f564267"
+    },
+    {
+      "timestamp": "2026-12-21T03:31:26.445237+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "6939632d1da379177a4ba04d95cd26d5cf1e028dc1615549490dbb5aa5e8001c"
+    },
+    {
+      "timestamp": "2026-12-21T03:31:29.315482+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "9f6d30da05051da69b8233ea6842d481054cfcec37749aa9aaa93812e2f22515"
+    },
+    {
+      "timestamp": "2026-12-21T03:41:28.984358+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-21T03:42:06.719414+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "7cc05bc8176cf29655716a949da86d75c548a71190ed52d5e57b16fbda5867b4"
+    },
+    {
+      "timestamp": "2026-12-21T03:48:40.691022+00:00",
+      "task": "propose_hypotheses",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "6939632d1da379177a4ba04d95cd26d5cf1e028dc1615549490dbb5aa5e8001c"
+    },
+    {
+      "timestamp": "2026-12-21T03:48:44.242202+00:00",
+      "task": "write_summary",
+      "mode": "llm",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "9f6d30da05051da69b8233ea6842d481054cfcec37749aa9aaa93812e2f22515"
+    },
+    {
+      "timestamp": "2026-12-21T13:48:33.963549+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-21T13:48:34.004518+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3c18fe78e4db8c9d01444ba71dfe5c945b63f38bc5d1730cc566bbdc45b841d0"
+    },
+    {
+      "timestamp": "2026-12-21T13:48:34.140450+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "1b77d110f82ec74de5e22e632f362084c646ea3e41c3cb5d04708e2b75bbac6c"
+    },
+    {
+      "timestamp": "2026-12-21T13:48:34.164497+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "b0a45f914dc0f21e8c893aaa6975b6b78eff266b738de492d6ae72bfb5c06b50"
+    },
+    {
+      "timestamp": "2026-12-21T13:48:34.288379+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "00fb3c1e1d9155e5443b16d086322090d4ff99fe601e7bd7e50be068017cce2e"
+    },
+    {
+      "timestamp": "2026-12-21T13:48:34.315064+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3d80386df53f2748e937f0932985e88230193767a219ca9f5c398a0295af20c8"
+    },
+    {
+      "timestamp": "2026-12-21T13:48:34.569998+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "5609c53d3d4ba99d709579895b45fb46c70412916e3c07a37f6d469c18bb9f6d"
+    },
+    {
+      "timestamp": "2026-12-21T13:48:34.591825+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "0376b0e9707e0461e83310a7fc55ef54abd3c209dc0c65a35c1dd6dcf48ddc94"
+    },
+    {
+      "timestamp": "2026-12-21T13:48:34.709992+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "b9e26f5d982f9cb461374994acae548210fa83310f2c6c5768e5c19011616dcd"
+    },
+    {
+      "timestamp": "2026-12-21T13:48:34.730964+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "ac18f7c3bb9ff7fa99d4d52a75619fc773a1b9506966f0c76bad777613cf6706"
+    },
+    {
+      "timestamp": "2026-12-21T13:48:34.874578+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "a43a050328169e278edc93dfedb040b5739458b5987099742d327469a1ff1d20"
+    },
+    {
+      "timestamp": "2026-12-21T13:48:34.907113+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "9e4d014fbfc63d940c2e79ca65feb9aee20e4e7b5d3f1e86cb57b6594266b624"
+    },
+    {
+      "timestamp": "2026-12-21T13:48:35.070598+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "7324e38c6436e20fbc73c3606e5f1dd9b2e49558c31a9ba37b071a5aded642aa"
+    },
+    {
+      "timestamp": "2026-12-21T13:48:35.093220+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "770f442432e8ff50ab0d37c034f2e22d17aaff59f86b6e86d73248a59f194235"
+    },
+    {
+      "timestamp": "2026-12-21T13:48:35.454529+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "20dc6fa9bf7583dd733a4d97737e125e25d4632554cb245b222f56d89b0dccfc"
+    },
+    {
+      "timestamp": "2026-12-21T13:48:35.586407+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "29540d074936004663adb57ac2a0cc6709850dc310ba7392818239580d880d8f"
+    },
+    {
+      "timestamp": "2026-12-21T13:48:35.736537+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "64836431fa2053e185f2d8ef2d2ffa602415767b98252656e79a26a2451be47a"
+    },
+    {
+      "timestamp": "2026-12-21T13:48:35.760904+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "c9db153eb0e41fb15911de741f641aa7bd5ed78d6b1e9e2aad87d5559367080a"
+    },
+    {
+      "timestamp": "2026-12-21T13:48:35.873841+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "6939632d1da379177a4ba04d95cd26d5cf1e028dc1615549490dbb5aa5e8001c"
+    },
+    {
+      "timestamp": "2026-12-21T13:48:35.904135+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "ae936d3f36c3841cb1e1473321a6fef973a45fc2fc0ad56bddca0f4bfa6b8bb7"
+    },
+    {
+      "timestamp": "2026-12-21T16:04:09.902948+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-21T16:04:09.976736+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3c18fe78e4db8c9d01444ba71dfe5c945b63f38bc5d1730cc566bbdc45b841d0"
+    },
+    {
+      "timestamp": "2026-12-21T16:04:10.248435+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "1b77d110f82ec74de5e22e632f362084c646ea3e41c3cb5d04708e2b75bbac6c"
+    },
+    {
+      "timestamp": "2026-12-21T16:04:10.291989+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "b0a45f914dc0f21e8c893aaa6975b6b78eff266b738de492d6ae72bfb5c06b50"
+    },
+    {
+      "timestamp": "2026-12-21T16:04:10.512121+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "00fb3c1e1d9155e5443b16d086322090d4ff99fe601e7bd7e50be068017cce2e"
+    },
+    {
+      "timestamp": "2026-12-21T16:04:10.545689+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3d80386df53f2748e937f0932985e88230193767a219ca9f5c398a0295af20c8"
+    },
+    {
+      "timestamp": "2026-12-21T16:04:10.973468+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "5609c53d3d4ba99d709579895b45fb46c70412916e3c07a37f6d469c18bb9f6d"
+    },
+    {
+      "timestamp": "2026-12-21T16:04:11.015568+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "0376b0e9707e0461e83310a7fc55ef54abd3c209dc0c65a35c1dd6dcf48ddc94"
+    },
+    {
+      "timestamp": "2026-12-21T16:04:11.209159+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "b9e26f5d982f9cb461374994acae548210fa83310f2c6c5768e5c19011616dcd"
+    },
+    {
+      "timestamp": "2026-12-21T16:04:11.243063+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "ac18f7c3bb9ff7fa99d4d52a75619fc773a1b9506966f0c76bad777613cf6706"
+    },
+    {
+      "timestamp": "2026-12-21T16:04:11.583201+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "a43a050328169e278edc93dfedb040b5739458b5987099742d327469a1ff1d20"
+    },
+    {
+      "timestamp": "2026-12-21T16:04:11.619737+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "9e4d014fbfc63d940c2e79ca65feb9aee20e4e7b5d3f1e86cb57b6594266b624"
+    },
+    {
+      "timestamp": "2026-12-21T16:04:11.812216+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "7324e38c6436e20fbc73c3606e5f1dd9b2e49558c31a9ba37b071a5aded642aa"
+    },
+    {
+      "timestamp": "2026-12-21T16:04:11.848168+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "770f442432e8ff50ab0d37c034f2e22d17aaff59f86b6e86d73248a59f194235"
+    },
+    {
+      "timestamp": "2026-12-21T16:04:12.083814+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "20dc6fa9bf7583dd733a4d97737e125e25d4632554cb245b222f56d89b0dccfc"
+    },
+    {
+      "timestamp": "2026-12-21T16:04:12.116952+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "29540d074936004663adb57ac2a0cc6709850dc310ba7392818239580d880d8f"
+    },
+    {
+      "timestamp": "2026-12-21T16:04:12.364981+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "64836431fa2053e185f2d8ef2d2ffa602415767b98252656e79a26a2451be47a"
+    },
+    {
+      "timestamp": "2026-12-21T16:04:12.410309+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "c9db153eb0e41fb15911de741f641aa7bd5ed78d6b1e9e2aad87d5559367080a"
+    },
+    {
+      "timestamp": "2026-12-21T16:04:12.598275+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "6939632d1da379177a4ba04d95cd26d5cf1e028dc1615549490dbb5aa5e8001c"
+    },
+    {
+      "timestamp": "2026-12-21T16:04:12.637540+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-4-hydrogen",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "ae936d3f36c3841cb1e1473321a6fef973a45fc2fc0ad56bddca0f4bfa6b8bb7"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:01.426733+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:01.439277+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3c18fe78e4db8c9d01444ba71dfe5c945b63f38bc5d1730cc566bbdc45b841d0"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:01.563911+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "1b77d110f82ec74de5e22e632f362084c646ea3e41c3cb5d04708e2b75bbac6c"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:01.627050+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "b0a45f914dc0f21e8c893aaa6975b6b78eff266b738de492d6ae72bfb5c06b50"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:01.760650+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "00fb3c1e1d9155e5443b16d086322090d4ff99fe601e7bd7e50be068017cce2e"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:01.795392+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3d80386df53f2748e937f0932985e88230193767a219ca9f5c398a0295af20c8"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:02.204668+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "5609c53d3d4ba99d709579895b45fb46c70412916e3c07a37f6d469c18bb9f6d"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:02.231820+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "0376b0e9707e0461e83310a7fc55ef54abd3c209dc0c65a35c1dd6dcf48ddc94"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:02.366341+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "b9e26f5d982f9cb461374994acae548210fa83310f2c6c5768e5c19011616dcd"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:02.394814+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "ac18f7c3bb9ff7fa99d4d52a75619fc773a1b9506966f0c76bad777613cf6706"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:02.593148+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "a43a050328169e278edc93dfedb040b5739458b5987099742d327469a1ff1d20"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:02.615757+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "9e4d014fbfc63d940c2e79ca65feb9aee20e4e7b5d3f1e86cb57b6594266b624"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:02.816452+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "7324e38c6436e20fbc73c3606e5f1dd9b2e49558c31a9ba37b071a5aded642aa"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:02.838160+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "770f442432e8ff50ab0d37c034f2e22d17aaff59f86b6e86d73248a59f194235"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:02.992136+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "20dc6fa9bf7583dd733a4d97737e125e25d4632554cb245b222f56d89b0dccfc"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:03.015241+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "29540d074936004663adb57ac2a0cc6709850dc310ba7392818239580d880d8f"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:03.227456+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "64836431fa2053e185f2d8ef2d2ffa602415767b98252656e79a26a2451be47a"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:03.257449+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "c9db153eb0e41fb15911de741f641aa7bd5ed78d6b1e9e2aad87d5559367080a"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:03.441336+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "6939632d1da379177a4ba04d95cd26d5cf1e028dc1615549490dbb5aa5e8001c"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:03.475522+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "ae936d3f36c3841cb1e1473321a6fef973a45fc2fc0ad56bddca0f4bfa6b8bb7"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:05.661172+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:05.690243+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3c18fe78e4db8c9d01444ba71dfe5c945b63f38bc5d1730cc566bbdc45b841d0"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:05.985500+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "5609c53d3d4ba99d709579895b45fb46c70412916e3c07a37f6d469c18bb9f6d"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:06.023829+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "0376b0e9707e0461e83310a7fc55ef54abd3c209dc0c65a35c1dd6dcf48ddc94"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:06.288126+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "b9e26f5d982f9cb461374994acae548210fa83310f2c6c5768e5c19011616dcd"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:06.326085+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "ac18f7c3bb9ff7fa99d4d52a75619fc773a1b9506966f0c76bad777613cf6706"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:06.795667+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "a43a050328169e278edc93dfedb040b5739458b5987099742d327469a1ff1d20"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:06.854728+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "9e4d014fbfc63d940c2e79ca65feb9aee20e4e7b5d3f1e86cb57b6594266b624"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:07.485215+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "7324e38c6436e20fbc73c3606e5f1dd9b2e49558c31a9ba37b071a5aded642aa"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:07.521704+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "770f442432e8ff50ab0d37c034f2e22d17aaff59f86b6e86d73248a59f194235"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:08.395277+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:08.686676+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3c18fe78e4db8c9d01444ba71dfe5c945b63f38bc5d1730cc566bbdc45b841d0"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:09.955306+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "1b77d110f82ec74de5e22e632f362084c646ea3e41c3cb5d04708e2b75bbac6c"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:10.012658+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "b0a45f914dc0f21e8c893aaa6975b6b78eff266b738de492d6ae72bfb5c06b50"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:10.540562+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "00fb3c1e1d9155e5443b16d086322090d4ff99fe601e7bd7e50be068017cce2e"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:10.584657+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3d80386df53f2748e937f0932985e88230193767a219ca9f5c398a0295af20c8"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:11.254965+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:11.339377+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3c18fe78e4db8c9d01444ba71dfe5c945b63f38bc5d1730cc566bbdc45b841d0"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:13.115216+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "00fb3c1e1d9155e5443b16d086322090d4ff99fe601e7bd7e50be068017cce2e"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:13.413870+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3d80386df53f2748e937f0932985e88230193767a219ca9f5c398a0295af20c8"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:14.328363+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:14.412345+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3c18fe78e4db8c9d01444ba71dfe5c945b63f38bc5d1730cc566bbdc45b841d0"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:14.934120+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:15.147498+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3c18fe78e4db8c9d01444ba71dfe5c945b63f38bc5d1730cc566bbdc45b841d0"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:16.105117+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:16.164374+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3c18fe78e4db8c9d01444ba71dfe5c945b63f38bc5d1730cc566bbdc45b841d0"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:16.342158+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:16.393739+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3c18fe78e4db8c9d01444ba71dfe5c945b63f38bc5d1730cc566bbdc45b841d0"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:16.701621+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "1b77d110f82ec74de5e22e632f362084c646ea3e41c3cb5d04708e2b75bbac6c"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:16.746872+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "b0a45f914dc0f21e8c893aaa6975b6b78eff266b738de492d6ae72bfb5c06b50"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:17.043032+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "1b77d110f82ec74de5e22e632f362084c646ea3e41c3cb5d04708e2b75bbac6c"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:17.081539+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "b0a45f914dc0f21e8c893aaa6975b6b78eff266b738de492d6ae72bfb5c06b50"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:17.277032+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "00fb3c1e1d9155e5443b16d086322090d4ff99fe601e7bd7e50be068017cce2e"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:17.306170+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3d80386df53f2748e937f0932985e88230193767a219ca9f5c398a0295af20c8"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:17.509788+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "00fb3c1e1d9155e5443b16d086322090d4ff99fe601e7bd7e50be068017cce2e"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:17.561011+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3d80386df53f2748e937f0932985e88230193767a219ca9f5c398a0295af20c8"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:18.088786+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "5609c53d3d4ba99d709579895b45fb46c70412916e3c07a37f6d469c18bb9f6d"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:18.122684+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "0376b0e9707e0461e83310a7fc55ef54abd3c209dc0c65a35c1dd6dcf48ddc94"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:18.212753+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "5609c53d3d4ba99d709579895b45fb46c70412916e3c07a37f6d469c18bb9f6d"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:18.244093+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "0376b0e9707e0461e83310a7fc55ef54abd3c209dc0c65a35c1dd6dcf48ddc94"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:18.384177+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "b9e26f5d982f9cb461374994acae548210fa83310f2c6c5768e5c19011616dcd"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:18.416702+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "ac18f7c3bb9ff7fa99d4d52a75619fc773a1b9506966f0c76bad777613cf6706"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:18.519402+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "b9e26f5d982f9cb461374994acae548210fa83310f2c6c5768e5c19011616dcd"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:18.544726+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "ac18f7c3bb9ff7fa99d4d52a75619fc773a1b9506966f0c76bad777613cf6706"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:18.697452+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "a43a050328169e278edc93dfedb040b5739458b5987099742d327469a1ff1d20"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:18.731781+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "9e4d014fbfc63d940c2e79ca65feb9aee20e4e7b5d3f1e86cb57b6594266b624"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:18.824949+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "a43a050328169e278edc93dfedb040b5739458b5987099742d327469a1ff1d20"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:18.857982+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "9e4d014fbfc63d940c2e79ca65feb9aee20e4e7b5d3f1e86cb57b6594266b624"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:19.021470+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "7324e38c6436e20fbc73c3606e5f1dd9b2e49558c31a9ba37b071a5aded642aa"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:19.042497+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "770f442432e8ff50ab0d37c034f2e22d17aaff59f86b6e86d73248a59f194235"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:19.183419+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "7324e38c6436e20fbc73c3606e5f1dd9b2e49558c31a9ba37b071a5aded642aa"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:19.221339+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "770f442432e8ff50ab0d37c034f2e22d17aaff59f86b6e86d73248a59f194235"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:19.416057+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "20dc6fa9bf7583dd733a4d97737e125e25d4632554cb245b222f56d89b0dccfc"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:19.447482+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "29540d074936004663adb57ac2a0cc6709850dc310ba7392818239580d880d8f"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:19.749286+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "20dc6fa9bf7583dd733a4d97737e125e25d4632554cb245b222f56d89b0dccfc"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:19.824556+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "29540d074936004663adb57ac2a0cc6709850dc310ba7392818239580d880d8f"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:20.027551+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "64836431fa2053e185f2d8ef2d2ffa602415767b98252656e79a26a2451be47a"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:20.054108+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "c9db153eb0e41fb15911de741f641aa7bd5ed78d6b1e9e2aad87d5559367080a"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:20.466529+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "64836431fa2053e185f2d8ef2d2ffa602415767b98252656e79a26a2451be47a"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:20.514213+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "c9db153eb0e41fb15911de741f641aa7bd5ed78d6b1e9e2aad87d5559367080a"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:20.809516+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "6939632d1da379177a4ba04d95cd26d5cf1e028dc1615549490dbb5aa5e8001c"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:20.853637+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "ae936d3f36c3841cb1e1473321a6fef973a45fc2fc0ad56bddca0f4bfa6b8bb7"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:20.973949+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "6939632d1da379177a4ba04d95cd26d5cf1e028dc1615549490dbb5aa5e8001c"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:21.004330+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "ae936d3f36c3841cb1e1473321a6fef973a45fc2fc0ad56bddca0f4bfa6b8bb7"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:30.436671+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:30.462174+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3c18fe78e4db8c9d01444ba71dfe5c945b63f38bc5d1730cc566bbdc45b841d0"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:30.628701+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "1b77d110f82ec74de5e22e632f362084c646ea3e41c3cb5d04708e2b75bbac6c"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:30.660864+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "b0a45f914dc0f21e8c893aaa6975b6b78eff266b738de492d6ae72bfb5c06b50"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:30.820161+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "00fb3c1e1d9155e5443b16d086322090d4ff99fe601e7bd7e50be068017cce2e"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:30.846971+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3d80386df53f2748e937f0932985e88230193767a219ca9f5c398a0295af20c8"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:31.073526+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "5609c53d3d4ba99d709579895b45fb46c70412916e3c07a37f6d469c18bb9f6d"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:31.096509+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "0376b0e9707e0461e83310a7fc55ef54abd3c209dc0c65a35c1dd6dcf48ddc94"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:31.222581+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "b9e26f5d982f9cb461374994acae548210fa83310f2c6c5768e5c19011616dcd"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:31.246047+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "ac18f7c3bb9ff7fa99d4d52a75619fc773a1b9506966f0c76bad777613cf6706"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:31.375767+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "a43a050328169e278edc93dfedb040b5739458b5987099742d327469a1ff1d20"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:31.400332+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "9e4d014fbfc63d940c2e79ca65feb9aee20e4e7b5d3f1e86cb57b6594266b624"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:31.536226+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "7324e38c6436e20fbc73c3606e5f1dd9b2e49558c31a9ba37b071a5aded642aa"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:31.562382+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "770f442432e8ff50ab0d37c034f2e22d17aaff59f86b6e86d73248a59f194235"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:31.693628+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "20dc6fa9bf7583dd733a4d97737e125e25d4632554cb245b222f56d89b0dccfc"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:31.717486+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "29540d074936004663adb57ac2a0cc6709850dc310ba7392818239580d880d8f"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:31.887368+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "64836431fa2053e185f2d8ef2d2ffa602415767b98252656e79a26a2451be47a"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:31.922303+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "c9db153eb0e41fb15911de741f641aa7bd5ed78d6b1e9e2aad87d5559367080a"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:32.053076+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "6939632d1da379177a4ba04d95cd26d5cf1e028dc1615549490dbb5aa5e8001c"
+    },
+    {
+      "timestamp": "2026-12-21T16:16:32.075144+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "ae936d3f36c3841cb1e1473321a6fef973a45fc2fc0ad56bddca0f4bfa6b8bb7"
+    },
+    {
+      "timestamp": "2026-12-21T16:19:23.401171+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "8370160233bd92d19312a3a9ace9fdbb1ab9e9a96f6a364115f625bbd5867f76"
+    },
+    {
+      "timestamp": "2026-12-21T16:19:23.504197+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3c18fe78e4db8c9d01444ba71dfe5c945b63f38bc5d1730cc566bbdc45b841d0"
+    },
+    {
+      "timestamp": "2026-12-21T16:19:23.714854+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "1b77d110f82ec74de5e22e632f362084c646ea3e41c3cb5d04708e2b75bbac6c"
+    },
+    {
+      "timestamp": "2026-12-21T16:19:23.750778+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "b0a45f914dc0f21e8c893aaa6975b6b78eff266b738de492d6ae72bfb5c06b50"
+    },
+    {
+      "timestamp": "2026-12-21T16:19:23.961979+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "00fb3c1e1d9155e5443b16d086322090d4ff99fe601e7bd7e50be068017cce2e"
+    },
+    {
+      "timestamp": "2026-12-21T16:19:23.993355+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "3d80386df53f2748e937f0932985e88230193767a219ca9f5c398a0295af20c8"
+    },
+    {
+      "timestamp": "2026-12-21T16:19:24.313345+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "5609c53d3d4ba99d709579895b45fb46c70412916e3c07a37f6d469c18bb9f6d"
+    },
+    {
+      "timestamp": "2026-12-21T16:19:24.343073+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "0376b0e9707e0461e83310a7fc55ef54abd3c209dc0c65a35c1dd6dcf48ddc94"
+    },
+    {
+      "timestamp": "2026-12-21T16:19:24.483674+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "b9e26f5d982f9cb461374994acae548210fa83310f2c6c5768e5c19011616dcd"
+    },
+    {
+      "timestamp": "2026-12-21T16:19:24.519277+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "ac18f7c3bb9ff7fa99d4d52a75619fc773a1b9506966f0c76bad777613cf6706"
+    },
+    {
+      "timestamp": "2026-12-21T16:19:24.663408+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "a43a050328169e278edc93dfedb040b5739458b5987099742d327469a1ff1d20"
+    },
+    {
+      "timestamp": "2026-12-21T16:19:24.691952+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "9e4d014fbfc63d940c2e79ca65feb9aee20e4e7b5d3f1e86cb57b6594266b624"
+    },
+    {
+      "timestamp": "2026-12-21T16:19:24.827503+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "7324e38c6436e20fbc73c3606e5f1dd9b2e49558c31a9ba37b071a5aded642aa"
+    },
+    {
+      "timestamp": "2026-12-21T16:19:24.863352+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "770f442432e8ff50ab0d37c034f2e22d17aaff59f86b6e86d73248a59f194235"
+    },
+    {
+      "timestamp": "2026-12-21T16:19:25.025290+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "20dc6fa9bf7583dd733a4d97737e125e25d4632554cb245b222f56d89b0dccfc"
+    },
+    {
+      "timestamp": "2026-12-21T16:19:25.051176+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "29540d074936004663adb57ac2a0cc6709850dc310ba7392818239580d880d8f"
+    },
+    {
+      "timestamp": "2026-12-21T16:19:25.351963+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "64836431fa2053e185f2d8ef2d2ffa602415767b98252656e79a26a2451be47a"
+    },
+    {
+      "timestamp": "2026-12-21T16:19:25.379170+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "c9db153eb0e41fb15911de741f641aa7bd5ed78d6b1e9e2aad87d5559367080a"
+    },
+    {
+      "timestamp": "2026-12-21T16:19:25.525492+00:00",
+      "task": "propose_hypotheses",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0.0,
+      "seed": 42,
+      "prompt_hash": "6939632d1da379177a4ba04d95cd26d5cf1e028dc1615549490dbb5aa5e8001c"
+    },
+    {
+      "timestamp": "2026-12-21T16:19:25.553076+00:00",
+      "task": "write_summary",
+      "mode": "fallback_no_key",
+      "model": "gemini-3.5-flash-lite",
       "temperature": 0.0,
       "seed": 42,
       "prompt_hash": "ae936d3f36c3841cb1e1473321a6fef973a45fc2fc0ad56bddca0f4bfa6b8bb7"

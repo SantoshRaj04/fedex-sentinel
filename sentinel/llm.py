@@ -1,4 +1,4 @@
-"""Optional Gemini LLM integration using the google-genai Interactions API.
+﻿"""Optional Gemini LLM integration using the google-genai Interactions API.
 
 * Reads GEMINI_API_KEY from environment / .env (never hardcoded).
 * Uses temperature=0 and a fixed seed for reproducibility.
@@ -23,7 +23,7 @@ from pydantic import BaseModel, Field
 
 from .security import UNTRUSTED_SYSTEM_DIRECTIVE, redact, wrap_untrusted
 
-DEFAULT_MODEL = "gemini-4-hydrogen"
+DEFAULT_MODEL = "gemini-3.5-flash-lite"
 TEMPERATURE = 0.0
 SEED = 42
 RUN_CONFIG_PATH = Path(__file__).resolve().parent.parent / "config" / "run_config.json"
