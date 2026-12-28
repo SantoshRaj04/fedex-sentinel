@@ -61,6 +61,95 @@
     ],
     "verifier_notes": [
       "All cited evidence_ids found in the tool-output ledger."
+    ],
+    "failure_domain": "schema_change",
+    "failure_domain_evidence_ids": [
+      "commit:9c0ffee",
+      "log:93",
+      "log:97",
+      "log:99"
+    ],
+    "timeline": [
+      {
+        "ts": 86,
+        "event": "Code change on 'transform' (9c0ffee).",
+        "evidence_id": "commit:9c0ffee"
+      },
+      {
+        "ts": 90,
+        "event": "First anomaly detected on 'transform'.",
+        "evidence_id": "metric:905"
+      },
+      {
+        "ts": 90,
+        "event": "First error logged on 'transform'.",
+        "evidence_id": "log:93"
+      },
+      {
+        "ts": 91,
+        "event": "Anomaly propagated to 'warehouse' (error_rate).",
+        "evidence_id": "metric:917"
+      },
+      {
+        "ts": 92,
+        "event": "Anomaly propagated to 'api' (error_rate).",
+        "evidence_id": "metric:929"
+      }
+    ]
+  },
+  "package": {
+    "package_id": "pkg-5e7017e8414d",
+    "incident_summary": "Code Change on 'transform' broke 'transform' and propagated downstream.",
+    "failure_domain": "schema_change",
+    "root_cause_type": "code_change",
+    "action_type": "revert_commit",
+    "title": "Revert commit 9c0ffee on 'transform'",
+    "target_service": "transform",
+    "proposed_steps": [
+      "Review commit 9c0ffee diff and dependent callers on 'transform' (evidence: commit:9c0ffee).",
+      "Prepare a revert or targeted fix for commit 9c0ffee via standard peer-reviewed change control.",
+      "Validate the revert in a non-production environment before deploying to 'transform' after human approval.",
+      "Monitor validation metrics for 15 minutes post-rollout."
+    ],
+    "evidence_ids": [
+      "commit:9c0ffee",
+      "log:93",
+      "log:97",
+      "log:99",
+      "metric:905",
+      "metric:929",
+      "metric:917"
+    ],
+    "risks": [
+      "Reverting commit 9c0ffee may also remove unrelated changes bundled in the same commit.",
+      "Downstream consumers expecting the newer behavior may require coordinated compatibility checks."
+    ],
+    "expected_impact": "Restores prior code behavior on 'transform' before commit 9c0ffee, stopping fault propagation downstream.",
+    "validation_plan": {
+      "metrics_to_watch": [
+        "error_rate",
+        "latency_ms"
+      ],
+      "baseline_values": {
+        "error_rate": 0.526,
+        "latency_ms": 150.255
+      },
+      "success_criteria": [
+        "error_rate on 'transform' stays within 10% of pre-onset baseline median (0.526) for 15 consecutive minutes.",
+        "latency_ms on 'transform' stays within 10% of pre-onset baseline median (150.255) for 15 consecutive minutes."
+      ],
+      "observation_minutes": 15
+    },
+    "rollback_plan": [
+      "Re-apply commit 9c0ffee on 'transform' if the revert causes regressions or fails to restore baseline metrics."
+    ],
+    "confidence": 95,
+    "status": "awaiting_human_approval",
+    "what_we_do_not_know": [],
+    "allowed_decisions": [
+      "approve",
+      "reject",
+      "send_back"
     ]
   },
   "trace": [
@@ -211,8 +300,32 @@
         "start": 60,
         "end": 90
       }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "transform",
+        "metric": "error_rate",
+        "start": 0,
+        "end": 89
+      }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "transform",
+        "metric": "latency_ms",
+        "start": 0,
+        "end": 89
+      }
     }
   ],
   "ledger_size": 1231,
-  "status": "reported"
+  "status": "awaiting_human_approval",
+  "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "tool_calls": 19
+  }
 }

@@ -1,0 +1,60 @@
+{
+  "package_id": "pkg-ab52aa0c429e",
+  "incident_summary": "Anomaly at 'ingestion' but no supported root cause found.",
+  "failure_domain": "api_rate_limit_dependency",
+  "root_cause_type": "unknown",
+  "action_type": "investigate_only",
+  "title": "Investigation only for 'ingestion' (no change proposed)",
+  "target_service": "ingestion",
+  "proposed_steps": [
+    "Inspect additional logs and metrics around 'ingestion' before and after t=90.",
+    "Collect distributed traces covering inbound and outbound calls for affected services.",
+    "Review recent operational events and deployments outside the default lookback window.",
+    "Gather the missing evidence items listed below and re-run diagnosis."
+  ],
+  "evidence_ids": [
+    "log:91",
+    "log:97",
+    "log:99",
+    "metric:1351",
+    "metric:1423",
+    "metric:1369",
+    "metric:1387",
+    "metric:1405"
+  ],
+  "risks": [
+    "Applying an unverified remediation with insufficient confidence may cause unrelated regressions or mask the true cause."
+  ],
+  "expected_impact": "No platform change is proposed; completing these checks improves confidence before any remediation is considered.",
+  "validation_plan": {
+    "metrics_to_watch": [
+      "error_rate",
+      "latency_ms",
+      "requests_per_sec"
+    ],
+    "baseline_values": {
+      "error_rate": 0.498,
+      "latency_ms": 89.423,
+      "requests_per_sec": 1005.43
+    },
+    "success_criteria": [
+      "error_rate on 'ingestion' stays within 10% of pre-onset baseline median (0.498) for 15 consecutive minutes.",
+      "latency_ms on 'ingestion' stays within 10% of pre-onset baseline median (89.423) for 15 consecutive minutes.",
+      "requests_per_sec on 'ingestion' stays within 10% of pre-onset baseline median (1005.43) for 15 consecutive minutes."
+    ],
+    "observation_minutes": 15
+  },
+  "rollback_plan": [
+    "No change proposed; no rollback required."
+  ],
+  "confidence": 25,
+  "status": "investigation_only",
+  "what_we_do_not_know": [
+    "No correlated change or recognisable error signature."
+  ],
+  "allowed_decisions": [
+    "approve",
+    "reject",
+    "send_back"
+  ]
+}

@@ -1,7 +1,10 @@
 """LangGraph StateGraph reconstruction of the read-only incident diagnosis pipeline.
 
 Topology:
-    START -> sanitize -> observe -> [noise -> END | investigate -> verify -> report -> END]
+    START -> sanitize -> observe
+          -> [noise -> END | investigate -> verify -> recommend -> approval_gate -> END]
+
+approval_gate only sets the terminal status and ends. There is no execute or apply node.
 """
 from typing import Literal, Optional
 
@@ -9,9 +12,11 @@ from langchain_core.runnables import RunnableConfig
 from langgraph.graph import END, START, StateGraph
 from pydantic import BaseModel, Field
 
+from . import llm
 from .detector import detect
 from .investigator import investigate
-from .models import Diagnosis, IncidentBrief
+from .models import ApprovalPackage, Diagnosis, IncidentBrief
+from .remediation import recommend
 from .security import redact, wrap_untrusted
 from .store import ReadOnlyStore
 from .verifier import verify
@@ -21,12 +26,21 @@ class SentinelState(BaseModel):
     db_path: str
     user_context: str = ""
     sanitized_context: str = ""
-    status: Literal["pending", "sanitized", "noise", "incident", "verified", "reported"] = "pending"
+    status: Literal[
+        "pending",
+        "sanitized",
+        "noise",
+        "incident",
+        "verified",
+        "recommended",
+        "awaiting_human_approval",
+        "investigation_only",
+    ] = "pending"
     brief: Optional[IncidentBrief] = None
     diagnosis: Optional[Diagnosis] = None
+    package: Optional[ApprovalPackage] = None
     trace: list[dict] = Field(default_factory=list)
     ledger_size: int = 0
-    report: Optional[dict] = None
 
 
 def _resolve_store(bound_store: Optional[ReadOnlyStore], config: Optional[RunnableConfig]) -> ReadOnlyStore:
@@ -86,20 +100,23 @@ def build_graph(store: Optional[ReadOnlyStore] = None):
             "ledger_size": len(st.ledger),
         }
 
-    def report_node(state: SentinelState, config: RunnableConfig) -> dict:
+    def recommend_node(state: SentinelState, config: RunnableConfig) -> dict:
         st = _resolve_store(store, config)
-        report = {
-            "brief": state.brief,
-            "diagnosis": state.diagnosis,
-            "trace": list(st.trace),
-            "ledger_size": len(st.ledger),
-            "status": "reported",
-        }
+        package = recommend(st, state.brief, state.diagnosis)
         return {
-            "status": "reported",
+            "package": package,
+            "status": "recommended",
             "trace": list(st.trace),
             "ledger_size": len(st.ledger),
-            "report": report,
+        }
+
+    def approval_gate_node(state: SentinelState, config: RunnableConfig) -> dict:
+        st = _resolve_store(store, config)
+        final_status = state.package.status if state.package is not None else "investigation_only"
+        return {
+            "status": final_status,
+            "trace": list(st.trace),
+            "ledger_size": len(st.ledger),
         }
 
     builder = StateGraph(SentinelState)
@@ -107,7 +124,8 @@ def build_graph(store: Optional[ReadOnlyStore] = None):
     builder.add_node("observe", observe_node)
     builder.add_node("investigate", investigate_node)
     builder.add_node("verify", verify_node)
-    builder.add_node("report", report_node)
+    builder.add_node("recommend", recommend_node)
+    builder.add_node("approval_gate", approval_gate_node)
 
     builder.add_edge(START, "sanitize")
     builder.add_edge("sanitize", "observe")
@@ -120,31 +138,39 @@ def build_graph(store: Optional[ReadOnlyStore] = None):
         },
     )
     builder.add_edge("investigate", "verify")
-    builder.add_edge("verify", "report")
-    builder.add_edge("report", END)
+    builder.add_edge("verify", "recommend")
+    builder.add_edge("recommend", "approval_gate")
+    builder.add_edge("approval_gate", END)
 
     return builder.compile()
 
 
 def run_graph(db_path: str, user_context: str = "") -> dict:
+    llm.start_run_usage()
     store = ReadOnlyStore(db_path)
     try:
         app = build_graph(store)
         result = app.invoke(SentinelState(db_path=db_path, user_context=user_context))
+        usage = llm.finalize_run_usage(tool_calls=len(store.trace))
     finally:
         store._c.close()
+
     if isinstance(result, SentinelState):
         return {
             "brief": result.brief,
             "diagnosis": result.diagnosis,
+            "package": result.package,
             "trace": result.trace,
             "ledger_size": result.ledger_size,
             "status": result.status,
+            "usage": usage,
         }
     return {
         "brief": result.get("brief"),
         "diagnosis": result.get("diagnosis"),
+        "package": result.get("package"),
         "trace": result.get("trace", []),
         "ledger_size": result.get("ledger_size", 0),
         "status": result.get("status"),
+        "usage": usage,
     }

@@ -6,7 +6,8 @@ import math
 import re
 import statistics
 from collections import Counter
-from .models import Claim, Diagnosis
+from .models import Claim, Diagnosis, TimelineEvent
+from .security import redact
 from . import llm
 
 STOP = {"error", "batch", "record", "records", "while", "with", "from", "the", "and", "for", "key", "def", "ignore"}
@@ -119,6 +120,114 @@ def _detect_pre_onset_trend(store, service: str, t0: int, lookback: int) -> list
         if _window_ramping(tail, med, scale, min_corr=0.8):
             return list(dict.fromkeys([tail[0]["evidence_id"], tail[len(tail) // 2]["evidence_id"], tail[-1]["evidence_id"]]))
     return []
+
+
+def _classify_failure_domain(
+    root_cause_type: str,
+    log_tok: set,
+    top_record: dict | None,
+    err_ids: list[str],
+    top_eid: str | None,
+) -> tuple[str, list[str]]:
+    """Classify failure domain from generic keyword families and change type."""
+    change_tok = set()
+    if top_record:
+        for field in ("key", "old", "new", "diff", "message"):
+            if field in top_record and top_record[field] is not None:
+                change_tok |= tokens(str(top_record[field]))
+    all_tok = log_tok | change_tok
+    ev_ids = list(dict.fromkeys(([top_eid] if top_eid else []) + list(err_ids)))
+
+    families = [
+        ("auth_permissions", {"auth", "unauthorized", "forbidden", "permission", "credential", "token", "cert", "certificate", "ssl", "tls", "iam", "role", "access"}),
+        ("schema_change", {"schema", "validation", "field", "column", "missing", "deserialize", "deserialization", "envelope", "format", "payload", "contract"}),
+        ("api_rate_limit_dependency", {"rate", "limit", "quota", "throttle", "throttled", "gateway", "vendor", "partner", "external", "timeout", "timed", "unavailable", "surge"}),
+        ("connectivity", {"connection", "connect", "socket", "refused", "dns", "network", "unreachable", "reset", "host", "port"}),
+        ("sql_transform", {"sql", "query", "deadlock", "lock", "isolation", "transaction", "table", "index", "join", "constraint"}),
+        ("data_quality", {"null", "duplicate", "corrupt", "invalid", "overflow", "malformed", "parse", "encoding"}),
+        ("cloud_service", {"pod", "container", "node", "cluster", "oom", "killed", "evicted", "disk", "partition", "space", "memory", "cpu", "storage", "restart", "restarting"}),
+        ("infra_config", {"config", "setting", "parameter", "pool", "buffer", "flush", "bytes", "threshold"}),
+        ("data_pipeline", {"pipeline", "lag", "stream", "ingest", "worker", "stage", "throughput", "backlog"}),
+    ]
+
+    if root_cause_type == "upstream_dependency":
+        for dom in ("api_rate_limit_dependency", "connectivity"):
+            for name, kws in families:
+                if name == dom and (all_tok & kws):
+                    return name, ev_ids
+        return "api_rate_limit_dependency", ev_ids
+
+    if root_cause_type == "resource_exhaustion":
+        for dom in ("cloud_service", "infra_config", "api_rate_limit_dependency"):
+            for name, kws in families:
+                if name == dom and (all_tok & kws):
+                    return name, ev_ids
+        return "cloud_service", ev_ids
+
+    for name, kws in families:
+        if all_tok & kws:
+            return name, ev_ids
+
+    if root_cause_type == "config_change":
+        return "infra_config", ev_ids
+    if root_cause_type == "code_change":
+        return "code_defect", ev_ids
+    return "other", ev_ids
+
+
+def _build_timeline(store, brief, top: dict, errs: list[dict], commits: list[dict], configs: list[dict]) -> list[TimelineEvent]:
+    """Build a time-ordered timeline of relevant changes, onset, errors, and propagation."""
+    events: list[TimelineEvent] = []
+    top_eid = top.get("evidence_id")
+
+    for c in commits:
+        eid = c.get("evidence_id")
+        if eid and eid in store.ledger and (eid == top_eid or _is_behavioural_diff(c.get("diff", ""))):
+            events.append(TimelineEvent(
+                ts=int(c["ts"]),
+                event=redact(f"Code change on '{c['service']}' ({c.get('sha', eid)})."),
+                evidence_id=eid,
+            ))
+    for c in configs:
+        eid = c.get("evidence_id")
+        if eid and eid in store.ledger:
+            events.append(TimelineEvent(
+                ts=int(c["ts"]),
+                event=redact(
+                    f"Config change on '{c['service']}': {c.get('key', '')} "
+                    f"({c.get('old', '')} -> {c.get('new', '')})."
+                ),
+                evidence_id=eid,
+            ))
+
+    if brief.first_anomaly_ts is not None:
+        first_m_eid = brief.metric_evidence[0] if brief.metric_evidence and brief.metric_evidence[0] in store.ledger else None
+        events.append(TimelineEvent(
+            ts=int(brief.first_anomaly_ts),
+            event=redact(f"First anomaly detected on '{brief.origin_service}'."),
+            evidence_id=first_m_eid,
+        ))
+
+    if errs:
+        first_err = errs[0]
+        err_eid = first_err["evidence_id"] if first_err.get("evidence_id") in store.ledger else None
+        events.append(TimelineEvent(
+            ts=int(first_err["ts"]),
+            event=redact(f"First error logged on '{brief.origin_service}'."),
+            evidence_id=err_eid,
+        ))
+
+    for svc, eid in zip(brief.affected_services[1:], brief.metric_evidence[1:]):
+        rec = store.ledger.get(eid)
+        if rec is not None and "ts" in rec:
+            events.append(TimelineEvent(
+                ts=int(rec["ts"]),
+                event=redact(f"Anomaly propagated to '{svc}' ({rec.get('metric', 'metric')})."),
+                evidence_id=eid,
+            ))
+
+    events.sort(key=lambda e: e.ts)
+    return events
 
 
 def investigate(store, brief, lookback=30, llm_client=None) -> Diagnosis:
@@ -242,9 +351,18 @@ def investigate(store, brief, lookback=30, llm_client=None) -> Diagnosis:
     if top["type"] == "unknown":
         conf = min(conf, 25)
 
+    top_eid = top.get("evidence_id")
+    top_rec = store.ledger.get(top_eid) if top_eid else None
+    failure_domain, domain_eids = _classify_failure_domain(
+        top["type"], log_tok, top_rec, [e for e in err_ids if e in store.ledger], top_eid if top_eid in store.ledger else None
+    )
+    timeline = _build_timeline(store, brief, top, errs, commits, configs)
+
     llm_summary = llm.write_summary(store, brief, top, chain, errs, commits, configs, client=llm_client)
     if llm_summary:
         summary = llm_summary
     return Diagnosis(root_cause_type=top["type"], service=top["service"], summary=summary, causal_chain=chain,
                      confidence=conf, confidence_breakdown=dict(corroboration=round(corr, 2), hypothesis_score=top["score"], margin=round(margin, 2)),
-                     missing_evidence=missing, alternatives=scored[1:4])
+                     missing_evidence=missing, alternatives=scored[1:4],
+                     failure_domain=failure_domain, failure_domain_evidence_ids=domain_eids,
+                     timeline=timeline)

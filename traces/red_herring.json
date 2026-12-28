@@ -61,6 +61,89 @@
     ],
     "verifier_notes": [
       "All cited evidence_ids found in the tool-output ledger."
+    ],
+    "failure_domain": "api_rate_limit_dependency",
+    "failure_domain_evidence_ids": [
+      "config:2",
+      "log:94",
+      "log:97",
+      "log:99"
+    ],
+    "timeline": [
+      {
+        "ts": 75,
+        "event": "Config change on 'warehouse': db.tx.isolation_level (READ_COMMITTED -> SERIALIZABLE).",
+        "evidence_id": "config:2"
+      },
+      {
+        "ts": 90,
+        "event": "First anomaly detected on 'warehouse'.",
+        "evidence_id": "metric:907"
+      },
+      {
+        "ts": 90,
+        "event": "First error logged on 'warehouse'.",
+        "evidence_id": "log:94"
+      },
+      {
+        "ts": 91,
+        "event": "Anomaly propagated to 'api' (error_rate).",
+        "evidence_id": "metric:919"
+      }
+    ]
+  },
+  "package": {
+    "package_id": "pkg-0235ae001cbe",
+    "incident_summary": "Config Change on 'warehouse' broke 'warehouse' and propagated downstream.",
+    "failure_domain": "api_rate_limit_dependency",
+    "root_cause_type": "config_change",
+    "action_type": "restore_config",
+    "title": "Restore 'db.tx.isolation_level' on 'warehouse' to 'READ_COMMITTED'",
+    "target_service": "warehouse",
+    "proposed_steps": [
+      "Confirm the active value of 'db.tx.isolation_level' on 'warehouse' is currently 'SERIALIZABLE' (evidence: config:2).",
+      "Prepare a configuration change restoring 'db.tx.isolation_level' from 'SERIALIZABLE' back to previous value 'READ_COMMITTED'.",
+      "Apply gradually after human approval and verify 'warehouse' reloads cleanly.",
+      "Monitor validation metrics for 15 minutes post-change."
+    ],
+    "evidence_ids": [
+      "config:2",
+      "log:94",
+      "log:97",
+      "log:99",
+      "metric:907",
+      "metric:919"
+    ],
+    "risks": [
+      "Restoring 'db.tx.isolation_level' to 'READ_COMMITTED' may undo intentional tuning or raise resource consumption.",
+      "Cached configuration values may persist briefly until all instances refresh."
+    ],
+    "expected_impact": "Reverts 'db.tx.isolation_level' on 'warehouse' to its pre-incident setting ('READ_COMMITTED'), resolving the correlated failure.",
+    "validation_plan": {
+      "metrics_to_watch": [
+        "error_rate",
+        "latency_ms"
+      ],
+      "baseline_values": {
+        "error_rate": 0.484,
+        "latency_ms": 119.57
+      },
+      "success_criteria": [
+        "error_rate on 'warehouse' stays within 10% of pre-onset baseline median (0.484) for 15 consecutive minutes.",
+        "latency_ms on 'warehouse' stays within 10% of pre-onset baseline median (119.57) for 15 consecutive minutes."
+      ],
+      "observation_minutes": 15
+    },
+    "rollback_plan": [
+      "Set 'db.tx.isolation_level' on 'warehouse' back to 'SERIALIZABLE' if restoring 'READ_COMMITTED' introduces unexpected regressions."
+    ],
+    "confidence": 55,
+    "status": "awaiting_human_approval",
+    "what_we_do_not_know": [],
+    "allowed_decisions": [
+      "approve",
+      "reject",
+      "send_back"
     ]
   },
   "trace": [
@@ -227,8 +310,32 @@
         "start": 60,
         "end": 90
       }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "warehouse",
+        "metric": "error_rate",
+        "start": 0,
+        "end": 89
+      }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "warehouse",
+        "metric": "latency_ms",
+        "start": 0,
+        "end": 89
+      }
     }
   ],
   "ledger_size": 1232,
-  "status": "reported"
+  "status": "awaiting_human_approval",
+  "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "tool_calls": 21
+  }
 }

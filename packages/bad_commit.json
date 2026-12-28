@@ -1,0 +1,55 @@
+{
+  "package_id": "pkg-5e7017e8414d",
+  "incident_summary": "Code Change on 'transform' broke 'transform' and propagated downstream.",
+  "failure_domain": "schema_change",
+  "root_cause_type": "code_change",
+  "action_type": "revert_commit",
+  "title": "Revert commit 9c0ffee on 'transform'",
+  "target_service": "transform",
+  "proposed_steps": [
+    "Review commit 9c0ffee diff and dependent callers on 'transform' (evidence: commit:9c0ffee).",
+    "Prepare a revert or targeted fix for commit 9c0ffee via standard peer-reviewed change control.",
+    "Validate the revert in a non-production environment before deploying to 'transform' after human approval.",
+    "Monitor validation metrics for 15 minutes post-rollout."
+  ],
+  "evidence_ids": [
+    "commit:9c0ffee",
+    "log:93",
+    "log:97",
+    "log:99",
+    "metric:905",
+    "metric:929",
+    "metric:917"
+  ],
+  "risks": [
+    "Reverting commit 9c0ffee may also remove unrelated changes bundled in the same commit.",
+    "Downstream consumers expecting the newer behavior may require coordinated compatibility checks."
+  ],
+  "expected_impact": "Restores prior code behavior on 'transform' before commit 9c0ffee, stopping fault propagation downstream.",
+  "validation_plan": {
+    "metrics_to_watch": [
+      "error_rate",
+      "latency_ms"
+    ],
+    "baseline_values": {
+      "error_rate": 0.526,
+      "latency_ms": 150.255
+    },
+    "success_criteria": [
+      "error_rate on 'transform' stays within 10% of pre-onset baseline median (0.526) for 15 consecutive minutes.",
+      "latency_ms on 'transform' stays within 10% of pre-onset baseline median (150.255) for 15 consecutive minutes."
+    ],
+    "observation_minutes": 15
+  },
+  "rollback_plan": [
+    "Re-apply commit 9c0ffee on 'transform' if the revert causes regressions or fails to restore baseline metrics."
+  ],
+  "confidence": 95,
+  "status": "awaiting_human_approval",
+  "what_we_do_not_know": [],
+  "allowed_decisions": [
+    "approve",
+    "reject",
+    "send_back"
+  ]
+}

@@ -11,6 +11,7 @@
 * Gracefully returns None on missing key or API/validation errors so the
   investigator falls back to deterministic logic.
 """
+from contextvars import ContextVar
 from datetime import datetime, timezone
 import hashlib
 import json
@@ -27,6 +28,64 @@ DEFAULT_MODEL = "gemini-3.5-flash-lite"
 TEMPERATURE = 0.0
 SEED = 42
 RUN_CONFIG_PATH = Path(__file__).resolve().parent.parent / "config" / "run_config.json"
+
+_CURRENT_USAGE: ContextVar[Optional[dict]] = ContextVar("_CURRENT_USAGE", default=None)
+_LAST_META: ContextVar[Optional[dict]] = ContextVar("_LAST_META", default=None)
+
+
+def start_run_usage() -> dict:
+    """Begin tracking per-run LLM call and token usage totals."""
+    usage = {"llm_calls": 0, "input_tokens": 0, "output_tokens": 0, "tool_calls": 0}
+    _CURRENT_USAGE.set(usage)
+    _LAST_META.set(None)
+    return usage
+
+
+def get_run_usage() -> dict:
+    cur = _CURRENT_USAGE.get()
+    if cur is None:
+        return {"llm_calls": 0, "input_tokens": 0, "output_tokens": 0, "tool_calls": 0}
+    return dict(cur)
+
+
+def finalize_run_usage(tool_calls: int, config_path: Optional[Path] = None) -> dict:
+    """Attach final read-only tool call count and persist usage totals to run_config.json."""
+    cur = _CURRENT_USAGE.get()
+    usage = dict(cur) if cur is not None else {"llm_calls": 0, "input_tokens": 0, "output_tokens": 0, "tool_calls": 0}
+    usage["tool_calls"] = int(tool_calls)
+    meta = _LAST_META.get() or {}
+    model = meta.get("model") or _get_model()
+    prompt_hash = meta.get("prompt_hash") or _hash_prompt("", "")
+    _write_run_config_doc(
+        model=model,
+        temperature=TEMPERATURE,
+        seed=SEED,
+        prompt_hash=prompt_hash,
+        usage=usage,
+        entry=None,
+        config_path=config_path,
+    )
+    _CURRENT_USAGE.set(None)
+    _LAST_META.set(None)
+    return usage
+
+
+def _extract_tokens(interaction) -> tuple[int, int]:
+    """Read input/output token counts from a google-genai response usage object."""
+    usage = getattr(interaction, "usage", None) or getattr(interaction, "usage_metadata", None)
+    if usage is None:
+        return 0, 0
+
+    def _get_int(obj, *names) -> int:
+        for name in names:
+            val = obj.get(name) if isinstance(obj, dict) else getattr(obj, name, None)
+            if isinstance(val, (int, float)):
+                return int(val)
+        return 0
+
+    in_tok = _get_int(usage, "total_input_tokens", "input_tokens", "prompt_token_count", "prompt_tokens")
+    out_tok = _get_int(usage, "total_output_tokens", "output_tokens", "candidates_token_count", "completion_tokens")
+    return in_tok, out_tok
 
 HYPOTHESES_SYSTEM_PROMPT = (
     "You are a read-only incident diagnosis analyst. "
@@ -92,27 +151,18 @@ def _hash_prompt(system_instruction: str, prompt: str) -> str:
     return hashlib.sha256(payload).hexdigest()
 
 
-def _log_run_config(
+def _write_run_config_doc(
     *,
     model: str,
     temperature: float,
     seed: int,
     prompt_hash: str,
-    task: str,
-    mode: str,
+    usage: Optional[dict],
+    entry: Optional[dict],
     config_path: Optional[Path] = None,
 ) -> None:
     path = Path(config_path) if config_path is not None else RUN_CONFIG_PATH
     path.parent.mkdir(parents=True, exist_ok=True)
-    entry = {
-        "timestamp": datetime.now(timezone.utc).isoformat(),
-        "task": task,
-        "mode": mode,
-        "model": model,
-        "temperature": temperature,
-        "seed": seed,
-        "prompt_hash": prompt_hash,
-    }
     runs = []
     if path.exists():
         try:
@@ -121,15 +171,59 @@ def _log_run_config(
                 runs = existing["runs"]
         except (OSError, json.JSONDecodeError):
             runs = []
-    runs.append(entry)
+    if entry is not None:
+        runs.append(entry)
     doc = {
         "model": model,
         "temperature": temperature,
         "seed": seed,
         "prompt_hash": prompt_hash,
+        "usage": usage or {"llm_calls": 0, "input_tokens": 0, "output_tokens": 0, "tool_calls": 0},
         "runs": runs,
     }
     path.write_text(json.dumps(doc, indent=2), encoding="utf-8")
+
+
+def _log_run_config(
+    *,
+    model: str,
+    temperature: float,
+    seed: int,
+    prompt_hash: str,
+    task: str,
+    mode: str,
+    input_tokens: int = 0,
+    output_tokens: int = 0,
+    config_path: Optional[Path] = None,
+) -> None:
+    _LAST_META.set({"model": model, "prompt_hash": prompt_hash})
+    cur_usage = _CURRENT_USAGE.get()
+    usage_snapshot = dict(cur_usage) if cur_usage is not None else {
+        "llm_calls": 1 if mode == "llm" else 0,
+        "input_tokens": input_tokens,
+        "output_tokens": output_tokens,
+        "tool_calls": 0,
+    }
+    entry = {
+        "timestamp": datetime.now(timezone.utc).isoformat(),
+        "task": task,
+        "mode": mode,
+        "model": model,
+        "temperature": temperature,
+        "seed": seed,
+        "prompt_hash": prompt_hash,
+        "input_tokens": input_tokens,
+        "output_tokens": output_tokens,
+    }
+    _write_run_config_doc(
+        model=model,
+        temperature=temperature,
+        seed=seed,
+        prompt_hash=prompt_hash,
+        usage=usage_snapshot,
+        entry=entry,
+        config_path=config_path,
+    )
 
 
 def _call_structured(
@@ -174,6 +268,12 @@ def _call_structured(
             store=False,
         )
         parsed = schema_cls.model_validate_json(interaction.output_text)
+        in_tok, out_tok = _extract_tokens(interaction)
+        cur_usage = _CURRENT_USAGE.get()
+        if cur_usage is not None:
+            cur_usage["llm_calls"] += 1
+            cur_usage["input_tokens"] += in_tok
+            cur_usage["output_tokens"] += out_tok
         _log_run_config(
             model=model,
             temperature=TEMPERATURE,
@@ -181,6 +281,8 @@ def _call_structured(
             prompt_hash=prompt_hash,
             task=task,
             mode="llm",
+            input_tokens=in_tok,
+            output_tokens=out_tok,
             config_path=config_path,
         )
         return parsed

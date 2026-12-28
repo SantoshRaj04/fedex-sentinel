@@ -1,0 +1,54 @@
+{
+  "package_id": "pkg-28c8618fe8bc",
+  "incident_summary": "Code Change on 'queue' broke 'warehouse' and propagated downstream.",
+  "failure_domain": "schema_change",
+  "root_cause_type": "code_change",
+  "action_type": "revert_commit",
+  "title": "Revert commit c3d4e5f on 'queue'",
+  "target_service": "queue",
+  "proposed_steps": [
+    "Review commit c3d4e5f diff and dependent callers on 'queue' (evidence: commit:c3d4e5f).",
+    "Prepare a revert or targeted fix for commit c3d4e5f via standard peer-reviewed change control.",
+    "Validate the revert in a non-production environment before deploying to 'queue' after human approval.",
+    "Monitor validation metrics for 15 minutes post-rollout."
+  ],
+  "evidence_ids": [
+    "commit:c3d4e5f",
+    "log:94",
+    "log:97",
+    "log:99",
+    "metric:907",
+    "metric:919"
+  ],
+  "risks": [
+    "Reverting commit c3d4e5f may also remove unrelated changes bundled in the same commit.",
+    "Downstream consumers expecting the newer behavior may require coordinated compatibility checks."
+  ],
+  "expected_impact": "Restores prior code behavior on 'queue' before commit c3d4e5f, stopping fault propagation downstream.",
+  "validation_plan": {
+    "metrics_to_watch": [
+      "error_rate",
+      "latency_ms"
+    ],
+    "baseline_values": {
+      "error_rate": 0.484,
+      "latency_ms": 119.57
+    },
+    "success_criteria": [
+      "error_rate on 'warehouse' stays within 10% of pre-onset baseline median (0.484) for 15 consecutive minutes.",
+      "latency_ms on 'warehouse' stays within 10% of pre-onset baseline median (119.57) for 15 consecutive minutes."
+    ],
+    "observation_minutes": 15
+  },
+  "rollback_plan": [
+    "Re-apply commit c3d4e5f on 'queue' if the revert causes regressions or fails to restore baseline metrics."
+  ],
+  "confidence": 89,
+  "status": "awaiting_human_approval",
+  "what_we_do_not_know": [],
+  "allowed_decisions": [
+    "approve",
+    "reject",
+    "send_back"
+  ]
+}

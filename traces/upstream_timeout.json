@@ -62,6 +62,103 @@
     "alternatives": [],
     "verifier_notes": [
       "All cited evidence_ids found in the tool-output ledger."
+    ],
+    "failure_domain": "api_rate_limit_dependency",
+    "failure_domain_evidence_ids": [
+      "log:91",
+      "log:97",
+      "log:99"
+    ],
+    "timeline": [
+      {
+        "ts": 90,
+        "event": "First anomaly detected on 'ingestion'.",
+        "evidence_id": "metric:901"
+      },
+      {
+        "ts": 90,
+        "event": "First error logged on 'ingestion'.",
+        "evidence_id": "log:91"
+      },
+      {
+        "ts": 91,
+        "event": "Anomaly propagated to 'queue' (error_rate).",
+        "evidence_id": "metric:913"
+      },
+      {
+        "ts": 92,
+        "event": "Anomaly propagated to 'transform' (error_rate).",
+        "evidence_id": "metric:925"
+      },
+      {
+        "ts": 93,
+        "event": "Anomaly propagated to 'warehouse' (error_rate).",
+        "evidence_id": "metric:937"
+      },
+      {
+        "ts": 94,
+        "event": "Anomaly propagated to 'api' (error_rate).",
+        "evidence_id": "metric:949"
+      }
+    ]
+  },
+  "package": {
+    "package_id": "pkg-1a5a3db43a30",
+    "incident_summary": "External dependency failure at 'ingestion' (no internal change found) propagated downstream.",
+    "failure_domain": "api_rate_limit_dependency",
+    "root_cause_type": "upstream_dependency",
+    "action_type": "resilience_and_escalate",
+    "title": "Add retry/backoff/fallback and escalate dependency issue at 'ingestion'",
+    "target_service": "ingestion",
+    "proposed_steps": [
+      "Prepare bounded retry with exponential backoff, jitter, and graceful fallback on outbound calls from 'ingestion'.",
+      "Escalate to the external dependency owner with redacted error evidence and anomaly onset t=90.",
+      "Track vendor/gateway status telemetry until recovery is confirmed.",
+      "Monitor validation metrics for 15 minutes after mitigations are enabled."
+    ],
+    "evidence_ids": [
+      "log:91",
+      "log:97",
+      "log:99",
+      "metric:901",
+      "metric:949",
+      "metric:913",
+      "metric:925",
+      "metric:937"
+    ],
+    "risks": [
+      "Unbounded or aggressive retries can amplify load on a degraded upstream dependency.",
+      "Fallback paths may temporarily return stale or degraded results."
+    ],
+    "expected_impact": "Contains cascading failures at 'ingestion' and downstream services while the external dependency owner restores service.",
+    "validation_plan": {
+      "metrics_to_watch": [
+        "error_rate",
+        "latency_ms"
+      ],
+      "baseline_values": {
+        "error_rate": 0.52,
+        "latency_ms": 90.118
+      },
+      "success_criteria": [
+        "error_rate on 'ingestion' stays within 10% of pre-onset baseline median (0.52) for 15 consecutive minutes.",
+        "latency_ms on 'ingestion' stays within 10% of pre-onset baseline median (90.118) for 15 consecutive minutes."
+      ],
+      "observation_minutes": 15
+    },
+    "rollback_plan": [
+      "Disable temporary fallback/backoff overrides on 'ingestion' and resume standard outbound policy once dependency health stabilizes."
+    ],
+    "confidence": 62,
+    "status": "awaiting_human_approval",
+    "what_we_do_not_know": [
+      "No change event explains the failure; vendor/gateway-side telemetry needed to confirm.",
+      "No trace data showing the outbound call to the dependency."
+    ],
+    "allowed_decisions": [
+      "approve",
+      "reject",
+      "send_back"
     ]
   },
   "trace": [
@@ -198,8 +295,32 @@
         "start": 0,
         "end": 89
       }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "ingestion",
+        "metric": "error_rate",
+        "start": 0,
+        "end": 89
+      }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "ingestion",
+        "metric": "latency_ms",
+        "start": 0,
+        "end": 89
+      }
     }
   ],
   "ledger_size": 1230,
-  "status": "reported"
+  "status": "awaiting_human_approval",
+  "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "tool_calls": 17
+  }
 }

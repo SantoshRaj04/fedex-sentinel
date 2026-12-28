@@ -68,6 +68,93 @@
     ],
     "verifier_notes": [
       "All cited evidence_ids found in the tool-output ledger."
+    ],
+    "failure_domain": "cloud_service",
+    "failure_domain_evidence_ids": [
+      "log:93",
+      "log:97",
+      "log:99"
+    ],
+    "timeline": [
+      {
+        "ts": 64,
+        "event": "First anomaly detected on 'transform'.",
+        "evidence_id": "metric:646"
+      },
+      {
+        "ts": 90,
+        "event": "First error logged on 'transform'.",
+        "evidence_id": "log:93"
+      },
+      {
+        "ts": 91,
+        "event": "Anomaly propagated to 'warehouse' (error_rate).",
+        "evidence_id": "metric:917"
+      },
+      {
+        "ts": 92,
+        "event": "Anomaly propagated to 'api' (error_rate).",
+        "evidence_id": "metric:929"
+      }
+    ]
+  },
+  "package": {
+    "package_id": "pkg-a9ebddc36a6e",
+    "incident_summary": "Resource exhaustion at 'transform' (no behavioural change found) degraded 'transform' and propagated downstream.",
+    "failure_domain": "cloud_service",
+    "root_cause_type": "resource_exhaustion",
+    "action_type": "scale_or_raise_limit",
+    "title": "Raise resource limits or scale capacity on 'transform'",
+    "target_service": "transform",
+    "proposed_steps": [
+      "Confirm saturation on 'transform' using container/host memory, CPU, and storage telemetry.",
+      "Propose raising the constrained resource limit or horizontally scaling 'transform' capacity.",
+      "Submit capacity adjustment for human approval and roll out progressively.",
+      "Monitor resource utilization and validation metrics for 15 minutes."
+    ],
+    "evidence_ids": [
+      "log:93",
+      "log:97",
+      "log:99",
+      "metric:586",
+      "metric:616",
+      "metric:636",
+      "metric:646",
+      "metric:929",
+      "metric:917"
+    ],
+    "risks": [
+      "Increasing limits or replica count raises infrastructure cost and can mask an underlying leak or runaway job.",
+      "Rolling restarts while applying new limits may briefly interrupt in-flight requests."
+    ],
+    "expected_impact": "Adds headroom on 'transform' to stabilize restarts and latency while deeper capacity/leak analysis completes.",
+    "validation_plan": {
+      "metrics_to_watch": [
+        "error_rate",
+        "latency_ms"
+      ],
+      "baseline_values": {
+        "error_rate": 0.527,
+        "latency_ms": 150.272
+      },
+      "success_criteria": [
+        "error_rate on 'transform' stays within 10% of pre-onset baseline median (0.527) for 15 consecutive minutes.",
+        "latency_ms on 'transform' stays within 10% of pre-onset baseline median (150.272) for 15 consecutive minutes."
+      ],
+      "observation_minutes": 15
+    },
+    "rollback_plan": [
+      "Revert resource limits and replica count on 'transform' to previous baseline settings if telemetry shows excess unused headroom or instability."
+    ],
+    "confidence": 71,
+    "status": "awaiting_human_approval",
+    "what_we_do_not_know": [
+      "No container/host memory or CPU telemetry available to confirm resource saturation."
+    ],
+    "allowed_decisions": [
+      "approve",
+      "reject",
+      "send_back"
     ]
   },
   "trace": [
@@ -236,8 +323,32 @@
         "start": 0,
         "end": 63
       }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "transform",
+        "metric": "error_rate",
+        "start": 0,
+        "end": 63
+      }
+    },
+    {
+      "tool": "get_metrics",
+      "args": {
+        "service": "transform",
+        "metric": "latency_ms",
+        "start": 0,
+        "end": 63
+      }
     }
   ],
   "ledger_size": 1230,
-  "status": "reported"
+  "status": "awaiting_human_approval",
+  "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "tool_calls": 21
+  }
 }

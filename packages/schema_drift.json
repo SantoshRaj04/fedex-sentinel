@@ -1,0 +1,55 @@
+{
+  "package_id": "pkg-9ae0ecdad4e4",
+  "incident_summary": "Config Change on 'ingestion' broke 'transform' and propagated downstream.",
+  "failure_domain": "schema_change",
+  "root_cause_type": "config_change",
+  "action_type": "restore_config",
+  "title": "Restore 'schema.emit.shipment_weight_field' on 'ingestion' to 'shipment_weight_kg'",
+  "target_service": "ingestion",
+  "proposed_steps": [
+    "Confirm the active value of 'schema.emit.shipment_weight_field' on 'ingestion' is currently 'weight_lbs' (evidence: config:2).",
+    "Prepare a configuration change restoring 'schema.emit.shipment_weight_field' from 'weight_lbs' back to previous value 'shipment_weight_kg'.",
+    "Apply gradually after human approval and verify 'ingestion' reloads cleanly.",
+    "Monitor validation metrics for 15 minutes post-change."
+  ],
+  "evidence_ids": [
+    "config:2",
+    "log:93",
+    "log:97",
+    "log:99",
+    "metric:905",
+    "metric:929",
+    "metric:917"
+  ],
+  "risks": [
+    "Restoring 'schema.emit.shipment_weight_field' to 'shipment_weight_kg' may undo intentional tuning or raise resource consumption.",
+    "Cached configuration values may persist briefly until all instances refresh."
+  ],
+  "expected_impact": "Reverts 'schema.emit.shipment_weight_field' on 'ingestion' to its pre-incident setting ('shipment_weight_kg'), resolving the correlated failure.",
+  "validation_plan": {
+    "metrics_to_watch": [
+      "error_rate",
+      "latency_ms"
+    ],
+    "baseline_values": {
+      "error_rate": 0.526,
+      "latency_ms": 150.255
+    },
+    "success_criteria": [
+      "error_rate on 'transform' stays within 10% of pre-onset baseline median (0.526) for 15 consecutive minutes.",
+      "latency_ms on 'transform' stays within 10% of pre-onset baseline median (150.255) for 15 consecutive minutes."
+    ],
+    "observation_minutes": 15
+  },
+  "rollback_plan": [
+    "Set 'schema.emit.shipment_weight_field' on 'ingestion' back to 'weight_lbs' if restoring 'shipment_weight_kg' introduces unexpected regressions."
+  ],
+  "confidence": 94,
+  "status": "awaiting_human_approval",
+  "what_we_do_not_know": [],
+  "allowed_decisions": [
+    "approve",
+    "reject",
+    "send_back"
+  ]
+}

@@ -9,6 +9,7 @@
     "reason": "No sustained deviation from baseline; any spikes were transient noise."
   },
   "diagnosis": null,
+  "package": null,
   "trace": [
     {
       "tool": "get_metrics",
@@ -102,5 +103,11 @@
     }
   ],
   "ledger_size": 1200,
-  "status": "noise"
+  "status": "noise",
+  "usage": {
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "tool_calls": 10
+  }
 }

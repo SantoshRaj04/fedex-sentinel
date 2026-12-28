@@ -11,14 +11,14 @@
       "pred_service": "transform",
       "root_cause_correct": true,
       "confidence": 95,
-      "latency_s": 0.274,
-      "tool_calls": 17,
+      "latency_s": 0.1522,
+      "tool_calls": 19,
       "ledger_size": 1231,
       "claims": 3,
       "claims_with_evidence": 3,
       "citations": 6,
       "valid_citations": 6,
-      "status": "reported"
+      "status": "awaiting_human_approval"
     },
     {
       "scenario": "bad_config",
@@ -30,14 +30,14 @@
       "pred_service": "warehouse",
       "root_cause_correct": true,
       "confidence": 94,
-      "latency_s": 0.1668,
-      "tool_calls": 19,
+      "latency_s": 0.1272,
+      "tool_calls": 21,
       "ledger_size": 1231,
       "claims": 3,
       "claims_with_evidence": 3,
       "citations": 6,
       "valid_citations": 6,
-      "status": "reported"
+      "status": "awaiting_human_approval"
     },
     {
       "scenario": "upstream_timeout",
@@ -49,14 +49,14 @@
       "pred_service": "ingestion",
       "root_cause_correct": true,
       "confidence": 62,
-      "latency_s": 0.171,
-      "tool_calls": 15,
+      "latency_s": 0.1314,
+      "tool_calls": 17,
       "ledger_size": 1230,
       "claims": 3,
       "claims_with_evidence": 3,
       "citations": 8,
       "valid_citations": 8,
-      "status": "reported"
+      "status": "awaiting_human_approval"
     },
     {
       "scenario": "noise",
@@ -68,7 +68,7 @@
       "pred_service": null,
       "root_cause_correct": null,
       "confidence": null,
-      "latency_s": 0.0835,
+      "latency_s": 0.0635,
       "tool_calls": 10,
       "ledger_size": 1200,
       "claims": 0,
@@ -87,14 +87,14 @@
       "pred_service": "ingestion",
       "root_cause_correct": true,
       "confidence": 94,
-      "latency_s": 0.1246,
-      "tool_calls": 17,
+      "latency_s": 0.1325,
+      "tool_calls": 19,
       "ledger_size": 1231,
       "claims": 3,
       "claims_with_evidence": 3,
       "citations": 6,
       "valid_citations": 6,
-      "status": "reported"
+      "status": "awaiting_human_approval"
     },
     {
       "scenario": "oom_crash_loop",
@@ -106,14 +106,14 @@
       "pred_service": "transform",
       "root_cause_correct": true,
       "confidence": 71,
-      "latency_s": 0.1193,
-      "tool_calls": 19,
+      "latency_s": 0.1302,
+      "tool_calls": 21,
       "ledger_size": 1230,
       "claims": 3,
       "claims_with_evidence": 3,
       "citations": 11,
       "valid_citations": 11,
-      "status": "reported"
+      "status": "awaiting_human_approval"
     },
     {
       "scenario": "two_changes",
@@ -125,14 +125,14 @@
       "pred_service": "warehouse",
       "root_cause_correct": true,
       "confidence": 98,
-      "latency_s": 0.1217,
-      "tool_calls": 19,
+      "latency_s": 0.2073,
+      "tool_calls": 21,
       "ledger_size": 1232,
       "claims": 3,
       "claims_with_evidence": 3,
       "citations": 6,
       "valid_citations": 6,
-      "status": "reported"
+      "status": "awaiting_human_approval"
     },
     {
       "scenario": "red_herring",
@@ -144,14 +144,14 @@
       "pred_service": "warehouse",
       "root_cause_correct": true,
       "confidence": 55,
-      "latency_s": 0.1261,
-      "tool_calls": 19,
+      "latency_s": 0.127,
+      "tool_calls": 21,
       "ledger_size": 1232,
       "claims": 3,
       "claims_with_evidence": 3,
       "citations": 6,
       "valid_citations": 6,
-      "status": "reported"
+      "status": "awaiting_human_approval"
     },
     {
       "scenario": "disk_full",
@@ -163,14 +163,14 @@
       "pred_service": "warehouse",
       "root_cause_correct": true,
       "confidence": 58,
-      "latency_s": 0.1244,
-      "tool_calls": 21,
+      "latency_s": 0.1313,
+      "tool_calls": 23,
       "ledger_size": 1230,
       "claims": 3,
       "claims_with_evidence": 3,
       "citations": 8,
       "valid_citations": 8,
-      "status": "reported"
+      "status": "awaiting_human_approval"
     },
     {
       "scenario": "traffic_spike",
@@ -182,14 +182,14 @@
       "pred_service": "ingestion",
       "root_cause_correct": false,
       "confidence": 25,
-      "latency_s": 0.2741,
-      "tool_calls": 21,
+      "latency_s": 0.1618,
+      "tool_calls": 24,
       "ledger_size": 1830,
       "claims": 2,
       "claims_with_evidence": 2,
       "citations": 5,
       "valid_citations": 5,
-      "status": "reported"
+      "status": "investigation_only"
     },
     {
       "scenario": "bad_commit_in_ancestor",
@@ -201,14 +201,14 @@
       "pred_service": "queue",
       "root_cause_correct": true,
       "confidence": 89,
-      "latency_s": 0.1154,
-      "tool_calls": 19,
+      "latency_s": 0.1276,
+      "tool_calls": 21,
       "ledger_size": 1231,
       "claims": 3,
       "claims_with_evidence": 3,
       "citations": 6,
       "valid_citations": 6,
-      "status": "reported"
+      "status": "awaiting_human_approval"
     }
   ],
   "detection": {
@@ -220,8 +220,8 @@
     "recall": 1.0
   },
   "root_cause_accuracy": 0.9,
-  "mean_time_to_diagnose_s": 0.1546,
-  "mean_tool_calls": 17.82,
+  "mean_time_to_diagnose_s": 0.1356,
+  "mean_tool_calls": 19.73,
   "citation_faithfulness": {
     "valid_citations": 68,
     "total_citations": 68,

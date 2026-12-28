@@ -1,0 +1,54 @@
+{
+  "package_id": "pkg-3449935de50c",
+  "incident_summary": "Config Change on 'warehouse' broke 'warehouse' and propagated downstream.",
+  "failure_domain": "api_rate_limit_dependency",
+  "root_cause_type": "config_change",
+  "action_type": "restore_config",
+  "title": "Restore 'db.pool.max_connections' on 'warehouse' to '50'",
+  "target_service": "warehouse",
+  "proposed_steps": [
+    "Confirm the active value of 'db.pool.max_connections' on 'warehouse' is currently '2' (evidence: config:2).",
+    "Prepare a configuration change restoring 'db.pool.max_connections' from '2' back to previous value '50'.",
+    "Apply gradually after human approval and verify 'warehouse' reloads cleanly.",
+    "Monitor validation metrics for 15 minutes post-change."
+  ],
+  "evidence_ids": [
+    "config:2",
+    "log:94",
+    "log:97",
+    "log:99",
+    "metric:907",
+    "metric:919"
+  ],
+  "risks": [
+    "Restoring 'db.pool.max_connections' to '50' may undo intentional tuning or raise resource consumption.",
+    "Cached configuration values may persist briefly until all instances refresh."
+  ],
+  "expected_impact": "Reverts 'db.pool.max_connections' on 'warehouse' to its pre-incident setting ('50'), resolving the correlated failure.",
+  "validation_plan": {
+    "metrics_to_watch": [
+      "error_rate",
+      "latency_ms"
+    ],
+    "baseline_values": {
+      "error_rate": 0.484,
+      "latency_ms": 119.57
+    },
+    "success_criteria": [
+      "error_rate on 'warehouse' stays within 10% of pre-onset baseline median (0.484) for 15 consecutive minutes.",
+      "latency_ms on 'warehouse' stays within 10% of pre-onset baseline median (119.57) for 15 consecutive minutes."
+    ],
+    "observation_minutes": 15
+  },
+  "rollback_plan": [
+    "Set 'db.pool.max_connections' on 'warehouse' back to '2' if restoring '50' introduces unexpected regressions."
+  ],
+  "confidence": 94,
+  "status": "awaiting_human_approval",
+  "what_we_do_not_know": [],
+  "allowed_decisions": [
+    "approve",
+    "reject",
+    "send_back"
+  ]
+}

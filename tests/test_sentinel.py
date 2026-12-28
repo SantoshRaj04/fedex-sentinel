@@ -84,5 +84,8 @@ def test_run_graph_matches_run(world, scn):
     assert graph_rc == pipe_rc
     if not r_graph["brief"].is_incident:
         assert r_graph["status"] == "noise"
+        assert r_graph["package"] is None
     else:
-        assert r_graph["status"] == "reported"
+        assert r_graph["status"] in ("awaiting_human_approval", "investigation_only")
+        assert r_graph["status"] == r_pipe["status"]
+        assert r_graph["package"] is not None

@@ -1,0 +1,59 @@
+{
+  "package_id": "pkg-1a5a3db43a30",
+  "incident_summary": "External dependency failure at 'ingestion' (no internal change found) propagated downstream.",
+  "failure_domain": "api_rate_limit_dependency",
+  "root_cause_type": "upstream_dependency",
+  "action_type": "resilience_and_escalate",
+  "title": "Add retry/backoff/fallback and escalate dependency issue at 'ingestion'",
+  "target_service": "ingestion",
+  "proposed_steps": [
+    "Prepare bounded retry with exponential backoff, jitter, and graceful fallback on outbound calls from 'ingestion'.",
+    "Escalate to the external dependency owner with redacted error evidence and anomaly onset t=90.",
+    "Track vendor/gateway status telemetry until recovery is confirmed.",
+    "Monitor validation metrics for 15 minutes after mitigations are enabled."
+  ],
+  "evidence_ids": [
+    "log:91",
+    "log:97",
+    "log:99",
+    "metric:901",
+    "metric:949",
+    "metric:913",
+    "metric:925",
+    "metric:937"
+  ],
+  "risks": [
+    "Unbounded or aggressive retries can amplify load on a degraded upstream dependency.",
+    "Fallback paths may temporarily return stale or degraded results."
+  ],
+  "expected_impact": "Contains cascading failures at 'ingestion' and downstream services while the external dependency owner restores service.",
+  "validation_plan": {
+    "metrics_to_watch": [
+      "error_rate",
+      "latency_ms"
+    ],
+    "baseline_values": {
+      "error_rate": 0.52,
+      "latency_ms": 90.118
+    },
+    "success_criteria": [
+      "error_rate on 'ingestion' stays within 10% of pre-onset baseline median (0.52) for 15 consecutive minutes.",
+      "latency_ms on 'ingestion' stays within 10% of pre-onset baseline median (90.118) for 15 consecutive minutes."
+    ],
+    "observation_minutes": 15
+  },
+  "rollback_plan": [
+    "Disable temporary fallback/backoff overrides on 'ingestion' and resume standard outbound policy once dependency health stabilizes."
+  ],
+  "confidence": 62,
+  "status": "awaiting_human_approval",
+  "what_we_do_not_know": [
+    "No change event explains the failure; vendor/gateway-side telemetry needed to confirm.",
+    "No trace data showing the outbound call to the dependency."
+  ],
+  "allowed_decisions": [
+    "approve",
+    "reject",
+    "send_back"
+  ]
+}
