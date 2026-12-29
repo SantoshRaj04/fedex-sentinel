@@ -77,5 +77,23 @@ Caps and penalties: at most 70 when two or more behavioural changes are in the w
 - Single-origin assumption: simultaneous independent incidents are reported as one.
 - The mock platform is simpler than production telemetry (no traces, no real git, no real Kafka).
 
-## 9. Path to Level 2
-Level 2 adds a human-approved remediation plan. The Level 1 diagnosis report (root cause, confidence, cited evidence, missing evidence) is the input to a proposal step. Proposed actions would be shown with their evidence and risk, and nothing executes without explicit human approval. The Level 1 read-only boundary stays unchanged; any write capability would live in a separate, approval-gated component.
+## 9. Level 2: remediation recommendation and approval gate
+
+After verification, the graph runs `recommend` and then `approval_gate`, and stops. The agent is an advisor and never an operator: no execute or apply path exists anywhere in the code, and a test scans the package to assert that.
+
+The recommendation is chosen by root cause type only. A code change gets a revert-or-fix proposal for the cited commit. A config change gets a restore of the previous value. Resource exhaustion gets a limit or scaling proposal plus confirming telemetry. An upstream dependency gets retry, backoff, fallback and escalation. If the root cause is unknown, or confidence is below the threshold (50), the package is investigation-only and proposes no fix.
+
+Each approval package (JSON and Markdown in `packages/`) contains the proposed steps, cited evidence IDs, risks, expected impact, a validation plan with baseline values computed from read-only metrics, a rollback plan, and what is not known. A human can approve, reject or send back. Decisions are recorded only in `audit/decisions.jsonl` and never touch the platform.
+
+### LLM guard
+The optional Gemini layer cannot override the calibrated deterministic diagnosis.
+The deterministic baseline is always computed first. The LLM may only re-rank hypotheses
+the deterministic scorer already produced. Final confidence is min(LLM-adjusted,
+deterministic), so the LLM can never raise confidence. If the deterministic result is
+"unknown" or below the confidence threshold, the package stays investigation_only and no fix
+is proposed. LLM text is shown as commentary and cannot change the action, steps, risks,
+rollback or status. Every blocked override is logged in verifier_notes and in
+config/run_config.json under "overrides_blocked".
+Origin: in one manual live run on a load-surge scenario, the LLM raised confidence from 25%
+to 84% and proposed a retry/backoff plan; this guard prevents that.
+

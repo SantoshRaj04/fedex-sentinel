@@ -231,6 +231,10 @@ def _render_approval_package_panel(pkg, scenario: str, ledger: dict) -> None:
             for item in pkg.what_we_do_not_know:
                 st.markdown(f"- {item}")
 
+        if pkg.llm_commentary:
+            st.markdown("#### LLM commentary")
+            st.info(pkg.llm_commentary)
+
         st.markdown("#### Cited evidence")
         if pkg.evidence_ids:
             for eid in pkg.evidence_ids:

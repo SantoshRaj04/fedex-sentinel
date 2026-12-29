@@ -51,6 +51,7 @@
     "No change event explains the failure; vendor/gateway-side telemetry needed to confirm.",
     "No trace data showing the outbound call to the dependency."
   ],
+  "llm_commentary": null,
   "allowed_decisions": [
     "approve",
     "reject",

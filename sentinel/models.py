@@ -60,6 +60,10 @@ class Diagnosis(BaseModel):
     failure_domain: FailureDomain = "other"
     failure_domain_evidence_ids: list[str] = Field(default_factory=list)
     timeline: list[TimelineEvent] = Field(default_factory=list)
+    deterministic_root_cause_type: Optional[RootCauseType] = None
+    deterministic_confidence: Optional[int] = Field(default=None, ge=0, le=100)
+    llm_commentary: Optional[str] = None
+    overrides_blocked: list[dict] = Field(default_factory=list)
 
 
 class ValidationPlan(BaseModel):
@@ -86,6 +90,7 @@ class ApprovalPackage(BaseModel):
     confidence: int = Field(ge=0, le=100)
     status: Literal["awaiting_human_approval", "investigation_only"]
     what_we_do_not_know: list[str]
+    llm_commentary: Optional[str] = None
     allowed_decisions: list[DecisionType] = Field(
         default_factory=lambda: ["approve", "reject", "send_back"]
     )

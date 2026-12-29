@@ -96,7 +96,11 @@
         "event": "Anomaly propagated to 'api' (error_rate).",
         "evidence_id": "metric:929"
       }
-    ]
+    ],
+    "deterministic_root_cause_type": "resource_exhaustion",
+    "deterministic_confidence": 71,
+    "llm_commentary": null,
+    "overrides_blocked": []
   },
   "package": {
     "package_id": "pkg-a9ebddc36a6e",
@@ -151,6 +155,7 @@
     "what_we_do_not_know": [
       "No container/host memory or CPU telemetry available to confirm resource saturation."
     ],
+    "llm_commentary": null,
     "allowed_decisions": [
       "approve",
       "reject",

@@ -91,7 +91,11 @@
         "event": "Anomaly propagated to 'api' (error_rate).",
         "evidence_id": "metric:1423"
       }
-    ]
+    ],
+    "deterministic_root_cause_type": "unknown",
+    "deterministic_confidence": 25,
+    "llm_commentary": null,
+    "overrides_blocked": []
   },
   "package": {
     "package_id": "pkg-ab52aa0c429e",
@@ -147,6 +151,7 @@
     "what_we_do_not_know": [
       "No correlated change or recognisable error signature."
     ],
+    "llm_commentary": null,
     "allowed_decisions": [
       "approve",
       "reject",

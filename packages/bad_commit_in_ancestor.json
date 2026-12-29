@@ -46,6 +46,7 @@
   "confidence": 89,
   "status": "awaiting_human_approval",
   "what_we_do_not_know": [],
+  "llm_commentary": null,
   "allowed_decisions": [
     "approve",
     "reject",

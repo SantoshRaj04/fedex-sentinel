@@ -89,6 +89,8 @@ def render_markdown(pkg: dict) -> str:
             lines.append(f"- {item}")
     else:
         lines.append("- No explicit evidence gaps recorded.")
+    if pkg.get("llm_commentary"):
+        lines += ["", "## LLM Commentary", "", pkg["llm_commentary"]]
     lines.append("")
     return "\n".join(lines)
 

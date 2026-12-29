@@ -52,6 +52,7 @@
   "what_we_do_not_know": [
     "No correlated change or recognisable error signature."
   ],
+  "llm_commentary": null,
   "allowed_decisions": [
     "approve",
     "reject",

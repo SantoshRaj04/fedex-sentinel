@@ -47,6 +47,7 @@
   "what_we_do_not_know": [
     "No container/host memory or CPU telemetry available to confirm resource saturation."
   ],
+  "llm_commentary": null,
   "allowed_decisions": [
     "approve",
     "reject",

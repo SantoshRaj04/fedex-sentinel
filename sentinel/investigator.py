@@ -6,6 +6,7 @@ import math
 import re
 import statistics
 from collections import Counter
+from .config import CONFIDENCE_APPROVAL_THRESHOLD
 from .models import Claim, Diagnosis, TimelineEvent
 from .security import redact
 from . import llm
@@ -297,13 +298,106 @@ def investigate(store, brief, lookback=30, llm_client=None) -> Diagnosis:
     ))
     scored.sort(key=lambda h: -h["score"])
 
-    llm_scored = llm.propose_hypotheses(store, brief, errs, commits, configs, client=llm_client)
-    if llm_scored:
-        scored = llm_scored
+    # Always compute the deterministic baseline diagnosis first.
+    det_scored = list(scored)
+    det_by_key = {(h["type"], h.get("evidence_id")): h for h in det_scored}
+    det_top = det_scored[0]
+    det_second = det_scored[1] if len(det_scored) > 1 else {"score": 0}
+    if det_top["score"] < 0.3 and not ext and not (res_hits or trend_eids):
+        det_top = dict(type="unknown", service=o, evidence_id=None, score=0.1, overlap=[])
+    det_root_cause_type = det_top["type"]
 
-    top, second = scored[0], scored[1] if len(scored) > 1 else {"score": 0}
-    if not llm_scored and top["score"] < 0.3 and not ext and not (res_hits or trend_eids):
-        top = dict(type="unknown", service=o, evidence_id=None, score=0.1, overlap=[])
+    def _compute_confidence(top_h: dict, second_h: dict, cand_list: list[dict], has_change_eid: bool) -> tuple[int, float, float]:
+        kinds_local = {"metric"} | ({"log"} if errs else set())
+        if top_h["type"] in ("code_change", "config_change") and has_change_eid:
+            kinds_local.add("change")
+        corr_local = len(kinds_local) / 3
+        margin_local = max(0.0, min(1.0, top_h["score"] - second_h["score"]))
+        c = round(100 * (0.35 * corr_local + 0.35 * top_h["score"] + 0.30 * margin_local))
+        if behavioural_count >= 2:
+            c = min(c, 70)
+        if len(cand_list) > 1 and (top_h["score"] - second_h["score"]) <= 0.15:
+            c = min(c, 60)
+        if top_h["type"] == "unknown":
+            c = min(c, 25)
+        return c, corr_local, margin_local
+
+    det_has_change = det_top["type"] in ("code_change", "config_change") and bool(det_top.get("evidence_id"))
+    det_conf, _, _ = _compute_confidence(det_top, det_second, det_scored, det_has_change)
+
+    overrides_blocked: list[dict] = []
+    verifier_notes: list[str] = []
+
+    def _block(otype: str, field: str, llm_val, det_val) -> None:
+        rec = {
+            "type": otype,
+            "field": field,
+            "llm_value": llm_val,
+            "deterministic_value": det_val,
+        }
+        overrides_blocked.append(rec)
+        verifier_notes.append(
+            f"Override blocked ({otype}): field={field} llm_value={llm_val} deterministic_value={det_val}"
+        )
+        llm.record_blocked_override(rec)
+
+    top, second = det_top, det_second
+    llm_scored = llm.propose_hypotheses(store, brief, errs, commits, configs, client=llm_client)
+    used_llm_ranking = False
+    if llm_scored:
+        # Enforce: LLM may only re-rank deterministic candidates (same type & same cited evidence).
+        allowed_from_llm = []
+        fake_top_evidence = False
+        for h in llm_scored:
+            rej_eid = h.get("rejected_evidence_id")
+            key = (h["type"], h.get("evidence_id"))
+            if rej_eid:
+                _block("fake_evidence_id", "evidence_id", rej_eid, det_top.get("evidence_id"))
+                if h["type"] == det_top["type"] and h is llm_scored[0]:
+                    # Keep the fake ID stripped (None) so the verifier downgrades the unbacked claim.
+                    fake_top_evidence = True
+                    allowed_from_llm.append({
+                        "type": h["type"],
+                        "service": h.get("service") or det_top["service"],
+                        "evidence_id": None,
+                        "score": h["score"],
+                        "overlap": list(det_top.get("overlap", [])),
+                        "rationale": h.get("rationale", ""),
+                    })
+                continue
+            if key not in det_by_key:
+                _block(
+                    "unlisted_candidate",
+                    "hypotheses",
+                    {"type": h["type"], "evidence_id": h.get("evidence_id"), "score": h.get("score")},
+                    [{"type": d["type"], "evidence_id": d.get("evidence_id")} for d in det_scored],
+                )
+                continue
+            base_cand = det_by_key[key]
+            allowed_from_llm.append({
+                "type": base_cand["type"],
+                "service": base_cand["service"],
+                "evidence_id": base_cand.get("evidence_id"),
+                "score": h["score"],
+                "overlap": list(base_cand.get("overlap", [])),
+                "rationale": h.get("rationale", ""),
+            })
+
+        if allowed_from_llm:
+            allowed_from_llm.sort(key=lambda h: -h["score"])
+            cand_top = allowed_from_llm[0]
+            # Enforce: deterministic 'unknown' or below-threshold cannot be overridden into an actionable cause.
+            if det_root_cause_type == "unknown" and cand_top["type"] != "unknown":
+                _block("unknown_override", "root_cause_type", cand_top["type"], det_root_cause_type)
+            elif det_conf < CONFIDENCE_APPROVAL_THRESHOLD and cand_top["type"] != det_root_cause_type:
+                _block("low_confidence_override", "root_cause_type", cand_top["type"], det_root_cause_type)
+            else:
+                scored = allowed_from_llm
+                top = cand_top
+                second = allowed_from_llm[1] if len(allowed_from_llm) > 1 else {"score": 0}
+                used_llm_ranking = True
+                if fake_top_evidence:
+                    top = dict(top, evidence_id=None)
 
     metric_ids = brief.metric_evidence[:1] + brief.metric_evidence[-1:]
     chain, missing = [], []
@@ -337,19 +431,19 @@ def investigate(store, brief, lookback=30, llm_client=None) -> Diagnosis:
     chain.append(Claim(text=f"Symptom: metrics deviate at '{o}' from t={t0} and spread to {', '.join(brief.affected_services[1:]) or 'no other service'}.",
                        evidence_ids=metric_ids))
 
-    corr = len(kinds) / 3
-    margin = max(0.0, min(1.0, top["score"] - second["score"]))
-    conf = round(100 * (0.35 * corr + 0.35 * top["score"] + 0.30 * margin))
+    has_change_eid = top["type"] in ("code_change", "config_change") and bool(top.get("evidence_id"))
+    cand_conf, corr, margin = _compute_confidence(top, second, scored, has_change_eid)
     if behavioural_count >= 2:
-        conf = min(conf, 70)
         missing.append(
             f"Multiple competing behavioural changes ({behavioural_count}) occurred in the "
             f"{lookback}-min window on '{o}' or its ancestors and could not be ruled out."
         )
-    if len(scored) > 1 and (top["score"] - second["score"]) <= 0.15:
-        conf = min(conf, 60)
-    if top["type"] == "unknown":
-        conf = min(conf, 25)
+
+    if used_llm_ranking and cand_conf > det_conf:
+        _block("confidence_raise", "confidence", cand_conf, det_conf)
+        conf = det_conf
+    else:
+        conf = min(cand_conf, det_conf) if used_llm_ranking else det_conf
 
     top_eid = top.get("evidence_id")
     top_rec = store.ledger.get(top_eid) if top_eid else None
@@ -358,11 +452,17 @@ def investigate(store, brief, lookback=30, llm_client=None) -> Diagnosis:
     )
     timeline = _build_timeline(store, brief, top, errs, commits, configs)
 
-    llm_summary = llm.write_summary(store, brief, top, chain, errs, commits, configs, client=llm_client)
-    if llm_summary:
-        summary = llm_summary
+    det_summary = summary
+    llm_commentary = llm.write_summary(store, brief, top, chain, errs, commits, configs, client=llm_client)
+    if llm_commentary:
+        summary = llm_commentary
     return Diagnosis(root_cause_type=top["type"], service=top["service"], summary=summary, causal_chain=chain,
                      confidence=conf, confidence_breakdown=dict(corroboration=round(corr, 2), hypothesis_score=top["score"], margin=round(margin, 2)),
                      missing_evidence=missing, alternatives=scored[1:4],
+                     verifier_notes=verifier_notes,
                      failure_domain=failure_domain, failure_domain_evidence_ids=domain_eids,
-                     timeline=timeline)
+                     timeline=timeline,
+                     deterministic_root_cause_type=det_root_cause_type,
+                     deterministic_confidence=det_conf,
+                     llm_commentary=llm_commentary,
+                     overrides_blocked=overrides_blocked)

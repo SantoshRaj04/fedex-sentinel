@@ -100,7 +100,11 @@
         "event": "Anomaly propagated to 'api' (error_rate).",
         "evidence_id": "metric:949"
       }
-    ]
+    ],
+    "deterministic_root_cause_type": "upstream_dependency",
+    "deterministic_confidence": 62,
+    "llm_commentary": null,
+    "overrides_blocked": []
   },
   "package": {
     "package_id": "pkg-1a5a3db43a30",
@@ -155,6 +159,7 @@
       "No change event explains the failure; vendor/gateway-side telemetry needed to confirm.",
       "No trace data showing the outbound call to the dependency."
     ],
+    "llm_commentary": null,
     "allowed_decisions": [
       "approve",
       "reject",

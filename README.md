@@ -95,6 +95,7 @@ Full per-scenario traces (brief, diagnosis, tool calls) are in `traces/`.
 
 ## Limitations
 
+- **Benchmark results are from deterministic mode** (with Gemini disabled). Optional LLM output is strictly bounded by a safety guard in `sentinel/investigator.py` and `sentinel/remediation.py`: the LLM can only re-rank deterministic candidates, cannot raise confidence above the deterministic score, cannot override an `unknown` or below-threshold abstention (`investigation_only`), and stores its text only as **LLM commentary** without changing `action_type`, `proposed_steps`, `risks`, `rollback_plan`, or `status`. Every blocked override is logged in `verifier_notes` and `config/run_config.json` under `overrides_blocked`.
 - This is an **internal benchmark**: the team wrote both the scenarios and the investigator. It is not independent validation.
 - **Traffic or load spikes are not diagnosed.** `traffic_spike` returned `unknown` at 25% confidence, because there is no request-volume correlation check yet. The agent abstained and listed missing evidence instead of guessing.
 - `disk_full` is only partly held-out, since disk terms were already in the resource vocabulary.

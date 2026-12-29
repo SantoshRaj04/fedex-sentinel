@@ -92,12 +92,20 @@ def recommend(store, brief: IncidentBrief, diagnosis: Diagnosis) -> ApprovalPack
     pkg_id = _package_id(store, brief, diagnosis, evidence_ids)
 
     rc = diagnosis.root_cause_type
-    low_conf = diagnosis.confidence < CONFIDENCE_APPROVAL_THRESHOLD
+    det_rc = diagnosis.deterministic_root_cause_type or rc
+    det_conf = (
+        diagnosis.deterministic_confidence
+        if diagnosis.deterministic_confidence is not None
+        else diagnosis.confidence
+    )
+    eff_conf = min(diagnosis.confidence, det_conf)
+    low_conf = eff_conf < CONFIDENCE_APPROVAL_THRESHOLD
+    llm_commentary = redact(diagnosis.llm_commentary) if diagnosis.llm_commentary else None
 
-    if rc == "unknown" or low_conf:
-        if low_conf and rc != "unknown":
+    if det_rc == "unknown" or rc == "unknown" or low_conf:
+        if low_conf and rc != "unknown" and det_rc != "unknown":
             unknowns.append(
-                f"Diagnosis confidence ({diagnosis.confidence}%) is below the approval threshold "
+                f"Diagnosis confidence ({eff_conf}%) is below the approval threshold "
                 f"({CONFIDENCE_APPROVAL_THRESHOLD}%)."
             )
         next_steps = [
@@ -111,7 +119,7 @@ def recommend(store, brief: IncidentBrief, diagnosis: Diagnosis) -> ApprovalPack
             package_id=pkg_id,
             incident_summary=redact(diagnosis.summary),
             failure_domain=diagnosis.failure_domain,
-            root_cause_type=rc,
+            root_cause_type=det_rc if det_rc == "unknown" else rc,
             action_type="investigate_only",
             title=redact(f"Investigation only for '{target}' (no change proposed)"),
             target_service=target,
@@ -125,9 +133,10 @@ def recommend(store, brief: IncidentBrief, diagnosis: Diagnosis) -> ApprovalPack
             ),
             validation_plan=validation_plan,
             rollback_plan=_safe_list(["No change proposed; no rollback required."]),
-            confidence=diagnosis.confidence,
+            confidence=eff_conf,
             status="investigation_only",
             what_we_do_not_know=unknowns,
+            llm_commentary=llm_commentary,
         )
 
     if rc == "code_change":
@@ -162,9 +171,10 @@ def recommend(store, brief: IncidentBrief, diagnosis: Diagnosis) -> ApprovalPack
             rollback_plan=_safe_list([
                 f"Re-apply commit {sha} on '{svc}' if the revert causes regressions or fails to restore baseline metrics."
             ]),
-            confidence=diagnosis.confidence,
+            confidence=eff_conf,
             status="awaiting_human_approval",
             what_we_do_not_know=unknowns,
+            llm_commentary=llm_commentary,
         )
 
     if rc == "config_change":
@@ -199,9 +209,10 @@ def recommend(store, brief: IncidentBrief, diagnosis: Diagnosis) -> ApprovalPack
             rollback_plan=_safe_list([
                 f"Set '{cfg_key}' on '{svc}' back to '{new_val}' if restoring '{old_val}' introduces unexpected regressions."
             ]),
-            confidence=diagnosis.confidence,
+            confidence=eff_conf,
             status="awaiting_human_approval",
             what_we_do_not_know=unknowns,
+            llm_commentary=llm_commentary,
         )
 
     if rc == "resource_exhaustion":
@@ -231,9 +242,10 @@ def recommend(store, brief: IncidentBrief, diagnosis: Diagnosis) -> ApprovalPack
             rollback_plan=_safe_list([
                 f"Revert resource limits and replica count on '{target}' to previous baseline settings if telemetry shows excess unused headroom or instability."
             ]),
-            confidence=diagnosis.confidence,
+            confidence=eff_conf,
             status="awaiting_human_approval",
             what_we_do_not_know=unknowns,
+            llm_commentary=llm_commentary,
         )
 
     # rc == "upstream_dependency"

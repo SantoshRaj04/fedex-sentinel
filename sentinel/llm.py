@@ -31,14 +31,44 @@ RUN_CONFIG_PATH = Path(__file__).resolve().parent.parent / "config" / "run_confi
 
 _CURRENT_USAGE: ContextVar[Optional[dict]] = ContextVar("_CURRENT_USAGE", default=None)
 _LAST_META: ContextVar[Optional[dict]] = ContextVar("_LAST_META", default=None)
+_CURRENT_OVERRIDES: ContextVar[Optional[list[dict]]] = ContextVar("_CURRENT_OVERRIDES", default=None)
 
 
 def start_run_usage() -> dict:
-    """Begin tracking per-run LLM call and token usage totals."""
+    """Begin tracking per-run LLM call, token usage, and blocked-override totals."""
     usage = {"llm_calls": 0, "input_tokens": 0, "output_tokens": 0, "tool_calls": 0}
     _CURRENT_USAGE.set(usage)
+    _CURRENT_OVERRIDES.set([])
     _LAST_META.set(None)
     return usage
+
+
+def record_blocked_override(override: dict, config_path: Optional[Path] = None) -> None:
+    """Record a blocked LLM override for the current run and persist to run_config.json."""
+    cur = _CURRENT_OVERRIDES.get()
+    if cur is None:
+        cur = []
+        _CURRENT_OVERRIDES.set(cur)
+    cur.append(dict(override))
+    meta = _LAST_META.get() or {}
+    model = meta.get("model") or _get_model()
+    prompt_hash = meta.get("prompt_hash") or _hash_prompt("", "")
+    usage = get_run_usage()
+    _write_run_config_doc(
+        model=model,
+        temperature=TEMPERATURE,
+        seed=SEED,
+        prompt_hash=prompt_hash,
+        usage=usage,
+        overrides_blocked=list(cur),
+        entry=None,
+        config_path=config_path,
+    )
+
+
+def get_blocked_overrides() -> list[dict]:
+    cur = _CURRENT_OVERRIDES.get()
+    return list(cur) if cur is not None else []
 
 
 def get_run_usage() -> dict:
@@ -53,6 +83,7 @@ def finalize_run_usage(tool_calls: int, config_path: Optional[Path] = None) -> d
     cur = _CURRENT_USAGE.get()
     usage = dict(cur) if cur is not None else {"llm_calls": 0, "input_tokens": 0, "output_tokens": 0, "tool_calls": 0}
     usage["tool_calls"] = int(tool_calls)
+    overrides = get_blocked_overrides()
     meta = _LAST_META.get() or {}
     model = meta.get("model") or _get_model()
     prompt_hash = meta.get("prompt_hash") or _hash_prompt("", "")
@@ -62,10 +93,12 @@ def finalize_run_usage(tool_calls: int, config_path: Optional[Path] = None) -> d
         seed=SEED,
         prompt_hash=prompt_hash,
         usage=usage,
+        overrides_blocked=overrides,
         entry=None,
         config_path=config_path,
     )
     _CURRENT_USAGE.set(None)
+    _CURRENT_OVERRIDES.set(None)
     _LAST_META.set(None)
     return usage
 
@@ -159,18 +192,24 @@ def _write_run_config_doc(
     prompt_hash: str,
     usage: Optional[dict],
     entry: Optional[dict],
+    overrides_blocked: Optional[list[dict]] = None,
     config_path: Optional[Path] = None,
 ) -> None:
     path = Path(config_path) if config_path is not None else RUN_CONFIG_PATH
     path.parent.mkdir(parents=True, exist_ok=True)
     runs = []
+    existing_overrides: list[dict] = []
     if path.exists():
         try:
             existing = json.loads(path.read_text(encoding="utf-8"))
-            if isinstance(existing, dict) and isinstance(existing.get("runs"), list):
-                runs = existing["runs"]
+            if isinstance(existing, dict):
+                if isinstance(existing.get("runs"), list):
+                    runs = existing["runs"]
+                if isinstance(existing.get("overrides_blocked"), list):
+                    existing_overrides = existing["overrides_blocked"]
         except (OSError, json.JSONDecodeError):
             runs = []
+            existing_overrides = []
     if entry is not None:
         runs.append(entry)
     doc = {
@@ -179,6 +218,7 @@ def _write_run_config_doc(
         "seed": seed,
         "prompt_hash": prompt_hash,
         "usage": usage or {"llm_calls": 0, "input_tokens": 0, "output_tokens": 0, "tool_calls": 0},
+        "overrides_blocked": overrides_blocked if overrides_blocked is not None else existing_overrides,
         "runs": runs,
     }
     path.write_text(json.dumps(doc, indent=2), encoding="utf-8")
@@ -221,6 +261,7 @@ def _log_run_config(
         seed=seed,
         prompt_hash=prompt_hash,
         usage=usage_snapshot,
+        overrides_blocked=get_blocked_overrides(),
         entry=entry,
         config_path=config_path,
     )
@@ -378,11 +419,13 @@ def propose_hypotheses(
     scored = []
     for h in result.hypotheses:
         safe_eid = _filter_evidence_id(h.evidence_id, valid_ids)
+        rejected_eid = h.evidence_id if (h.evidence_id and h.evidence_id not in valid_ids) else None
         scored.append(
             {
                 "type": h.type,
                 "service": h.service or brief.origin_service,
                 "evidence_id": safe_eid,
+                "rejected_evidence_id": rejected_eid,
                 "score": round(float(h.score), 3),
                 "overlap": [],
                 "rationale": redact(h.rationale) if h.rationale else "",

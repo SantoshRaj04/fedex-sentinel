@@ -95,7 +95,11 @@
         "event": "Anomaly propagated to 'api' (error_rate).",
         "evidence_id": "metric:929"
       }
-    ]
+    ],
+    "deterministic_root_cause_type": "code_change",
+    "deterministic_confidence": 95,
+    "llm_commentary": null,
+    "overrides_blocked": []
   },
   "package": {
     "package_id": "pkg-5e7017e8414d",
@@ -146,6 +150,7 @@
     "confidence": 95,
     "status": "awaiting_human_approval",
     "what_we_do_not_know": [],
+    "llm_commentary": null,
     "allowed_decisions": [
       "approve",
       "reject",
