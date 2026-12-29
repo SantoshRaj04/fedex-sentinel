@@ -260,7 +260,7 @@ def test_gitignore_and_run_config_written(world):
     assert ".env" in gitignore.splitlines()
 
     run(world("bad_commit"))
-    cfg_path = root / "config" / "run_config.json"
+    cfg_path = llm.RUN_CONFIG_PATH
     assert cfg_path.exists()
     data = json.loads(cfg_path.read_text(encoding="utf-8"))
     for key in ("model", "temperature", "seed", "prompt_hash"):

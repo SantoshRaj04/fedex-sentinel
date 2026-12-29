@@ -212,7 +212,7 @@ def test_usage_totals_logged_in_run_config(world):
     assert usage["input_tokens"] == 0
     assert usage["output_tokens"] == 0
     assert usage["tool_calls"] == len(r["trace"])
-    cfg = json.loads((ROOT / "config" / "run_config.json").read_text(encoding="utf-8"))
+    cfg = json.loads(llm.RUN_CONFIG_PATH.read_text(encoding="utf-8"))
     for key in ("model", "temperature", "seed", "prompt_hash", "usage"):
         assert key in cfg
     assert cfg["usage"]["tool_calls"] == len(r["trace"])

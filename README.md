@@ -109,12 +109,50 @@ Full per-scenario traces (brief, diagnosis, tool calls) are in `traces/`.
 - **Anti-hallucination:** `sentinel/llm.py` filters returned evidence IDs against the ledger, and `sentinel/verifier.py` strips unbacked claims and lowers confidence by 25 per claim.
 - **No scenario hardcoding:** detection, investigation, routing and the dashboard never branch on scenario names, error strings, service names or filenames.
 
+## Level 2: Remediation Recommendations & Human Approval Gate
+
+After diagnosis and ledger verification, Sentinel generates a redacted `ApprovalPackage` and stops strictly at `approval_gate -> END`:
+
+```text
+START -> sanitize -> observe
+      -> [noise -> END | investigate -> verify -> recommend -> approval_gate -> END]
+```
+
+- **No execution path:** `sentinel/store.py` and `sentinel/security.py` remain unchanged. There is no execute or apply node anywhere in the codebase.
+- **Failure domain & timeline:** `Diagnosis` includes a classified `failure_domain` (with cited `evidence_id`s) and a time-ordered `timeline` covering relevant changes, first anomaly, first error, and downstream propagation.
+- **Remediation packages (`sentinel/remediation.py`):** chooses actions solely by `root_cause_type` (`revert_commit`, `restore_config`, `scale_or_raise_limit`, `resilience_and_escalate`), computing `validation_plan.baseline_values` from pre-onset medians via read-only `get_metrics`. When `root_cause_type == "unknown"` or `confidence < CONFIDENCE_APPROVAL_THRESHOLD` (`50`, in `sentinel/config.py`), it emits `status="investigation_only"` with no fix and disables **Approve** in the dashboard.
+- **Human decision audit (`sentinel/audit.py`):** dashboard **Approve**, **Reject**, and **Send back** buttons append redacted JSONL records to `audit/decisions.jsonl` only — approving never triggers any platform action.
+- **Exports & usage totals:** `sentinel/export.py` writes matching redacted `packages/<scenario>.json` and `packages/<scenario>.md` files, `traces/<scenario>.json` includes the approval package, and `config/run_config.json` logs `model`, `temperature`, `seed`, `prompt_hash`, and per-run `usage` (`llm_calls`, `input_tokens`, `output_tokens`, `tool_calls`).
+
+```powershell
+# Print Level 2 reports for multi-hop code change, low-confidence abstention, and noise
+.\.venv\Scripts\python.exe scripts/demo_level2.py
+
+# Export JSON + Markdown approval packages to packages/
+.\.venv\Scripts\python.exe scripts/export_packages.py
+
+# Export full redacted traces (including approval packages) to traces/
+.\.venv\Scripts\python.exe scripts/export_traces.py
+```
+
 ## Documentation
 
 - [Design document](docs/DESIGN.md)
 - [Approval packages](docs/APPROVAL.md)
 - [Usage declaration](USAGE_DECLARATION.md)
 - [Reasoning traces](traces/)
+- [Exported approval packages](packages/)
+
+## Third-party software
+
+| Library | Version | Licence |
+| :--- | :--- | :--- |
+| `langgraph` | `1.3.5` | MIT |
+| `google-genai` | `3.12.0` | Apache-2.0 |
+| `streamlit` | `1.68.0` | Apache-2.0 |
+| `pydantic` | `2.14.4` | MIT |
+| `pytest` | `9.2.0` | MIT |
+| `python-dotenv` | `1.2.4` | BSD-3-Clause |
 
 ## Repository layout
 
